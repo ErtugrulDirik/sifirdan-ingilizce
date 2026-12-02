@@ -1,0 +1,80 @@
+---
+// Ana sayfadaki proje yapısı: Durak (CEFR seviyesi) → Faz → fazın dilbilgisi, kelime ve konu planı.
+// Plan src/fazlar.mjs'ten okunur; "yayında" sayıları src/content/docs/faz-NN/ klasörlerinden kendiliğinden gelir.
+import { getCollection } from 'astro:content';
+import { FAZLAR, DURAKLAR } from '../fazlar.mjs';
+
+const kok = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+const dersler = (await getCollection('docs', ({ id }) => /^faz-\d{2}\//.test(id))).sort((a, b) =>
+	a.id.localeCompare(b.id),
+);
+
+const yayinda = new Map();
+for (const ders of dersler) {
+	const no = Number(ders.id.slice(4, 6));
+	if (!yayinda.has(no)) yayinda.set(no, []);
+	yayinda.get(no).push(ders);
+}
+
+const duraklar = DURAKLAR.map((d, i) => {
+	const fazlar = [];
+	for (let no = d.fazlar[0]; no <= d.fazlar[1]; no++) {
+		const liste = yayinda.get(no) ?? [];
+		fazlar.push({ no, ...FAZLAR[no], yayinda: liste.length, ilk: liste[0] && `${kok}${liste[0].id}/` });
+	}
+	return { ...d, sira: i + 1, aralik: d.fazlar, fazlar };
+});
+---
+
+<ol class="yapi">
+	{
+		duraklar.map((d) => (
+			<li class="yapi-durak">
+				<div class="yapi-durak-baslik">
+					<span class="yapi-seviye">{d.seviye}</span>
+					<div>
+						<strong>{d.ad}</strong>
+						<small>
+							Faz {d.aralik[0]}–{d.aralik[1]} · {d.ozet}
+						</small>
+					</div>
+				</div>
+				<ol class="yapi-fazlar">
+					{d.fazlar.map((f) => (
+						<li class:list={['yapi-faz', { 'yapi-faz-acik': f.yayinda > 0 }]}>
+							<div class="yapi-faz-ust">
+								<span class="yapi-faz-no">Faz {f.no}</span>
+								<strong>{f.ad}</strong>
+								<span class="yapi-durum">
+									{f.yayinda > 0 ? `${f.yayinda} / ${f.ders} ders yayında` : `${f.ders} ders · yakında`}
+								</span>
+							</div>
+							<p class="yapi-hedef">{f.hedef}</p>
+							<dl class="yapi-detay">
+								<dt>Dilbilgisi</dt>
+								<dd>
+									{f.dilbilgisi.map((x) => (
+										<span class="yapi-cip">{x}</span>
+									))}
+								</dd>
+								<dt>Kelime ve konular</dt>
+								<dd>
+									<span class="yapi-cip yapi-cip-kelime">≈ {f.kelime.toLocaleString('tr-TR')} kelime</span>
+									{f.konular.map((x) => (
+										<span class="yapi-cip yapi-cip-konu">{x}</span>
+									))}
+								</dd>
+							</dl>
+							{f.ilk && (
+								<a class="yapi-basla" href={f.ilk}>
+									Faza başla →
+								</a>
+							)}
+						</li>
+					))}
+				</ol>
+			</li>
+		))
+	}
+</ol>

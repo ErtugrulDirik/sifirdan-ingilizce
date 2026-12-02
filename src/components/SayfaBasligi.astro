@@ -1,0 +1,42 @@
+---
+// Starlight'ın sayfa başlığının yerine geçer: başlığı aynen yazar, faz derslerinde altına
+// seviye kutusunu ekler ve derslerdeki etkileşimli öğelerin betiğini yükler.
+// (astro.config.mjs → components.PageTitle)
+import Default from '@astrojs/starlight/components/PageTitle.astro';
+import { FAZLAR } from '../fazlar.mjs';
+import Etkilesim from './Etkilesim.astro';
+
+const BECERI_ADLARI = {
+	dilbilgisi: 'Dilbilgisi',
+	kelime: 'Kelime',
+	dinleme: 'Dinleme',
+	okuma: 'Okuma',
+	yazma: 'Yazma',
+	konusma: 'Konuşma',
+	telaffuz: 'Telaffuz',
+	sinav: 'Sınav',
+};
+
+const { id, data, body } = Astro.locals.starlightRoute.entry;
+const eslesme = /^faz-(\d{2})\//.exec(id);
+const no = eslesme ? Number(eslesme[1]) : null;
+const faz = no !== null ? FAZLAR[no] : null;
+const sure = data.sure ?? Math.max(5, Math.round((body ?? '').split(/\s+/).length / 120 / 5) * 5);
+---
+
+<Default />
+{
+	faz && (
+		<aside class="seviye-kutusu" aria-label="Ders bilgisi">
+			<span class="seviye-rozet">{faz.seviye}</span>
+			<span class="seviye-faz">
+				Faz {no} · {faz.ad}
+			</span>
+			{(data.beceriler ?? []).map((b) => (
+				<span class={`beceri beceri-${b}`}>{BECERI_ADLARI[b]}</span>
+			))}
+			<span class="seviye-sure">≈ {sure} dk</span>
+		</aside>
+	)
+}
+<Etkilesim />

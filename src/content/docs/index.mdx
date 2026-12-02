@@ -1,0 +1,130 @@
+---
+title: Bu seri hakkında
+description: Türkçe anlatımla, sıfırdan C2 seviyesine İngilizce. Dilbilgisi, kelime, dinleme, okuma, yazma ve konuşma; her derste 10–20 soruluk sınav.
+template: splash
+tableOfContents: false
+hero:
+  title: "0'dan İngilizce"
+  tagline: Alfabeden C2'ye, Türkçe anlatımla. Ezberletmez, neden öyle olduğunu gösterir; dinletir, yazdırır, sınar.
+  image:
+    file: ../../assets/basamaklar.svg
+    alt: A1'den C2'ye yükselen basamaklar
+  actions:
+    - text: Başla
+      link: /faz-00/01-yol-haritasi-ve-calisma-yontemi/
+      icon: right-arrow
+    - text: Proje yapısı
+      link: "#proje-yapısı"
+      icon: list-format
+      variant: secondary
+    - text: Neden bu seri?
+      link: "#neden-bu-seri"
+      icon: information
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+import ProjeYapisi from '../../components/ProjeYapisi.astro';
+import Etkilesim from '../../components/Etkilesim.astro';
+import { FAZLAR, TOPLAM_DERS } from '../../fazlar.mjs';
+
+<Etkilesim />
+
+<div class="sayaclar">
+  <div><strong>{Object.keys(FAZLAR).length}</strong><span>faz</span></div>
+  <div><strong>{TOPLAM_DERS}</strong><span>ders</span></div>
+  <div><strong>A1→C2</strong><span>bütün seviyeler</span></div>
+  <div><strong>2.500+</strong><span>sınav sorusu</span></div>
+</div>
+
+## Neden bu seri?
+
+Türkiye'de çoğumuz İngilizceyi ilkokulda görmeye başladı. On yıl, bazen daha fazla. Sonunda çoğumuzun elinde ne kaldı? Ezberlenmiş birkaç kural, "fill in the blanks" alışkanlığı ve bir yabancıyla konuşmak gerektiğinde donup kalmak.
+
+Sebebi tembellik değil, yöntem. Kurallar ezberletildi ama **neden öyle oldukları** anlatılmadı. Kelimeler liste halinde verildi ama hiç **duyulmadı**. Sınavlar beş soruluktu ve hep aynı tipteydi. Dinleme ve yazma "sonra yaparız" diye hiç yapılmadı.
+
+Bu seri o boşluğu doldurmak için var:
+
+- **Türkçe anlatılır, ama Türkçe kafayla değil.** Her kural Türkçeyle karşılaştırılır: neden "I am a student" deyip "I student" demediğimizi, Türkçede olmayan *the*'nin aslında ne iş yaptığını görürsün.
+- **Her örnek dinlenir.** Cümlelerin yanındaki 🔊 butonu, diyalogların oynatıcısı, aksan (Amerikan / İngiliz) ve hız seçimi tarayıcının içinde çalışır.
+- **Gerçek sınavlar.** Her ders 10–20 soruluk bir sınavla biter, her faz 40–60 soruluk bir faz sınavıyla. Cevabı seçtiğin an doğrusunu ve nedenini görürsün; sayfanın köşesindeki çubuk puanını tutar.
+- **Sadece konuşma değil.** Dikte, boşluk doldurma, cümle dönüştürme, hata bulma, çeviri, okuma-anlama ve model cevaplı yazma alıştırmaları var.
+
+## Hemen dene
+
+Aşağıdaki diyaloğu önce **metne bakmadan** dinle. Sonra metni aç, takıldığın yerleri tek tek 🔊 ile tekrar dinle.
+
+```dinle baslik="İlk tanışma" gizli
+Emma: Hi! I'm Emma. What's your name? | Selam! Ben Emma. Senin adın ne?
+Can: Hello, Emma. My name is Can. | Merhaba Emma. Benim adım Can.
+Emma: Nice to meet you, Can. Where are you from? | Tanıştığımıza memnun oldum Can. Nerelisin?
+Can: I'm from Izmir, in Turkey. And you? | İzmirliyim, Türkiye'den. Ya sen?
+Emma: I'm from Manchester. | Ben Manchester'lıyım.
+```
+
+Bir de soru:
+
+**Can nereli?**
+
+- [ ] Manchester
+- [ ] İstanbul
+- [x] İzmir
+- [ ] Ankara
+
+> "I'm from Izmir, in Turkey." İngilizcede şehir adları Türkçe harfler olmadan yazılır: *Izmir*, *Istanbul*.
+
+## Her dersin iskeleti
+
+<div class="iskelet">
+  <div><b>1</b><span><strong>Kavram</strong> Türkçe anlatım: ne, ne zaman, neden?</span></div>
+  <div><b>2</b><span><strong>Yapı</strong> Kuralın tablosu: olumlu, olumsuz, soru.</span></div>
+  <div><b>3</b><span><strong>Örnekler</strong> Hepsi 🔊 ile dinlenebilir, Türkçesiyle.</span></div>
+  <div><b>4</b><span><strong>Türkçe tuzakları</strong> Türklerin en sık yaptığı hatalar.</span></div>
+  <div><b>5</b><span><strong>Kelime</strong> Okunuşu, anlamı ve örnek cümlesiyle.</span></div>
+  <div><b>6</b><span><strong>Dinleme</strong> Önce metinsiz dinle, sonra kontrol et.</span></div>
+  <div><b>7</b><span><strong>Alıştırmalar</strong> Yaz, dönüştür, çevir, düzelt.</span></div>
+  <div><b>8</b><span><strong>Sınav</strong> 10–20 soru, anında puan ve açıklama.</span></div>
+</div>
+
+## Alıştırma türleri
+
+<CardGrid>
+  <Card title="Çoktan seçmeli" icon="list-format">
+    Seçtiğin an doğru cevap ve nedeni açılır. Yanlışın da öğretir.
+  </Card>
+  <Card title="Boşluk doldurma" icon="pencil">
+    Cevabı kendin yazarsın; "Kontrol et" ile tek tek denetlenir.
+  </Card>
+  <Card title="Dikte" icon="comment">
+    Cümleyi dinler, duyduğunu yazarsın. Kulak ile yazımı birlikte çalıştırır.
+  </Card>
+  <Card title="Dinle ve cevapla" icon="seti:audio">
+    Diyalog, anons, röportaj ve ders kaydı; sorular metne bakmadan cevaplanır.
+  </Card>
+  <Card title="Okuma ve yazma" icon="open-book">
+    Seviyeye göre metinler, anlama soruları ve model cevaplı yazma görevleri.
+  </Card>
+  <Card title="Konuşma ve telaffuz" icon="star">
+    Gölgeleme (shadowing), minimal çiftler ve kendini kaydedip karşılaştırma.
+  </Card>
+</CardGrid>
+
+## Proje yapısı
+
+Seri altı durak ve {Object.keys(FAZLAR).length} fazdan oluşur. Her durak bir CEFR seviyesidir; her faz o seviyenin dilbilgisi, kelime ve konu planını taşır. Dersler yayımlandıkça fazın kartında "Faza başla" bağlantısı belirir.
+
+<ProjeYapisi />
+
+## Kurallar
+
+- **Atlama yok.** Bildiğini düşündüğün dersi de oku, sınavını çöz. %80'in altındaysan dersi tekrar et.
+- **Önce dinle, sonra oku.** Dinleme bloklarında metni açmadan önce en az iki kez dinle.
+- **Önce kendin çöz.** Cevaplar ve açıklamalar sen seçtikten sonra açılır; kapalı kutuları çözmeden açma.
+- **Her gün az, ama her gün.** Haftada bir gün üç saat değil, her gün yarım saat.
+
+Dersler faz içinde numaralanır: **1.3**, Faz 1'in 3. dersidir.
+
+<div class="son-cagri">
+  <p>Hazırsan, alfabeden başlayalım.</p>
+  <a href="/faz-00/01-yol-haritasi-ve-calisma-yontemi/">Yolculuğa başla →</a>
+</div>
