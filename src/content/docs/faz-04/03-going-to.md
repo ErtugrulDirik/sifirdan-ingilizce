@@ -158,17 +158,17 @@ watch out | /wɒtʃ ˈaʊt/ | dikkat et | Watch out! A car! | Dikkat! Araba!
 Üç arkadaş yaz tatili planlarından söz ediyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Yaz planları" gizli aksan="en-GB"
-Kate: So, what are you going to do this summer, Murat? | Bu yaz ne yapacaksın Murat?
-Murat: I'm going to work for two months. I want to save money for a car. Then in August I'm going to visit my family in Turkey. | İki ay çalışacağım. Bir araba için para biriktirmek istiyorum. Sonra ağustosta Türkiye'deki ailemi ziyaret edeceğim.
+Kate: So, what are you going to do this summer, Scott? | Bu yaz ne yapacaksın Scott?
+Scott: I'm going to work for two months. I want to save money for a car. Then in August I'm going to visit my family in Ireland. | İki ay çalışacağım. Bir araba için para biriktirmek istiyorum. Sonra ağustosta İrlanda'daki ailemi ziyaret edeceğim.
 Kate: Nice! What about you, Sam? | Ne güzel! Ya sen Sam?
 Sam: My girlfriend and I are going to go camping in Scotland. We're going to walk across the Highlands. | Kız arkadaşım ve ben İskoçya'da kampa gideceğiz. İskoç Dağlık Bölgesi'ni yürüyerek geçeceğiz.
 Kate: Wow. Are you going to stay in a tent every night? | Vay. Her gece çadırda mı kalacaksınız?
 Sam: Yes, we are! It's going to be cold and wet, but I don't care. | Evet! Soğuk ve ıslak olacak ama umurumda değil.
-Murat: And you, Kate? | Ya sen Kate?
+Scott: And you, Kate? | Ya sen Kate?
 Kate: I'm not going to travel this year. I'm going to stay at home and study for my exams. And I'm going to take up yoga. | Bu yıl seyahat etmeyeceğim. Evde kalıp sınavlarıma çalışacağım. Bir de yogaya başlayacağım.
 ```
 
-**1.** Murat neden çalışacak?
+**1.** Scott neden çalışacak?
 
 - [ ] Tatil için
 - [x] Bir araba için para biriktirmek
@@ -176,17 +176,17 @@ Kate: I'm not going to travel this year. I'm going to stay at home and study for
 
 > *I want to save money for a car.*
 
-**2.** Murat ağustosta ne yapacak?
+**2.** Scott ağustosta ne yapacak?
 
-- [x] Türkiye'deki ailesini ziyaret edecek.
+- [x] İrlanda'daki ailesini ziyaret edecek.
 - [ ] İskoçya'ya gidecek.
 - [ ] Yogaya başlayacak.
 
-> *in August I'm going to visit my family in Turkey.*
+> *in August I'm going to visit my family in Ireland.*
 
 **3.** Sam kiminle kampa gidecek?
 
-- [ ] Murat'la
+- [ ] Scott'la
 - [ ] Ailesiyle
 - [x] Kız arkadaşıyla
 
@@ -216,7 +216,7 @@ Kate: I'm not going to travel this year. I'm going to stay at home and study for
 I / visit my grandmother / tomorrow → {{I'm going to visit my grandmother tomorrow.|I am going to visit my grandmother tomorrow.}}
 She / buy a new laptop → {{She's going to buy a new laptop.|She is going to buy a new laptop.}}
 We / have a party / on Saturday → {{We're going to have a party on Saturday.|We are going to have a party on Saturday.}}
-They / move to Izmir → {{They're going to move to Izmir.|They are going to move to Izmir.}}
+They / move to San Diego → {{They're going to move to San Diego.|They are going to move to San Diego.}}
 ```
 
 ### B. Olumsuz ve soru

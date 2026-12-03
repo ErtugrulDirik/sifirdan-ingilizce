@@ -269,7 +269,7 @@ Arkadaşlarınla bir piknik planlıyorsun. Ev arkadaşına 5–6 cümlelik bir m
 <details>
 <summary>Model cevap</summary>
 
-> Hi Ece! For the picnic tomorrow, we've got a lot of bread and plenty of cheese. But there isn't much fruit, so can you buy a few apples and some grapes? We haven't got enough water for eight people. Please get six big bottles. Don't buy too many crisps, they aren't healthy! And we've only got a little coffee. Thanks!
+> Hi Laura! For the picnic tomorrow, we've got a lot of bread and plenty of cheese. But there isn't much fruit, so can you buy a few apples and some grapes? We haven't got enough water for eight people. Please get six big bottles. Don't buy too many crisps, they aren't healthy! And we've only got a little coffee. Thanks!
 
 </details>
 

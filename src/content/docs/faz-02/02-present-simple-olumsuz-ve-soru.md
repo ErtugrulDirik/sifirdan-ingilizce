@@ -103,7 +103,7 @@ Bu derste en çok pratik yapman gereken yer burası. Soru ya da olumsuz kurarken
 ```dinle baslik="to be ve do yan yana"
 Are you a student? Do you study English? | Öğrenci misin? İngilizce mi çalışıyorsun?
 Is she married? Does she have children? | Evli mi? Çocukları var mı?
-I'm not from Ankara. I don't live there. | Ankaralı değilim. Orada yaşamıyorum.
+I'm not from Leeds. I don't live there. | Leeds'ten değilim. Orada yaşamıyorum.
 He isn't hungry. He doesn't want dinner. | Aç değil. Akşam yemeği istemiyor.
 ```
 
@@ -123,7 +123,7 @@ He isn't hungry. He doesn't want dinner. | Aç değil. Akşam yemeği istemiyor.
 | What time | **does** | the film | **start**? | Film kaçta başlıyor? |
 
 ```dinle baslik="Wh- soruları"
-Where do you live? I live in Antalya. | Nerede yaşıyorsun? Antalya'da.
+Where do you live? I live in Miami. | Nerede yaşıyorsun? Miami'de.
 What does she do? She's a lawyer. | Ne iş yapıyor? Avukat.
 How do you go to work? By bus. | İşe nasıl gidiyorsun? Otobüsle.
 What time does the shop open? At nine. | Dükkân kaçta açılıyor? Dokuzda.
@@ -178,22 +178,22 @@ visit | /ˈvɪzɪt/ | ziyaret etmek | Do you visit your parents? | Annenle baban
 
 ## Dinleme: yeni ev arkadaşı
 
-Selim, ev arkadaşı arıyor. Bir aday olan Nina ile konuşuyor. **Metne bakmadan iki kez dinle.**
+Simon, ev arkadaşı arıyor. Bir aday olan Nina ile konuşuyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Ev arkadaşı görüşmesi" gizli aksan="en-GB"
-Selim: So, Nina, what do you do? | Eee Nina, ne iş yapıyorsun?
+Simon: So, Nina, what do you do? | Eee Nina, ne iş yapıyorsun?
 Nina: I'm a nurse. I work at the city hospital. | Hemşireyim. Şehir hastanesinde çalışıyorum.
-Selim: Do you work at night? | Gece çalışıyor musun?
+Simon: Do you work at night? | Gece çalışıyor musun?
 Nina: Yes, I do, but only on Mondays and Tuesdays. | Evet, ama sadece pazartesi ve salı.
-Selim: OK. Do you smoke? | Tamam. Sigara içer misin?
+Simon: OK. Do you smoke? | Tamam. Sigara içer misin?
 Nina: No, I don't. Do you? | Hayır. Sen?
-Selim: No. And do you cook? | Hayır. Yemek yapar mısın?
+Simon: No. And do you cook? | Hayır. Yemek yapar mısın?
 Nina: Yes, I love cooking! But I don't eat meat. I'm vegetarian. | Evet, yemek yapmayı çok severim! Ama et yemem. Vejetaryenim.
-Selim: That's fine. Does your boyfriend visit a lot? | Sorun değil. Erkek arkadaşın çok gelir mi?
+Simon: That's fine. Does your boyfriend visit a lot? | Sorun değil. Erkek arkadaşın çok gelir mi?
 Nina: I don't have a boyfriend! | Erkek arkadaşım yok!
-Selim: Oh, sorry! And how do you go to work? | Ah, pardon! Peki işe nasıl gidiyorsun?
+Simon: Oh, sorry! And how do you go to work? | Ah, pardon! Peki işe nasıl gidiyorsun?
 Nina: I go by bike. Where do you keep bikes here? | Bisikletle. Burada bisikletleri nerede tutuyorsunuz?
-Selim: In the garden. | Bahçede.
+Simon: In the garden. | Bahçede.
 ```
 
 **1.** Nina gece çalışır mı?
@@ -254,7 +254,7 @@ It rains a lot in summer. → {{It doesn't rain a lot in summer.|It does not rai
 You speak French. → {{Do you speak French?}}
 She plays the guitar. → {{Does she play the guitar?}}
 They have children. → {{Do they have children?}}
-Your brother lives in Ankara. → {{Does your brother live in Ankara?}}
+Your brother lives in Leeds. → {{Does your brother live in Leeds?}}
 The film starts at eight. → {{Does the film start at eight?|Does the film start at 8?}}
 ```
 
@@ -287,7 +287,7 @@ She {{isn't}} vegetarian. (olumsuz)
 Kalın bilgiyi soran soruyu yaz.
 
 ```yaz baslik="Soru yaz"
-I live **in Bodrum**. → {{Where do you live?}}
+I live **in Cornwall**. → {{Where do you live?}}
 She gets up **at six**. → {{When does she get up?|What time does she get up?}}
 They go to work **by train**. → {{How do they go to work?}}
 He works **in a bank**. → {{Where does he work?}}
@@ -300,7 +300,7 @@ I learn English **for my job**. → {{Why do you learn English?}}
 She don't like tea. → {{She doesn't like tea.|She does not like tea.}}
 Does he works here? → {{Does he work here?}}
 I not understand. → {{I don't understand.|I do not understand.}}
-Are you live in Izmir? → {{Do you live in Izmir?}}
+Are you live in San Diego? → {{Do you live in San Diego?}}
 Do you like cats? Yes, I like. → {{Yes, I do.}}
 Where you work? → {{Where do you work?}}
 ```
@@ -379,10 +379,10 @@ Do you speak any other languages? | Başka dil konuşur musun?
 
 > Kısa cevapta *do*.
 
-**8.** *Does Can play the guitar?* — "Hayır":
+**8.** *Does Dan play the guitar?* — "Hayır":
 
 - [ ] No, he don't.
-- [ ] No, Can doesn't play.
+- [ ] No, Dan doesn't play.
 - [x] No, he doesn't.
 
 > *he* + *doesn't*.

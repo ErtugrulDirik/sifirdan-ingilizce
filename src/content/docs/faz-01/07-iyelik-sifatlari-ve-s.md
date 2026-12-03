@@ -1,11 +1,11 @@
 ---
 title: "1.7 İyelik sıfatları ve 's"
-description: "my, your, his, her, its, our, their; Türkçe iyelik ekleriyle karşılaştırma (kitabım = my book); his/her ayrımı ve he/she karışıklığı; 's ve s' (Ali's car, my parents' house), it's–its farkı; Whose ...? 20 soruluk sınav."
+description: "my, your, his, her, its, our, their; Türkçe iyelik ekleriyle karşılaştırma (kitabım = my book); his/her ayrımı ve he/she karışıklığı; 's ve s' (Henry's car, my parents' house), it's–its farkı; Whose ...? 20 soruluk sınav."
 beceriler: [dilbilgisi, kelime, dinleme, sinav]
 sure: 50
 ---
 
-Türkçede sahipliği eklerle gösteririz: *kitab**ım**, kitab**ın**, kitab**ı***. İngilizcede ek yoktur; ismin önüne **ayrı bir kelime** gelir: ***my** book, **your** book, **his** book*. Bu derste bu kelimeleri ve "Ali'nin arabası" gibi isimle sahipliği gösteren **'s** yapısını öğreneceğiz.
+Türkçede sahipliği eklerle gösteririz: *kitab**ım**, kitab**ın**, kitab**ı***. İngilizcede ek yoktur; ismin önüne **ayrı bir kelime** gelir: ***my** book, **your** book, **his** book*. Bu derste bu kelimeleri ve "Henry'nin arabası" gibi isimle sahipliği gösteren **'s** yapısını öğreneceğiz.
 
 ## Kavram: ek yerine kelime
 
@@ -52,14 +52,14 @@ Their children are at school. | Çocukları okulda.
 
 Bu, Türkçe konuşanların İngilizcede **en sık** yaptığı hatalardan biridir. Kural basit: sahibe bak.
 
-- Sahip **erkek** → **his**: *Ali and **his** sister* (Ali ve kız kardeşi)
-- Sahip **kadın** → **her**: *Ayşe and **her** brother* (Ayşe ve erkek kardeşi)
+- Sahip **erkek** → **his**: *Henry and **his** sister* (Henry ve kız kardeşi)
+- Sahip **kadın** → **her**: *Alice and **her** brother* (Alice ve erkek kardeşi)
 
-Dikkat: **eşyaya değil, sahibe** bakılır! *her brother*: kardeş erkek ama sahibi (Ayşe) kadın → *her*.
+Dikkat: **eşyaya değil, sahibe** bakılır! *her brother*: kardeş erkek ama sahibi (Alice) kadın → *her*.
 
 ```dinle baslik="Sahibe bak"
-Ali and his sister. | Ali ve kız kardeşi.
-Ayşe and her brother. | Ayşe ve erkek kardeşi.
+Henry and his sister. | Henry ve kız kardeşi.
+Alice and her brother. | Alice ve erkek kardeşi.
 Mr Brown is with his wife. | Bay Brown eşiyle birlikte.
 Mrs Brown is with her husband. | Bayan Brown kocasıyla birlikte.
 ```
@@ -70,17 +70,17 @@ Mrs Brown is with her husband. | Bayan Brown kocasıyla birlikte.
 
 ## Yapı 2: 's ile sahiplik
 
-Sahip bir **isimse** (Ali, annem, öğretmen), İngilizcede **'s** eklenir. Türkçedeki *-in* ekine benzer, ama kesme işaretiyle:
+Sahip bir **isimse** (Henry, annem, öğretmen), İngilizcede **'s** eklenir. Türkçedeki *-in* ekine benzer, ama kesme işaretiyle:
 
 | Türkçe | İngilizce |
 | --- | --- |
-| Ali'**nin** arabası | Ali**'s** car |
+| Henry'**nin** arabası | Henry**'s** car |
 | annem**in** adı | my mother**'s** name |
 | öğretmen**in** çantası | the teacher**'s** bag |
 
 ```dinle baslik="'s ile sahiplik"
-This is Ali's car. | Bu Ali'nin arabası.
-My mother's name is Fatma. | Annemin adı Fatma.
+This is Henry's car. | Bu Henry'nin arabası.
+My mother's name is Victoria. | Annemin adı Victoria.
 The teacher's bag is on the desk. | Öğretmenin çantası masada.
 Where is Emma's phone? | Emma'nın telefonu nerede?
 ```
@@ -96,7 +96,7 @@ Where is Emma's phone? | Emma'nın telefonu nerede?
 
 Düzensiz çoğullar -s ile bitmediği için **'s** alır: *the children**'s** toys*, *women**'s** clothes*, *people**'s** names*.
 
-Okunuşta *'s* çoğul *-s* ile aynı üç sesi verir (1.4): *Mark's* /s/, *Ali's* /z/, *James's* /ɪz/.
+Okunuşta *'s* çoğul *-s* ile aynı üç sesi verir (1.4): *Mark's* /s/, *Henry's* /z/, *James's* /ɪz/.
 
 ### 's'nin üç anlamı
 
@@ -106,7 +106,7 @@ Okunuşta *'s* çoğul *-s* ile aynı üç sesi verir (1.4): *Mark's* /s/, *Ali'
 | --- | --- |
 | *She**'s** a doctor.* | **is** (*She is*) |
 | *He**'s** got a car.* | **has** (*He has got*) — 2.7'de |
-| *Ali**'s** car* | **sahiplik** |
+| *Henry**'s** car* | **sahiplik** |
 
 ## it's mi, its mi?
 
@@ -130,7 +130,7 @@ They're my friends. Their house is there. | Onlar arkadaşlarım. Evleri orada.
 *Whose* /huːz/ = kimin. Cevapta *'s* ya da iyelik sıfatı kullanılır.
 
 ```dinle baslik="Whose?"
-Whose bag is this? It's Selin's. | Bu kimin çantası? Selin'in.
+Whose bag is this? It's Clara's. | Bu kimin çantası? Clara'nın.
 Whose keys are these? They're my father's. | Bunlar kimin anahtarları? Babamın.
 Whose car is that? It's our neighbour's. | Şu kimin arabası? Komşumuzun.
 ```
@@ -141,9 +141,9 @@ Whose car is that? It's our neighbour's. | Şu kimin arabası? Komşumuzun.
 
 | Yanlış | Doğru | Neden? |
 | --- | --- | --- |
-| ~~Ayşe and his brother~~ | **Ayşe and her brother** | Sahip kadın → *her*. |
-| ~~the car of Ali~~ | **Ali's car** | Kişilerde *'s* kullanılır. |
-| ~~Ali car~~ | **Ali's car** | Sahiplik eki şart. |
+| ~~Alice and his brother~~ | **Alice and her brother** | Sahip kadın → *her*. |
+| ~~the car of Henry~~ | **Henry's car** | Kişilerde *'s* kullanılır. |
+| ~~Henry car~~ | **Henry's car** | Sahiplik eki şart. |
 | ~~my parent's house~~ (ikisi kastediliyorsa) | **my parents' house** | Çoğulda *s'*. |
 | ~~The dog wants it's food.~~ | **its food** | *it is* değil. |
 | ~~Your late.~~ | **You're late.** | *you are*. |
@@ -162,7 +162,7 @@ toy | /tɔɪ/ | oyuncak | The children's toys are everywhere. | Çocukların oyu
 clothes | /kləʊðz/ | kıyafet | Her clothes are new. | Kıyafetleri yeni.
 bowl | /bəʊl/ | kase, mama kabı | The cat's bowl is empty. | Kedinin kabı boş.
 # İnsanlar
-friend | /frend/ | arkadaş | Can is my friend. | Can benim arkadaşım.
+friend | /frend/ | arkadaş | Dan is my friend. | Dan benim arkadaşım.
 neighbour | /ˈneɪbə/ | komşu | Our neighbour is a doctor. | Komşumuz doktor.
 boss | /bɒs/ | patron | My boss is very kind. | Patronum çok nazik.
 husband | /ˈhʌzbənd/ | koca, eş | Her husband is Italian. | Kocası İtalyan.
@@ -175,7 +175,7 @@ pet | /pet/ | evcil hayvan | Their pet is a rabbit. | Evcil hayvanları bir tav�
 whose | /huːz/ | kimin | Whose pen is this? | Bu kimin kalemi?
 favourite | /ˈfeɪvərɪt/ | en sevdiği | My favourite colour is green. | En sevdiğim renk yeşil.
 birthday | /ˈbɜːθdeɪ/ | doğum günü | Today is my sister's birthday. | Bugün kız kardeşimin doğum günü.
-surname | /ˈsɜːneɪm/ | soyadı | Her surname is Kaya. | Soyadı Kaya.
+surname | /ˈsɜːneɪm/ | soyadı | Her surname is Brooks. | Soyadı Brooks.
 email | /ˈiːmeɪl/ | e-posta | What's his email address? | Onun e-posta adresi ne?
 ```
 
@@ -233,8 +233,8 @@ Leo: It's the teacher's book. It's your book, Mrs Hill! | Öğretmenin kitabı. 
 ```yaz baslik="Doğru iyelik sıfatını yaz"
 I have a car. {{My}} car is red.
 You have a bag. {{Your}} bag is big.
-Ali has a phone. {{His}} phone is new.
-Zeynep has a cat. {{Her}} cat is white.
+Henry has a phone. {{His}} phone is new.
+Rosie has a cat. {{Her}} cat is white.
 We have a house. {{Our}} house is old.
 They have a dog. {{Their}} dog is black.
 The dog has a bowl. {{Its}} bowl is empty.
@@ -245,7 +245,7 @@ Mrs Ak and {{her}} husband are teachers.
 ### B. 's ya da s'
 
 ```yaz baslik="Sahipliği yaz"
-Ali / car → {{Ali's car}}
+Henry / car → {{Henry's car}}
 my mother / name → {{my mother's name}}
 the teacher / bag → {{the teacher's bag}}
 my parents / house → {{my parents' house}}
@@ -268,7 +268,7 @@ Is this {{your}} pen?
 
 ```yaz baslik="Soru kur ve cevapla"
 (bag / this?) → {{Whose bag is this?}}
-(It / Selin) → {{It's Selin's.|It is Selin's.|It's Selin's bag.|It is Selin's bag.}}
+(It / Clara) → {{It's Clara's.|It is Clara's.|It's Clara's bag.|It is Clara's bag.}}
 (keys / these?) → {{Whose keys are these?}}
 (They / my father) → {{They're my father's.|They are my father's.|They're my father's keys.|They are my father's keys.}}
 ```
@@ -276,12 +276,12 @@ Is this {{your}} pen?
 ### E. Çeviri
 
 ```yaz baslik="Türkçeden İngilizceye"
-Benim adım Deniz. → {{My name is Deniz.|My name's Deniz.}}
+Benim adım Natalie. → {{My name is Natalie.|My name's Natalie.}}
 Onun (kadın) kocası İtalyan. → {{Her husband is Italian.|Her husband's Italian.}}
-Ali'nin kız kardeşi doktor. → {{Ali's sister is a doctor.}}
+Henry'nin kız kardeşi doktor. → {{Henry's sister is a doctor.}}
 Evimiz büyük değil. → {{Our house isn't big.|Our house is not big.|Our house's not big.}}
 Bu kimin telefonu? → {{Whose phone is this?}}
-Onların çocukları İzmir'de. → {{Their children are in Izmir.}}
+Onların çocukları San Diego'da. → {{Their children are in San Diego.}}
 ```
 
 ### F. Dikte
@@ -290,7 +290,7 @@ Onların çocukları İzmir'de. → {{Their children are in Izmir.}}
 {{Her}} brother is a doctor.
 This is {{my}} father's car.
 {{Whose}} book is this?
-{{Their}} house is in Ankara.
+{{Their}} house is in Leeds.
 {{Its}} name is Max.
 ```
 
@@ -298,7 +298,7 @@ This is {{my}} father's car.
 
 20 soru. %80 (16 doğru) altındaysan *his/her* ve *'s/s'* bölümlerini tekrar et.
 
-**1.** I'm Ali. ___ surname is Kaya.
+**1.** I'm Henry. ___ surname is Brooks.
 
 - [ ] I
 - [x] My
@@ -306,13 +306,13 @@ This is {{my}} father's car.
 
 > *I* → *my*.
 
-**2.** Elif and ___ brother are students.
+**2.** Helen and ___ brother are students.
 
 - [ ] his
 - [x] her
 - [ ] its
 
-> Sahip Elif (kadın) → *her*.
+> Sahip Helen (kadın) → *her*.
 
 **3.** Mr Smith is with ___ daughter.
 
@@ -338,11 +338,11 @@ This is {{my}} father's car.
 
 > *their* = onların. *there* = orada.
 
-**6.** "Ali'nin arabası" hangisi?
+**6.** "Henry'nin arabası" hangisi?
 
-- [ ] the car of Ali
-- [x] Ali's car
-- [ ] Ali car
+- [ ] the car of Henry
+- [x] Henry's car
+- [ ] Henry car
 
 > Kişilerde *'s*.
 
@@ -376,7 +376,7 @@ This is {{my}} father's car.
 
 > *It is cold* → *It's*.
 
-**11.** ___ bag is this? — It's Can's.
+**11.** ___ bag is this? — It's Dan's.
 
 - [ ] Who's
 - [x] Whose
@@ -392,13 +392,13 @@ This is {{my}} father's car.
 
 > *She is my friend.*
 
-**13.** *This is Emre's bike.* cümlesindeki *'s* nedir?
+**13.** *This is Harry's bike.* cümlesindeki *'s* nedir?
 
 - [ ] is
 - [ ] has
 - [x] sahiplik
 
-> Emre'nin bisikleti.
+> Harry'nin bisikleti.
 
 **14.** Hangisi doğru?
 
@@ -425,32 +425,32 @@ This is {{my}} father's car.
 Şimdi dinle ve son dört soruyu cevapla.
 
 ```dinle baslik="Sınav dinlemesi" gizli
-This is a photo of my family. That's my brother, Can, and his wife, Lena. | Bu ailemin fotoğrafı. Şu kardeşim Can ve eşi Lena.
+This is a photo of my family. That's my brother, Dan, and his wife, Lena. | Bu ailemin fotoğrafı. Şu kardeşim Dan ve eşi Lena.
 Lena's from Germany. Their son is Max. He's five. | Lena Almanya'dan. Oğulları Max. Beş yaşında.
-And that's my sister, Ece. Her husband isn't in the photo. | Şu da kız kardeşim Ece. Kocası fotoğrafta değil.
+And that's my sister, Laura. Her husband isn't in the photo. | Şu da kız kardeşim Laura. Kocası fotoğrafta değil.
 And this is our dog. Its name is Duman. | Bu da bizim köpeğimiz. Adı Duman.
 ```
 
 **17.** Lena kim?
 
 - [ ] Konuşanın kız kardeşi
-- [x] Can'ın eşi
-- [ ] Ece'nin kızı
+- [x] Dan'ın eşi
+- [ ] Laura'nın kızı
 
-> *my brother, Can, and his wife, Lena*.
+> *my brother, Dan, and his wife, Lena*.
 
 **18.** Max kimin oğlu?
 
-- [x] Can ve Lena'nın
-- [ ] Ece'nin
+- [x] Dan ve Lena'nın
+- [ ] Laura'nın
 - [ ] Konuşanın
 
 > *Their son is Max.*
 
 **19.** Fotoğrafta kim yok?
 
-- [ ] Can
-- [x] Ece'nin kocası
+- [ ] Dan
+- [x] Laura'nın kocası
 - [ ] Köpek
 
 > *Her husband isn't in the photo.*

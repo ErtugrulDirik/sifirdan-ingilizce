@@ -274,7 +274,7 @@ Guard: Right. I'm calling my colleagues now. | Tamam. Şimdi meslektaşlarımı 
 ```yaz baslik="Doğru fiil"
 It's raining. {{Put on}} your raincoat.
 Can I {{try on}} these boots, please?
-In Turkish homes, we {{take off}} our shoes at the door.
+In Japanese homes, people {{take off}} their shoes at the door.
 She always {{wears}} black. It's her favourite colour.
 This shirt doesn't {{fit}}. It's too big.
 ```
@@ -323,7 +323,7 @@ Bir aile üyeni ya da arkadaşını 1 dakika anlat: görünüşü (*look like*),
 <details>
 <summary>Model cevap</summary>
 
-> I want to describe my best friend, Burak. He's in his late twenties. He's tall and quite muscular because he goes to the gym every day. He's got short dark hair and a beard, and he wears glasses. He usually wears jeans, a plain T-shirt and white trainers, but at work he wears a suit. Burak is very funny and generous. He always pays for coffee! He's a bit impatient in traffic, but he's a really kind person.
+> I want to describe my best friend, Chris. He's in his late twenties. He's tall and quite muscular because he goes to the gym every day. He's got short dark hair and a beard, and he wears glasses. He usually wears jeans, a plain T-shirt and white trainers, but at work he wears a suit. Chris is very funny and generous. He always pays for coffee! He's a bit impatient in traffic, but he's a really kind person.
 
 </details>
 

@@ -99,7 +99,7 @@ Kanıt yok; sadece senin **fikrin**, **inancın**, **tahminin**. Bu yüzden ço�
 | I hope ... | *I hope you'll enjoy it.* |
 
 ```dinle baslik="Tahmin"
-I think Turkey will win the match. | Bence Türkiye maçı kazanacak.
+I think England will win the match. | Bence İngiltere maçı kazanacak.
 I don't think it'll be expensive. | Pahalı olacağını sanmıyorum.
 You'll love this film. | Bu filme bayılacaksın.
 In 2050, people will probably live longer. | 2050'de insanlar muhtemelen daha uzun yaşayacak.
@@ -176,19 +176,19 @@ We'll see. | /wiːl ˈsiː/ | Bakarız. Göreceğiz. | Maybe. We'll see. | Belki
 
 ## Dinleme: taşınma günü
 
-Ece yeni evine taşınıyor ve arkadaşı Tom yardım etmeye gelmiş. **Metne bakmadan iki kez dinle.**
+Laura yeni evine taşınıyor ve arkadaşı Tom yardım etmeye gelmiş. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Taşınma günü" gizli aksan="en-GB"
 Tom: Wow, there are a lot of boxes! Where shall I put this one? | Vay, çok kutu var! Bunu nereye koyayım?
-Ece: That's books. Put it in the living room, please. | O kitaplar. Oturma odasına koy lütfen.
+Laura: That's books. Put it in the living room, please. | O kitaplar. Oturma odasına koy lütfen.
 Tom: OK. This one's really heavy. | Tamam. Bu gerçekten ağır.
-Ece: Wait, I'll help you. | Bekle, sana yardım edeyim.
+Laura: Wait, I'll help you. | Bekle, sana yardım edeyim.
 Tom: Thanks. Oh, your phone's ringing. | Teşekkürler. Ah, telefonun çalıyor.
-Ece: Can you answer it? My hands are full. | Açabilir misin? Ellerim dolu.
+Laura: Can you answer it? My hands are full. | Açabilir misin? Ellerim dolu.
 Tom: Sure. Hello? ... It's your mum. She says she'll come at six with some food. | Tabii. Alo? ... Annen. Saat altıda yemekle geleceğini söylüyor.
-Ece: Great! I'm so hungry. I won't cook tonight! | Harika! Çok açım. Bu akşam yemek yapmayacağım!
+Laura: Great! I'm so hungry. I won't cook tonight! | Harika! Çok açım. Bu akşam yemek yapmayacağım!
 Tom: Do you think we'll finish today? | Sence bugün bitirebilir miyiz?
-Ece: I don't think so. There are too many boxes. But I'm sure it'll be OK by the weekend. I promise I'll buy you dinner next week! | Sanmıyorum. Çok fazla kutu var. Ama hafta sonuna kadar her şeyin tamam olacağına eminim. Söz, gelecek hafta sana yemek ısmarlayacağım!
+Laura: I don't think so. There are too many boxes. But I'm sure it'll be OK by the weekend. I promise I'll buy you dinner next week! | Sanmıyorum. Çok fazla kutu var. Ama hafta sonuna kadar her şeyin tamam olacağına eminim. Söz, gelecek hafta sana yemek ısmarlayacağım!
 ```
 
 **1.** Kitap kutusu nereye gidecek?
@@ -199,7 +199,7 @@ Ece: I don't think so. There are too many boxes. But I'm sure it'll be OK by the
 
 > *Put it in the living room.*
 
-**2.** Ece neden telefonu açamıyor?
+**2.** Laura neden telefonu açamıyor?
 
 - [x] Elleri dolu.
 - [ ] Telefonu bulamıyor.
@@ -215,14 +215,14 @@ Ece: I don't think so. There are too many boxes. But I'm sure it'll be OK by the
 
 > *she'll come at six*
 
-**4.** Ece bugün bitireceklerini düşünüyor mu?
+**4.** Laura bugün bitireceklerini düşünüyor mu?
 
 - [ ] Evet
 - [x] Hayır
 
 > *I don't think so.*
 
-**5.** Ece Tom'a ne söz veriyor?
+**5.** Laura Tom'a ne söz veriyor?
 
 - [ ] Kutuları kendisi taşıyacak.
 - [ ] Ona kitap verecek.
@@ -466,5 +466,5 @@ Lisa: I don't think I'll have room! | Yerim kalacağını sanmıyorum!
 > *I don't think I'll have room!* (*room* = yer)
 
 :::note[Bir sonraki ders]
-4.5'te geleceğin üçüncü yolunu öğreneceğiz: Present Continuous ile kesinleşmiş planlar (*I'm meeting Ali at six*). Sonra üç biçimi tek bir tabloda ve bir karar ağacında karşılaştıracağız.
+4.5'te geleceğin üçüncü yolunu öğreneceğiz: Present Continuous ile kesinleşmiş planlar (*I'm meeting Henry at six*). Sonra üç biçimi tek bir tabloda ve bir karar ağacında karşılaştıracağız.
 :::

@@ -115,7 +115,7 @@ We regret to announce that flight DL 402 to New York is delayed because of bad w
 ```
 
 ```dinle baslik="Anons 4" gizli aksan="en-GB"
-This is the final call for passenger Mehmet Demir, travelling to Berlin on flight LH 1301. Please go immediately to gate 9, where the gate is now closing. | Bu, LH 1301 sefer sayılı uçuşla Berlin'e seyahat eden yolcu Mehmet Demir için son çağrıdır. Lütfen hemen 9 numaralı kapıya gidin, kapı şimdi kapanıyor.
+This is the final call for passenger Philip Hill, travelling to Berlin on flight LH 1301. Please go immediately to gate 9, where the gate is now closing. | Bu, LH 1301 sefer sayılı uçuşla Berlin'e seyahat eden yolcu Philip Hill için son çağrıdır. Lütfen hemen 9 numaralı kapıya gidin, kapı şimdi kapanıyor.
 ```
 
 **1.** Londra uçuşu hangi kapıdan biniyor?
@@ -142,7 +142,7 @@ This is the final call for passenger Mehmet Demir, travelling to Berlin on fligh
 
 > *because of bad weather*
 
-**4.** Mehmet Demir nereye uçuyor?
+**4.** Philip Hill nereye uçuyor?
 
 - [ ] Roma
 - [ ] Londra
@@ -198,8 +198,8 @@ Guest: A double room, please, with a sea view if possible. | Çift kişilik lüt
 Receptionist: Let me check. Yes, we have a double room with a sea view. It's 120 pounds per night. | Bakayım. Evet, deniz manzaralı çift kişilik odamız var. Gecelik 120 pound.
 Guest: Is breakfast included? | Kahvaltı dahil mi?
 Receptionist: Yes, it is. Could I have your name, please? | Evet. Adınızı alabilir miyim lütfen?
-Guest: It's Deniz Kaya. That's K-A-Y-A. | Deniz Kaya. K-A-Y-A.
-Receptionist: Thank you, Ms Kaya. Your room is booked. Check-in is from two o'clock. | Teşekkürler Kaya Hanım. Odanız ayrıldı. Giriş saat ikiden itibaren.
+Guest: It's Natalie Brooks. That's B-R-O-O-K-S. | Natalie Brooks. B-R-O-O-K-S.
+Receptionist: Thank you, Ms Brooks. Your room is booked. Check-in is from two o'clock. | Teşekkürler Bayan Brooks. Odanız ayrıldı. Giriş saat ikiden itibaren.
 ```
 
 ### Şikâyet etmek

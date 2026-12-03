@@ -13,7 +13,7 @@ Faz 3'ün son öğretim dersi. Past Simple'ı, düzensiz fiilleri, sıra kelimel
 
 | Bölüm | İçerik | Uzunluk | Örnek cümleler |
 | --- | --- | --- | --- |
-| **1. Giriş** | Ne zaman? Nerede? Kim? Hava, ortam | 1–2 cümle | *It happened last summer. I was on holiday in Bodrum with my family.* |
+| **1. Giriş** | Ne zaman? Nerede? Kim? Hava, ortam | 1–2 cümle | *It happened last summer. I was on holiday in Cornwall with my family.* |
 | **2. Olay** | Ne oldu? Olaylar sırayla; bir sorun ya da sürpriz | 4–6 cümle | *One morning, we went to the beach. Suddenly, ...* |
 | **3. Son** | Nasıl bitti? Nasıl hissettin? Ne öğrendin? | 1–2 cümle | *In the end, ... I'll never forget that day.* |
 
@@ -198,7 +198,7 @@ Hayatında unutamadığın bir günü anlat: komik, korkutucu, mutlu ya da utand
 
 > **My first day at work**
 >
-> It happened five years ago. It was my first day at a big bank in Ankara, and I was really nervous.
+> It happened five years ago. It was my first day at a big bank in Leeds, and I was really nervous.
 >
 > I woke up early and put on my new suit. When I arrived at the office, I went to a meeting with my new boss. At first, everything was fine. Suddenly, I knocked over my coffee, and it went all over her white shirt! I was so embarrassed. I wanted to run away.
 >
@@ -244,7 +244,7 @@ Kendini kaydet ve dinle: Birinci bölümde her cümlede *am/is/are + -ing* var m
 
 15 soru. %80 (12 doğru) altındaysan bağlaç tablosunu ve *after / after that* kutusunu tekrar et.
 
-**1.** ___ I was a child, I lived in Konya.
+**1.** ___ I was a child, I lived in York.
 
 - [x] When
 - [ ] Suddenly

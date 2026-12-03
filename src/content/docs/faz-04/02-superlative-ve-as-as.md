@@ -5,7 +5,7 @@ beceriler: [dilbilgisi, dinleme, kelime, sinav]
 sure: 55
 ---
 
-4.1'de iki şeyi karşılaştırdık: *Ankara İzmir'den büyük.* Peki üç ya da daha fazla şey arasında **en**'i söylemek istersek? *İstanbul Türkiye'nin **en** büyük şehri.* Bunun için **superlative** kullanılır. Dersin ikinci yarısında da **eşitliği** anlatacağız: *Ali Can **kadar** uzun.*
+4.1'de iki şeyi karşılaştırdık: *Londra Leeds'ten büyük.* Peki üç ya da daha fazla şey arasında **en**'i söylemek istersek? *Sydney Avustralya'nın **en** büyük şehri.* Bunun için **superlative** kullanılır. Dersin ikinci yarısında da **eşitliği** anlatacağız: *Henry Dan **kadar** uzun.*
 
 ## Kavram
 
@@ -33,7 +33,7 @@ Yazım kuralları 4.1'deki *-er* kurallarıyla aynı.
 
 ```dinle baslik="the -est"
 Mount Everest is the highest mountain in the world. | Everest dünyanın en yüksek dağı.
-July is the hottest month in Turkey. | Temmuz Türkiye'nin en sıcak ayı.
+July is the hottest month in Spain. | Temmuz İspanya'nın en sıcak ayı.
 This is the cheapest hotel in the city. | Bu şehrin en ucuz oteli.
 Who's the oldest person in your family? | Ailenin en yaşlısı kim?
 That was the easiest exam of the year. | Yılın en kolay sınavıydı.
@@ -43,7 +43,7 @@ That was the easiest exam of the year. | Yılın en kolay sınavıydı.
 
 ```dinle baslik="the most"
 This is the most expensive restaurant in town. | Bu şehrin en pahalı restoranı.
-She's the most famous singer in Turkey. | Türkiye'nin en ünlü şarkıcısı.
+She's the most famous singer in Britain. | Britanya'nın en ünlü şarkıcısı.
 It was the most beautiful day of my life. | Hayatımın en güzel günüydü.
 What's the most dangerous animal in the world? | Dünyanın en tehlikeli hayvanı hangisi?
 ```
@@ -93,7 +93,7 @@ It was the worst hotel I've ever stayed in. | Kaldığım en kötü oteldi.
 
 | Kalıp | Anlam | Örnek |
 | --- | --- | --- |
-| **as + sıfat + as** | kadar (eşit) | *Ali is **as tall as** Can.* (Ali Can kadar uzun.) |
+| **as + sıfat + as** | kadar (eşit) | *Henry is **as tall as** Dan.* (Henry Dan kadar uzun.) |
 | **not as + sıfat + as** | kadar değil | *My car is**n't as fast as** yours.* (Arabam seninki kadar hızlı değil.) |
 | **the same as** | aynı | *My phone is **the same as** yours.* |
 | **the same + isim + as** | aynı ... | *He's **the same age as** me.* (Benimle aynı yaşta.) |
@@ -103,14 +103,14 @@ It was the worst hotel I've ever stayed in. | Kaldığım en kötü oteldi.
 ```dinle baslik="as ... as"
 My sister is as tall as my mother now. | Kız kardeşim artık annem kadar uzun.
 The film wasn't as good as the book. | Film kitap kadar iyi değildi.
-Ankara isn't as crowded as Istanbul. | Ankara İstanbul kadar kalabalık değil.
+Leeds isn't as crowded as Sydney. | Leeds Sydney kadar kalabalık değil.
 I'm the same age as my husband. | Kocamla aynı yaştayım.
-Life in London is very different from life in Konya. | Londra'da hayat Konya'dakinden çok farklı.
+Life in London is very different from life in York. | Londra'da hayat York'takından çok farklı.
 ```
 
 :::tip[not as ... as = daha az]
 *not as ... as* aslında bir comparative'in tersidir ve çok kibar bir yoldur:
-*Ankara isn't as big as Istanbul.* = *Istanbul is bigger than Ankara.*
+*Leeds isn't as big as Sydney.* = *Sydney is bigger than Leeds.*
 *My English isn't as good as yours.* (Senin kadar iyi değil.) kulağa *Your English is better than mine.* kadar doğrudan gelmez.
 :::
 
@@ -143,7 +143,7 @@ desert | /ˈdezət/ | çöl | the biggest desert | en büyük çöl
 lake | /leɪk/ | göl | the deepest lake | en derin göl
 continent | /ˈkɒntɪnənt/ | kıta | Asia is the largest continent. | Asya en büyük kıta.
 population | /ˌpɒpjuˈleɪʃn/ | nüfus | the largest population | en kalabalık nüfus
-capital | /ˈkæpɪtl/ | başkent | Ankara is the capital. | Başkent Ankara.
+capital | /ˈkæpɪtl/ | başkent | London is the capital. | Başkent Londra.
 planet | /ˈplænɪt/ | gezegen | the biggest planet | en büyük gezegen
 # Sıfatlar
 high | /haɪ/ | yüksek | the highest building | en yüksek bina
@@ -240,7 +240,7 @@ important → {{the most important}}
 ### B. in mı, of mu?
 
 ```yaz baslik="in / of"
-It's the biggest city {{in}} Turkey.
+It's the biggest city {{in}} Australia.
 It was the best day {{of}} my life.
 He's the tallest boy {{in}} the class.
 January is the coldest month {{of}} the year.
@@ -252,7 +252,7 @@ This is the cheapest {{of}} the three hotels.
 Cümleyi *not as ... as* ile yeniden yaz.
 
 ```yaz baslik="not as ... as"
-Istanbul is bigger than Ankara. → Ankara {{isn't as big as|is not as big as}} Istanbul.
+Sydney is bigger than Leeds. → Leeds {{isn't as big as|is not as big as}} Sydney.
 A car is faster than a bike. → A bike {{isn't as fast as|is not as fast as}} a car.
 The book is better than the film. → The film {{isn't as good as|is not as good as}} the book.
 ```
@@ -273,7 +273,7 @@ Ailende ya da arkadaşlarının arasında kim *en ...*? Altı cümle söyle: *th
 <details>
 <summary>Örnek cevap</summary>
 
-> In my family, my grandfather is the oldest. He's eighty-two. My little cousin Defne is the youngest. My brother is the tallest, but he's also the laziest! My mother is the best cook in the family, and my father is the funniest. I'm the same age as my cousin Emre, but I'm not as tall as him.
+> In my family, my grandfather is the oldest. He's eighty-two. My little cousin Isabel is the youngest. My brother is the tallest, but he's also the laziest! My mother is the best cook in the family, and my father is the funniest. I'm the same age as my cousin Harry, but I'm not as tall as him.
 
 </details>
 
@@ -337,11 +337,11 @@ Ailende ya da arkadaşlarının arasında kim *en ...*? Altı cümle söyle: *th
 
 > y → iest.
 
-**8.** "Ali Can kadar uzun." hangisi?
+**8.** "Henry Dan kadar uzun." hangisi?
 
-- [ ] Ali is as taller as Can.
-- [x] Ali is as tall as Can.
-- [ ] Ali is as tall than Can.
+- [ ] Henry is as taller as Dan.
+- [x] Henry is as tall as Dan.
+- [ ] Henry is as tall than Dan.
 
 > *as* + yalın sıfat + *as*.
 
@@ -377,11 +377,11 @@ Ailende ya da arkadaşlarının arasında kim *en ...*? Altı cümle söyle: *th
 
 > Kalıp.
 
-**13.** *Ankara isn't as big as Istanbul.* hangisiyle aynı anlamda?
+**13.** *Leeds isn't as big as Sydney.* hangisiyle aynı anlamda?
 
-- [ ] Ankara is bigger than Istanbul.
-- [x] Istanbul is bigger than Ankara.
-- [ ] Ankara and Istanbul are the same size.
+- [ ] Leeds is bigger than Sydney.
+- [x] Sydney is bigger than Leeds.
+- [ ] Leeds and Sydney are the same size.
 
 > *not as ... as* = daha az.
 

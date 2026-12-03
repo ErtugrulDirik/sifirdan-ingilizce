@@ -16,19 +16,19 @@ Türkçede *Memnun oldum* ile *N'aber* arasında büyük fark vardır. İngilizc
 | Selam | *Good morning. / Hello.* | *Hi! / Hey!* |
 | Hal hatır | *How are you?* | *How's it going? / How are you doing?* |
 | Cevap | *Very well, thank you. And you?* | *Good, thanks! You? / Not bad.* |
-| Kendini tanıtma | *My name is Ahmet Yılmaz.* | *I'm Ahmet.* |
+| Kendini tanıtma | *My name is Kevin Wilson.* | *I'm Kevin.* |
 | Memnuniyet | *Pleased to meet you. / It's a pleasure.* | *Nice to meet you.* |
 | Hitap | *Mr Smith, Mrs Smith, Ms Smith, Dr Smith* | Ön ad: *John, Sarah* |
 
 ```dinle baslik="Resmî"
-Good morning. My name is Ahmet Yılmaz. | Günaydın. Adım Ahmet Yılmaz.
-Pleased to meet you, Mr Yılmaz. I'm Sarah Jones. | Tanıştığıma memnun oldum Bay Yılmaz. Ben Sarah Jones.
+Good morning. My name is Kevin Wilson. | Günaydın. Adım Kevin Wilson.
+Pleased to meet you, Mr Wilson. I'm Sarah Jones. | Tanıştığıma memnun oldum Bay Wilson. Ben Sarah Jones.
 How do you do? | Memnun oldum. (çok resmî)
 How are you? Very well, thank you. And you? | Nasılsınız? Çok iyiyim, teşekkür ederim. Ya siz?
 ```
 
 ```dinle baslik="Gündelik"
-Hi! I'm Ahmet. | Selam! Ben Ahmet.
+Hi! I'm Kevin. | Selam! Ben Kevin.
 Hey, I'm Sarah. Nice to meet you! | Selam, ben Sarah. Memnun oldum!
 How's it going? Good, thanks. You? | N'aber? İyi, sağ ol. Sen?
 Not bad. | Fena değil.
@@ -48,16 +48,16 @@ Not bad. | Fena değil.
 | **Miss** | evlenmemiş genç kadın | /mɪs/ |
 | **Dr** | doktor | /ˈdɒktə/ |
 
-Hitap **soyadıyla** kullanılır: *Mr Brown*, ~~Mr John~~ değil. Türkçedeki *Ahmet Bey, Ayşe Hanım* ön adla kullanılır; İngilizcede bu olmaz.
+Hitap **soyadıyla** kullanılır: *Mr Brown*, ~~Mr John~~ değil. Türkçedeki *Kevin Bey, Alice Hanım* ön adla kullanılır; İngilizcede bu olmaz.
 
 ## Birini tanıştırmak
 
-Birini tanıştırırken *This is ...* kalıbı kullanılır (1.5). ~~He is my friend Can~~ demek yanlış değil ama tanıştırırken doğal olan *This is*'tir.
+Birini tanıştırırken *This is ...* kalıbı kullanılır (1.5). ~~He is my friend Dan~~ demek yanlış değil ama tanıştırırken doğal olan *This is*'tir.
 
 ```dinle baslik="Tanıştırma"
-Emma, this is my friend Can. | Emma, bu arkadaşım Can.
-Can, this is Emma. She's my colleague. | Can, bu Emma. İş arkadaşım.
-Nice to meet you, Can. | Memnun oldum Can.
+Emma, this is my friend Dan. | Emma, bu arkadaşım Dan.
+Dan, this is Emma. She's my colleague. | Dan, bu Emma. İş arkadaşım.
+Nice to meet you, Dan. | Memnun oldum Dan.
 Nice to meet you too. | Ben de memnun oldum.
 Have you met Tom? | Tom'la tanıştın mı?
 Let me introduce you to my boss, Ms Clark. | Sizi patronum Bayan Clark ile tanıştırayım.
@@ -100,10 +100,10 @@ See you soon. Take care! | Yakında görüşürüz. Kendine iyi bak!
 
 | Yanlış | Doğru | Neden? |
 | --- | --- | --- |
-| ~~Mr Ahmet~~ | **Mr Yılmaz** / **Ahmet** | Hitap soyadıyla. |
+| ~~Mr Kevin~~ | **Mr Wilson** / **Kevin** | Hitap soyadıyla. |
 | ~~I am glad to know you.~~ | **Nice to meet you.** | "Tanıştığıma memnun oldum"un kalıbı. |
 | *How do you do?* sorusuna ~~I'm fine.~~ | **How do you do?** / **Nice to meet you.** | Soru değil, selam. |
-| ~~He is my friend Can.~~ (tanıştırırken) | **This is my friend Can.** | Tanıştırmada *This is*. |
+| ~~He is my friend Dan.~~ (tanıştırırken) | **This is my friend Dan.** | Tanıştırmada *This is*. |
 | ~~Nice to meet you.~~ (ayrılırken) | **Nice meeting you.** | Ayrılırken *-ing* biçimi. |
 | *And you?* derken sesi düşürmek | **And YOU?** ↗ | *you* vurgulu, ses yükselir. |
 
@@ -141,13 +141,13 @@ Her diyaloğu **önce metne bakmadan iki kez** dinle, soruları cevapla. Sonra m
 ### Diyalog 1: Okulda
 
 ```dinle baslik="Dil okulunda" gizli aksan="en-GB"
-Teacher: Good morning, everyone. This is Yusuf. He's a new student. | Herkese günaydın. Bu Yusuf. Yeni bir öğrenci.
-Hannah: Hi, Yusuf! I'm Hannah. Nice to meet you. | Selam Yusuf! Ben Hannah. Memnun oldum.
-Yusuf: Nice to meet you too, Hannah. | Ben de memnun oldum Hannah.
+Teacher: Good morning, everyone. This is Joseph. He's a new student. | Herkese günaydın. Bu Joseph. Yeni bir öğrenci.
+Hannah: Hi, Joseph! I'm Hannah. Nice to meet you. | Selam Joseph! Ben Hannah. Memnun oldum.
+Joseph: Nice to meet you too, Hannah. | Ben de memnun oldum Hannah.
 Hannah: Where are you from? | Nerelisin?
-Yusuf: I'm from Turkey, from Konya. And you? | Türkiye'denim, Konya'dan. Sen?
+Joseph: I'm from England, from York. And you? | İngiltere'denim, York'tan. Sen?
 Hannah: I'm from Germany. Is this your first English course? | Almanya'dan. Bu senin ilk İngilizce kursun mu?
-Yusuf: No, it isn't. It's my second. | Hayır. İkincisi.
+Joseph: No, it isn't. It's my second. | Hayır. İkincisi.
 Hannah: Cool. That's Marco. He's from Italy. He's very funny! | Süper. Şu Marco. İtalyan. Çok komiktir!
 ```
 
@@ -159,7 +159,7 @@ Hannah: Cool. That's Marco. He's from Italy. He's very funny! | Süper. Şu Marc
 
 > *I'm from Germany.*
 
-**2.** Bu Yusuf'un kaçıncı İngilizce kursu?
+**2.** Bu Joseph'in kaçıncı İngilizce kursu?
 
 - [ ] Birinci
 - [x] İkinci
@@ -178,13 +178,13 @@ Hannah: Cool. That's Marco. He's from Italy. He's very funny! | Süper. Şu Marc
 ### Diyalog 2: İş yerinde
 
 ```dinle baslik="Yeni iş yeri" gizli aksan="en-US"
-Mr Grant: Good morning. You're Ms Arslan, right? | Günaydın. Siz Bayan Arslan'sınız, değil mi?
-Elif: Yes, that's right. Elif Arslan. | Evet, doğru. Elif Arslan.
+Mr Grant: Good morning. You're Ms Morgan, right? | Günaydın. Siz Bayan Morgan'sınız, değil mi?
+Helen: Yes, that's right. Helen Morgan. | Evet, doğru. Helen Morgan.
 Mr Grant: I'm David Grant, the sales manager. Pleased to meet you. | Ben David Grant, satış müdürü. Tanıştığıma memnun oldum.
-Elif: Pleased to meet you too, Mr Grant. | Ben de memnun oldum Bay Grant.
+Helen: Pleased to meet you too, Mr Grant. | Ben de memnun oldum Bay Grant.
 Mr Grant: Please, call me David. Let me introduce you to the team. This is Kevin. He's an accountant. | Lütfen bana David deyin. Sizi ekiple tanıştırayım. Bu Kevin. Muhasebeci.
-Kevin: Hi, Elif. Welcome to the company. | Selam Elif. Şirkete hoş geldin.
-Elif: Thank you. Nice to meet you, Kevin. | Teşekkürler. Memnun oldum Kevin.
+Kevin: Hi, Helen. Welcome to the company. | Selam Helen. Şirkete hoş geldin.
+Helen: Thank you. Nice to meet you, Kevin. | Teşekkürler. Memnun oldum Kevin.
 Mr Grant: And your desk is here, next to Kevin's. | Masanız da burada, Kevin'ınkinin yanında.
 ```
 
@@ -196,7 +196,7 @@ Mr Grant: And your desk is here, next to Kevin's. | Masanız da burada, Kevin'ı
 
 > *I'm David Grant, the sales manager.*
 
-**5.** Bay Grant, Elif'ten kendisine nasıl hitap etmesini istiyor?
+**5.** Bay Grant, Helen'den kendisine nasıl hitap etmesini istiyor?
 
 - [ ] Mr Grant
 - [x] David
@@ -204,7 +204,7 @@ Mr Grant: And your desk is here, next to Kevin's. | Masanız da burada, Kevin'ı
 
 > *Please, call me David.* Resmî başlayan tanışma gündelikleşiyor.
 
-**6.** Elif'in masası nerede?
+**6.** Helen'in masası nerede?
 
 - [ ] Müdürün odasında
 - [x] Kevin'ın masasının yanında
@@ -216,19 +216,19 @@ Mr Grant: And your desk is here, next to Kevin's. | Masanız da burada, Kevin'ı
 
 ```dinle baslik="Doğum günü partisi" gizli aksan="en-US"
 Mia: Hey! Great party, right? | Selam! Harika parti, değil mi?
-Onur: Yeah, it's fantastic! I'm Onur, by the way. | Evet, muhteşem! Bu arada ben Onur.
+Luke: Yeah, it's fantastic! I'm Luke, by the way. | Evet, muhteşem! Bu arada ben Luke.
 Mia: I'm Mia. How do you know Jake? | Ben Mia. Jake'i nereden tanıyorsun?
-Onur: He's my flatmate. And you? | O benim ev arkadaşım. Sen?
+Luke: He's my flatmate. And you? | O benim ev arkadaşım. Sen?
 Mia: He's my cousin! It's his birthday, he's thirty today. | O benim kuzenim! Doğum günü, bugün otuz yaşında.
-Onur: Really? I think he's thirteen sometimes! | Gerçekten mi? Bence bazen on üç yaşında gibi!
-Mia: Ha! So what do you do, Onur? | Ha! Peki ne iş yapıyorsun Onur?
-Onur: I'm a photographer. What about you? | Fotoğrafçıyım. Ya sen?
+Luke: Really? I think he's thirteen sometimes! | Gerçekten mi? Bence bazen on üç yaşında gibi!
+Mia: Ha! So what do you do, Luke? | Ha! Peki ne iş yapıyorsun Luke?
+Luke: I'm a photographer. What about you? | Fotoğrafçıyım. Ya sen?
 Mia: I'm a vet. | Veterinerim.
-Onur: Oh, lovely. Oh, excuse me, that's my phone. It was nice meeting you, Mia! | Aa, ne güzel. Pardon, telefonum. Tanıştığımıza memnun oldum Mia!
+Luke: Oh, lovely. Oh, excuse me, that's my phone. It was nice meeting you, Mia! | Aa, ne güzel. Pardon, telefonum. Tanıştığımıza memnun oldum Mia!
 Mia: You too! See you later. | Ben de! Sonra görüşürüz.
 ```
 
-**7.** Onur, Jake'i nereden tanıyor?
+**7.** Luke, Jake'i nereden tanıyor?
 
 - [ ] Kuzeni
 - [x] Ev arkadaşı
@@ -242,7 +242,7 @@ Mia: You too! See you later. | Ben de! Sonra görüşürüz.
 - [x] 30
 - [ ] 33
 
-> *he's thirty today.* Onur'un şakası: *thirteen*.
+> *he's thirty today.* Luke'un şakası: *thirteen*.
 
 **9.** Mia'nın mesleği ne?
 
@@ -267,7 +267,7 @@ Very well, thank you. And you? → {{resmî|resmi}}
 ### B. Kalıbı tamamla
 
 ```yaz baslik="Boşluğu doldur"
-Anna, {{this}} is my brother, Kaan.
+Anna, {{this}} is my brother, Alan.
 Nice to {{meet}} you.
 Nice to meet you {{too}}.
 Let me {{introduce}} you to my boss.
@@ -279,7 +279,7 @@ How do you {{know}} Lisa?
 
 Karışık replikleri sırala. Harfleri sırayla yaz.
 
-a) *Nice to meet you too. Where are you from?* · b) *Hi, I'm Leyla.* · c) *I'm from Mersin.* · d) *Hello, Leyla. I'm Sam. Nice to meet you.*
+a) *Nice to meet you too. Where are you from?* · b) *Hi, I'm Maria.* · c) *I'm from Dublin.* · d) *Hello, Maria. I'm Sam. Nice to meet you.*
 
 ```yaz baslik="Sıra"
 Doğru sıra → {{bdac}}
@@ -287,10 +287,10 @@ Doğru sıra → {{bdac}}
 
 ### D. Gölgeleme
 
-Diyalog 3'ü (partide) önce **Yavaş**, sonra **Normal** hızda dinle. Onur'un repliklerini onunla **aynı anda** söyle. Özellikle *Nice meeting you* ve *What about you?* kalıplarının ritmine dikkat et.
+Diyalog 3'ü (partide) önce **Yavaş**, sonra **Normal** hızda dinle. Luke'un repliklerini onunla **aynı anda** söyle. Özellikle *Nice meeting you* ve *What about you?* kalıplarının ritmine dikkat et.
 
-```dinle baslik="Gölgeleme: Onur'un replikleri"
-Yeah, it's fantastic! I'm Onur, by the way. | Evet, muhteşem! Bu arada ben Onur.
+```dinle baslik="Gölgeleme: Luke'un replikleri"
+Yeah, it's fantastic! I'm Luke, by the way. | Evet, muhteşem! Bu arada ben Luke.
 He's my flatmate. And you? | O benim ev arkadaşım. Sen?
 I'm a photographer. What about you? | Fotoğrafçıyım. Ya sen?
 It was nice meeting you, Mia! | Tanıştığımıza memnun oldum Mia!
@@ -316,12 +316,12 @@ Telefonunun kronometresini 1 dakikaya kur ve kendini tanıt. Aşağıdaki kalıp
 <summary>Örnek cevap (yaklaşık 1 dakika)</summary>
 
 ```dinle baslik="Örnek: kendini tanıtma"
-Hi, everyone! My name's Zehra and I'm twenty-eight years old. | Herkese selam! Adım Zehra, yirmi sekiz yaşındayım.
-I'm from Turkey. I'm from Samsun, but I'm in Istanbul now. | Türkiye'denim. Samsunluyum ama şimdi İstanbul'dayım.
+Hi, everyone! My name's Linda and I'm twenty-eight years old. | Herkese selam! Adım Linda, yirmi sekiz yaşındayım.
+I'm from Wales. I'm from Cardiff, but I'm in Sydney now. | Galler'denim. Cardiff'tenim ama şimdi Sydney'deyim.
 I'm a pharmacist. My pharmacy is near the sea. | Eczacıyım. Eczanem denize yakın.
-I'm married. My husband's name is Cem. He's a journalist. | Evliyim. Eşimin adı Cem. Gazeteci.
-My parents are retired. They're in Samsun. | Annemle babam emekli. Samsun'dalar.
-I speak Turkish, English and a little German. | Türkçe, İngilizce ve biraz Almanca konuşuyorum.
+I'm married. My husband's name is Neil. He's a journalist. | Evliyim. Eşimin adı Neil. Gazeteci.
+My parents are retired. They're in Cardiff. | Annemle babam emekli. Cardiff'teler.
+I speak Welsh, English and a little German. | Galce, İngilizce ve biraz Almanca konuşuyorum.
 My favourite colour is green and my favourite city is Rome. | En sevdiğim renk yeşil, en sevdiğim şehir Roma.
 Nice to meet you all! | Hepinizle tanıştığıma memnun oldum!
 ```
@@ -349,9 +349,9 @@ Değerlendirme ölçütleri:
 
 **2.** Bir arkadaşını tanıştırırken hangisi doğal?
 
-- [x] This is my friend Selim.
-- [ ] He is friend Selim.
-- [ ] Here my friend Selim.
+- [x] This is my friend Simon.
+- [ ] He is friend Simon.
+- [ ] Here my friend Simon.
 
 > Tanıştırırken *This is*.
 
@@ -395,7 +395,7 @@ Değerlendirme ölçütleri:
 
 > *classmate* sınıf, *flatmate* ev arkadaşı.
 
-**8.** *I'm from Izmir.* — *Really? ___!* (Ben de İzmirliyim.)
+**8.** *I'm from San Diego.* — *Really? ___!* (Ben de San Diego'danım.)
 
 - [x] Me too
 - [ ] I too
@@ -423,16 +423,16 @@ Değerlendirme ölçütleri:
 
 ```dinle baslik="Sınav dinlemesi" gizli aksan="en-GB"
 Ben: Hi, I'm Ben. Are you Laura's friend? | Selam, ben Ben. Laura'nın arkadaşı mısın?
-Aylin: No, I'm her colleague. I'm Aylin. | Hayır, iş arkadaşıyım. Ben Aylin.
-Ben: Nice to meet you, Aylin. Where are you from? | Memnun oldum Aylin. Nerelisin?
-Aylin: I'm from Turkey. But my husband is Scottish. | Türkiye'denim. Ama eşim İskoç.
+Molly: No, I'm her colleague. I'm Molly. | Hayır, iş arkadaşıyım. Ben Molly.
+Ben: Nice to meet you, Molly. Where are you from? | Memnun oldum Molly. Nerelisin?
+Molly: I'm from Ireland. But my husband is Scottish. | İrlanda'danım. Ama eşim İskoç.
 Ben: Oh, lovely. Is he here? | Aa, ne güzel. Burada mı?
-Aylin: Yes, he is. That's him, next to the door. | Evet. İşte o, kapının yanında.
+Molly: Yes, he is. That's him, next to the door. | Evet. İşte o, kapının yanında.
 Ben: Ah, and what do you do? | Peki sen ne iş yapıyorsun?
-Aylin: I'm an architect, like Laura. | Mimarım, Laura gibi.
+Molly: I'm an architect, like Laura. | Mimarım, Laura gibi.
 ```
 
-**11.** Aylin, Laura'nın nesi?
+**11.** Molly, Laura'nın nesi?
 
 - [ ] Arkadaşı
 - [x] İş arkadaşı
@@ -440,7 +440,7 @@ Aylin: I'm an architect, like Laura. | Mimarım, Laura gibi.
 
 > *I'm her colleague.*
 
-**12.** Aylin'in eşinin milliyeti ne?
+**12.** Molly'nin eşinin milliyeti ne?
 
 - [ ] İngiliz
 - [x] İskoç
@@ -448,7 +448,7 @@ Aylin: I'm an architect, like Laura. | Mimarım, Laura gibi.
 
 > *my husband is Scottish.*
 
-**13.** Aylin'in eşi nerede?
+**13.** Molly'nin eşi nerede?
 
 - [x] Kapının yanında
 - [ ] Evde
@@ -456,7 +456,7 @@ Aylin: I'm an architect, like Laura. | Mimarım, Laura gibi.
 
 > *That's him, next to the door.*
 
-**14.** Aylin'in mesleği ne?
+**14.** Molly'nin mesleği ne?
 
 - [ ] Mühendis
 - [x] Mimar

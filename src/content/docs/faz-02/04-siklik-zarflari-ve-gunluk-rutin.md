@@ -186,15 +186,15 @@ routine | /ruːˈtiːn/ | rutin | My routine is boring. | Rutinim sıkıcı.
 
 İki kişinin rutinini oku. Önce hızlıca göz gezdir, sonra soruları cevapla.
 
-> **Hasan, 52, fırıncı, Trabzon**
+> **Justin, 52, fırıncı, Boston**
 >
-> I'm a baker, so my day starts very early. I always get up at three o'clock in the morning! I never have breakfast at home. I usually have a glass of tea and a simit at the bakery. I start work at half past three. Our first customers arrive at six. I finish work at one in the afternoon and I go home. I always have a short sleep after lunch. In the evening, I often walk by the sea with my wife. I go to bed at nine. I never stay up late!
+> I'm a baker, so my day starts very early. I always get up at three o'clock in the morning! I never have breakfast at home. I usually have a cup of tea and a croissant at the bakery. I start work at half past three. Our first customers arrive at six. I finish work at one in the afternoon and I go home. I always have a short sleep after lunch. In the evening, I often walk by the sea with my wife. I go to bed at nine. I never stay up late!
 
 > **Julia, 27, grafik tasarımcı, Berlin**
 >
 > I'm a freelance designer, so I work at home. I don't have a routine! I usually get up at ten, but sometimes I get up at noon. I always have a big breakfast with a lot of coffee. I start work at about eleven. I often work late, until midnight or one o'clock. Twice a week, I go to a café and work there. I go to yoga classes on Tuesdays and Thursdays. I rarely cook. I usually order food. I go to bed at two or three in the morning.
 
-**1.** Hasan kaçta kalkar?
+**1.** Justin kaçta kalkar?
 
 - [x] 03.00
 - [ ] 06.00
@@ -202,7 +202,7 @@ routine | /ruːˈtiːn/ | rutin | My routine is boring. | Rutinim sıkıcı.
 
 > *I always get up at three o'clock in the morning!*
 
-**2.** Hasan kahvaltıyı nerede yapar?
+**2.** Justin kahvaltıyı nerede yapar?
 
 - [ ] Evde
 - [x] Fırında
@@ -210,7 +210,7 @@ routine | /ruːˈtiːn/ | rutin | My routine is boring. | Rutinim sıkıcı.
 
 > *I never have breakfast at home. I usually have ... at the bakery.*
 
-**3.** Hasan akşamları ne sıklıkla eşiyle yürür?
+**3.** Justin akşamları ne sıklıkla eşiyle yürür?
 
 - [ ] Her zaman
 - [x] Sık sık

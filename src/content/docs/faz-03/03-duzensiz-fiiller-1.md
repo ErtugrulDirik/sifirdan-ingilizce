@@ -166,7 +166,7 @@ Bu fiillerin bir grubu yok, ama en sık kullanılanlar bunlar. **Önce bunları 
 | wear | wore | giymek |
 
 ```dinle baslik="En sık 12"
-I went to Antalya last week. | Geçen hafta Antalya'ya gittim.
+I went to Miami last week. | Geçen hafta Miami'ye gittim.
 She came home late. | Eve geç geldi.
 We had dinner at seven. | Yedide akşam yemeği yedik.
 He did his homework. | Ödevini yaptı.
@@ -296,24 +296,24 @@ spend money | /spend ˈmʌni/ | para harcamak | I spent too much money. | Çok f
 
 ## Dinleme: Girit tatili
 
-Selin, iş arkadaşı Mark'a tatilini anlatıyor. **Metne bakmadan iki kez dinle.**
+Clara, iş arkadaşı Mark'a tatilini anlatıyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Girit tatili" gizli aksan="en-GB"
-Mark: Welcome back, Selin! How was your holiday? | Hoş geldin Selin! Tatilin nasıldı?
-Selin: Thanks! It was fantastic. We went to Crete. | Teşekkürler! Harikaydı. Girit'e gittik.
+Mark: Welcome back, Clara! How was your holiday? | Hoş geldin Clara! Tatilin nasıldı?
+Clara: Thanks! It was fantastic. We went to Crete. | Teşekkürler! Harikaydı. Girit'e gittik.
 Mark: Lovely! Where did you stay? | Ne güzel! Nerede kaldınız?
-Selin: We found a small hotel by the sea. The view was amazing. | Deniz kenarında küçük bir otel bulduk. Manzara muhteşemdi.
+Clara: We found a small hotel by the sea. The view was amazing. | Deniz kenarında küçük bir otel bulduk. Manzara muhteşemdi.
 Mark: What did you do there? | Orada ne yaptınız?
-Selin: Well, we swam every morning and we ate a lot of local food. One day we took a boat to a little island. | Her sabah yüzdük ve çok yerel yemek yedik. Bir gün tekneyle küçük bir adaya gittik.
+Clara: Well, we swam every morning and we ate a lot of local food. One day we took a boat to a little island. | Her sabah yüzdük ve çok yerel yemek yedik. Bir gün tekneyle küçük bir adaya gittik.
 Mark: Sounds great. | Harika görünüyor.
-Selin: It was! But on the last day I lost my phone on the beach. I didn't find it. | Öyleydi! Ama son gün telefonumu plajda kaybettim. Bulamadım.
+Clara: It was! But on the last day I lost my phone on the beach. I didn't find it. | Öyleydi! Ama son gün telefonumu plajda kaybettim. Bulamadım.
 Mark: Oh no! What about your photos? | Eyvah! Fotoğrafların ne oldu?
-Selin: Don't worry. My husband took hundreds of photos. And I bought a new phone at the airport! | Merak etme. Kocam yüzlerce fotoğraf çekti. Ben de havalimanında yeni bir telefon aldım!
+Clara: Don't worry. My husband took hundreds of photos. And I bought a new phone at the airport! | Merak etme. Kocam yüzlerce fotoğraf çekti. Ben de havalimanında yeni bir telefon aldım!
 ```
 
 Diyalogda *Where did you stay?* ve *I didn't find it* gibi soru ve olumsuz biçimler geçiyor; bunları 3.4'te öğreneceğiz. Şimdilik anlamlarına Türkçeden bak.
 
-**1.** Selin tatilde nereye gitti?
+**1.** Clara tatilde nereye gitti?
 
 - [ ] Yunanistan'da Atina'ya
 - [x] Girit'e
@@ -390,7 +390,7 @@ speak → spoke; break → {{broke}}
 Parantez içindeki fiilin geçmiş halini yaz.
 
 ```yaz baslik="Bir cumartesi"
-Last Saturday I {{woke}} up at ten. (wake) I {{had}} breakfast (have) and then I {{went}} to the market. (go) I {{bought}} some fruit (buy) and I {{met}} my old friend Deniz. (meet) We {{sat}} in a café (sit) and {{drank}} tea. (drink) She {{told}} me about her new job. (tell) I {{got}} home at six. (get)
+Last Saturday I {{woke}} up at ten. (wake) I {{had}} breakfast (have) and then I {{went}} to the market. (go) I {{bought}} some fruit (buy) and I {{met}} my old friend Natalie. (meet) We {{sat}} in a café (sit) and {{drank}} tea. (drink) She {{told}} me about her new job. (tell) I {{got}} home at six. (get)
 ```
 
 ### D. Hatayı düzelt
@@ -418,7 +418,7 @@ Dünü anlatan en az sekiz cümle söyle. Bu fiillerden en az altısını kullan
 
 20 soru. %80 (16 doğru) altındaysan Grup 8'i (en sık fiiller) ve hızlı tekrar listesini tekrar çalış.
 
-**1.** I ___ to Bursa last week.
+**1.** I ___ to Bristol last week.
 
 - [ ] goed
 - [x] went

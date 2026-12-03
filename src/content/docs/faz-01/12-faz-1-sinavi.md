@@ -22,31 +22,31 @@ Bir spor salonunda yeni üye kaydı yapılıyor. İki kez dinle, sonra 1–6. so
 
 ```dinle baslik="Spor salonu kaydı" gizli aksan="en-GB"
 Receptionist: Good morning. Are you a new member? | Günaydın. Yeni üye misiniz?
-Emre: Yes, I am. | Evet.
+Harry: Yes, I am. | Evet.
 Receptionist: Great. What's your surname, please? | Harika. Soyadınız lütfen?
-Emre: It's Aydin. A, Y, D, I, N. | Aydın. A, Y, D, I, N.
+Harry: It's Mills. M, I, double L, S. | Mills. M, I, çift L, S.
 Receptionist: And your first name? | Adınız?
-Emre: Emre. E, M, R, E. | Emre. E, M, R, E.
-Receptionist: How old are you, Emre? | Kaç yaşındasınız Emre?
-Emre: I'm forty. | Kırk yaşındayım.
+Harry: Harry. H, A, double R, Y. | Harry. H, A, çift R, Y.
+Receptionist: How old are you, Harry? | Kaç yaşındasınız Harry?
+Harry: I'm forty. | Kırk yaşındayım.
 Receptionist: Forty. And what do you do? | Kırk. Ne iş yapıyorsunuz?
-Emre: I'm an accountant. | Muhasebeciyim.
+Harry: I'm an accountant. | Muhasebeciyim.
 Receptionist: Is your wife a member too? | Eşiniz de üye mi?
-Emre: No, she isn't. But my son is. He's fifteen. | Hayır, değil. Ama oğlum üye. On beş yaşında.
+Harry: No, she isn't. But my son is. He's fifteen. | Hayır, değil. Ama oğlum üye. On beş yaşında.
 Receptionist: OK. And your phone number? | Tamam. Telefon numaranız?
-Emre: It's oh seven seven double four, three one nine. | 0774 4319.
+Harry: It's oh seven seven double four, three one nine. | 0774 4319.
 Receptionist: Thank you. Your card is ready. It's twenty pounds a month. | Teşekkürler. Kartınız hazır. Aylık yirmi pound.
 ```
 
-**1.** Emre'nin soyadı nasıl yazılıyor?
+**1.** Harry'nin soyadı nasıl yazılıyor?
 
-- [ ] Aidyn
-- [x] Aydin
-- [ ] Eydin
+- [ ] Mells
+- [x] Mills
+- [ ] Mails
 
-> A, Y, D, **I**, N: *I* = "ay". (0.2)
+> M, **I**, double L, S: *I* = "ay", *double L* = iki L. (0.2)
 
-**2.** Emre kaç yaşında?
+**2.** Harry kaç yaşında?
 
 - [ ] 14
 - [x] 40
@@ -54,7 +54,7 @@ Receptionist: Thank you. Your card is ready. It's twenty pounds a month. | Teşe
 
 > *forty*: vurgu başta. (1.3)
 
-**3.** Emre'nin mesleği ne?
+**3.** Harry'nin mesleği ne?
 
 - [x] Muhasebeci
 - [ ] Mimar
@@ -70,7 +70,7 @@ Receptionist: Thank you. Your card is ready. It's twenty pounds a month. | Teşe
 
 > *No, she isn't. But my son is.* (1.2)
 
-**5.** Emre'nin oğlu kaç yaşında?
+**5.** Harry'nin oğlu kaç yaşında?
 
 - [x] 15
 - [ ] 50
@@ -93,13 +93,13 @@ Dinle, hecelenen kelimeleri yaz.
 ```dinle baslik="Heceleme" gizli
 One. G, E, O, R, G, I, A.
 Two. W, H, I, T, E.
-Three. j dot kaya at mail dot com.
+Three. j dot brooks at mail dot com.
 ```
 
 ```yaz baslik="Duyduğunu yaz (7–9. sorular)"
 7 → {{Georgia}}
 8 → {{White}}
-9 → {{j.kaya@mail.com}}
+9 → {{j.brooks@mail.com}}
 ```
 
 ### 1C. Bir telefon mesajı
@@ -158,7 +158,7 @@ Hi, Sam, it's Rosa. Whose jacket is in my car? Is it your jacket? It's black and
 
 > Olumlu kısa cevapta kısaltma yok. (1.2)
 
-**16.** He's ___ engineer from ___ university in Ankara.
+**16.** He's ___ engineer from ___ university in Leeds.
 
 - [ ] a / an
 - [x] an / a
@@ -198,13 +198,13 @@ Hi, Sam, it's Rosa. Whose jacket is in my car? Is it your jacket? It's black and
 
 > (1.6)
 
-**21.** Mehmet and ___ wife are from Rize.
+**21.** Philip and ___ wife are from Seattle.
 
 - [x] his
 - [ ] her
 - [ ] he's
 
-> Sahip Mehmet → *his*. (1.7)
+> Sahip Philip → *his*. (1.7)
 
 **22.** "Annemle babamın arabası" hangisi?
 
@@ -231,7 +231,7 @@ Hi, Sam, it's Rosa. Whose jacket is in my car? Is it your jacket? It's black and
 > (1.9)
 
 ```yaz baslik="25–30. Boşlukları doldur"
-I {{am|'m}} not from Istanbul. I'm from Van.
+I {{am|'m}} not from Sydney. I'm from Texas.
 {{Where}} are you from?
 The cat is hungry. {{Its}} bowl is empty.
 "How old are you?" "I'm {{thirty|30}}." (otuz)
@@ -366,7 +366,7 @@ sister / my / doctor / is / a → {{My sister is a doctor.}}
 ### 4C. Çevir
 
 ```yaz baslik="49–50. Türkçeden İngilizceye"
-Ali'nin kız kardeşi evli değil. → {{Ali's sister isn't married.|Ali's sister is not married.|Ali's sister's not married.}}
+Henry'nin kız kardeşi evli değil. → {{Henry's sister isn't married.|Henry's sister is not married.|Henry's sister's not married.}}
 Bu kimin çantası? → {{Whose bag is this?}}
 ```
 
@@ -377,7 +377,7 @@ Bir arkadaşına bir **aile fotoğrafını** anlatan 60–80 kelimelik bir metin
 <details>
 <summary>Model cevap ve değerlendirme ölçütleri</summary>
 
-> This is a photo of my family. This is my father, Ahmet. He's fifty-five and he's a pharmacist. That's my mother, Nur, next to him. She isn't a pharmacist, she's an architect. These are my brothers, Can and Efe. Can is twenty and he's a student in Ankara. Efe is a chef in London, but his wife isn't British. She's Polish. And the little girl is their daughter, Lena. She's my niece and she's very funny!
+> This is a photo of my family. This is my father, Kevin. He's fifty-five and he's a pharmacist. That's my mother, Jane, next to him. She isn't a pharmacist, she's an architect. These are my brothers, Dan and Felix. Dan is twenty and he's a student in Leeds. Felix is a chef in London, but his wife isn't British. She's Polish. And the little girl is their daughter, Lena. She's my niece and she's very funny!
 
 (77 kelime)
 

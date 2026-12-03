@@ -116,7 +116,7 @@ I've never met a famous person. | Hiç ünlü biriyle tanışmadım.
 *never* zaten olumsuzdur. ~~I haven't never been.~~ yanlış. Ya **I've never been** ya da **I haven't been**. Türkçedeki *hiç gitmedim* yapısındaki çift olumsuzluk İngilizcede yoktur.
 :::
 
-**Kaç kez?** *once* (bir kez), *twice* (iki kez), *three times* (üç kez), *many times* (birçok kez): *I've been to Izmir **three times**.*
+**Kaç kez?** *once* (bir kez), *twice* (iki kez), *three times* (üç kez), *many times* (birçok kez): *I've been to San Diego **three times**.*
 
 ## been ↔ gone
 
@@ -128,9 +128,9 @@ I've never met a famous person. | Hiç ünlü biriyle tanışmadım.
 | **gone (to)** | Gitti ve **hâlâ orada** | *She's **gone** to Spain.* (İspanya'ya gitti; şu an orada, burada değil.) |
 
 ```dinle baslik="been ↔ gone"
-Where's Ali? He's gone to the bank. He'll be back soon. | Ali nerede? Bankaya gitti. Birazdan döner.
+Where's Henry? He's gone to the bank. He'll be back soon. | Henry nerede? Bankaya gitti. Birazdan döner.
 Have you ever been to Italy? Yes, I've been there three times. | Hiç İtalya'ya gittin mi? Evet, üç kez gittim.
-My parents have gone to Bodrum for a week. | Annemle babam bir haftalığına Bodrum'a gitti.
+My parents have gone to Cornwall for a week. | Annemle babam bir haftalığına Cornwall'a gitti.
 ```
 
 Deneyimden söz ederken (*Have you ever ...?*) neredeyse her zaman **been** kullanılır.
@@ -188,12 +188,12 @@ Bir partide dört arkadaş "Have you ever ...?" oyunu oynuyor. **Metne bakmadan 
 ```dinle baslik="Have you ever ...?" gizli aksan="en-GB"
 Amy: OK, my question. Have you ever been on TV? | Tamam, benim sorum. Hiç televizyona çıktın mı?
 Josh: Yes, I have! I was in the audience of a quiz show once. | Evet! Bir kez bir yarışma programının seyircisi arasındaydım.
-Amy: That's cheating! Kerem? | Bu hile! Kerem?
-Kerem: No, never. My turn. Have you ever eaten something really strange? | Hayır, hiç. Sıra bende. Hiç gerçekten garip bir şey yedin mi?
+Amy: That's cheating! Owen? | Bu hile! Owen?
+Owen: No, never. My turn. Have you ever eaten something really strange? | Hayır, hiç. Sıra bende. Hiç gerçekten garip bir şey yedin mi?
 Lucy: Yes, I have. I've eaten insects in Thailand. They were crunchy! | Evet. Tayland'da böcek yedim. Çıtır çıtırdı!
 Josh: Ugh! I've never eaten insects and I never will! | Iyy! Hiç böcek yemedim ve asla yemeyeceğim!
 Lucy: My question. Have you ever broken a bone? | Benim sorum. Hiç bir kemiğini kırdın mı?
-Kerem: Yes, twice. I've broken my arm and my leg, both playing football. | Evet, iki kez. Kolumu ve bacağımı kırdım, ikisi de futbol oynarken.
+Owen: Yes, twice. I've broken my arm and my leg, both playing football. | Evet, iki kez. Kolumu ve bacağımı kırdım, ikisi de futbol oynarken.
 Amy: I haven't broken anything, but I've been in hospital three times! | Hiçbir şeyimi kırmadım ama üç kez hastaneye yattım!
 ```
 
@@ -205,7 +205,7 @@ Amy: I haven't broken anything, but I've been in hospital three times! | Hiçbir
 
 > *I was in the audience of a quiz show once.*
 
-**2.** Kerem televizyona çıkmış mı?
+**2.** Owen televizyona çıkmış mı?
 
 - [ ] Evet, bir kez.
 - [x] Hayır, hiç.
@@ -220,7 +220,7 @@ Amy: I haven't broken anything, but I've been in hospital three times! | Hiçbir
 
 > *I've eaten insects in Thailand.*
 
-**4.** Kerem kaç kez kemik kırmış?
+**4.** Owen kaç kez kemik kırmış?
 
 - [ ] Bir
 - [x] İki
@@ -372,7 +372,7 @@ Have you ever won a prize? | Hiç ödül kazandın mı?
 
 > Soruda *ever*.
 
-**9.** "Where's Kemal?" "He's ___ to the gym."
+**9.** "Where's Patrick?" "He's ___ to the gym."
 
 - [ ] been
 - [x] gone

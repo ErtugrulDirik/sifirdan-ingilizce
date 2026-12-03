@@ -1,6 +1,6 @@
 ---
 title: "4.5 Gelecek için Present Continuous"
-description: "Kesinleşmiş planlar ve randevular için Present Continuous (I'm meeting Ali at six); ajanda dili; tarifeler için Present Simple (The train leaves at 7); üç gelecek biçimi (will, going to, Present Continuous) karşılaştırma tablosu ve karar ağacı; 30 soruluk karışık alıştırma. 20 soruluk sınav."
+description: "Kesinleşmiş planlar ve randevular için Present Continuous (I'm meeting Henry at six); ajanda dili; tarifeler için Present Simple (The train leaves at 7); üç gelecek biçimi (will, going to, Present Continuous) karşılaştırma tablosu ve karar ağacı; 30 soruluk karışık alıştırma. 20 soruluk sınav."
 beceriler: [dilbilgisi, dinleme, konusma, sinav]
 sure: 55
 ---
@@ -11,11 +11,11 @@ sure: 55
 
 Present Continuous, **kesinleşmiş**, genellikle başka insanlarla **ayarlanmış** planları anlatır: saati, yeri belli; ajandaya yazılmış, bilet alınmış, randevu verilmiş.
 
-*I'**m meeting** Ali at six.* (Ali'yle saat altıda buluşuyorum. İkimiz de biliyoruz.)
+*I'**m meeting** Henry at six.* (Henry'yle saat altıda buluşuyorum. İkimiz de biliyoruz.)
 *We'**re flying** to Rome on Friday.* (Cuma günü Roma'ya uçuyoruz. Biletler alındı.)
 *She'**s seeing** the dentist tomorrow.* (Yarın dişçiye gidiyor. Randevusu var.)
 
-Türkçede de aynısını yaparız: *Yarın Ali'yle buluşuyorum.* Burada *-yor* geleceği anlatıyor. Bu, İngilizceyle Türkçenin **benzediği** nadir yerlerden biri.
+Türkçede de aynısını yaparız: *Yarın Henry'yle buluşuyorum.* Burada *-yor* geleceği anlatıyor. Bu, İngilizceyle Türkçenin **benzediği** nadir yerlerden biri.
 
 :::tip[Zaman ifadesi şart]
 Present Continuous hem şimdi hem gelecek anlamına geldiği için, gelecek anlamında genellikle bir **zaman ifadesi** gerekir: *tomorrow, tonight, on Saturday, next week, at 6 pm.*
@@ -62,7 +62,7 @@ The course begins next Monday. | Kurs gelecek pazartesi başlıyor.
 
 ### Plan mı, niyet mi?
 
-*going to* ile Present Continuous genellikle birbirinin yerine geçer: *I'm going to see Ali tomorrow / I'm seeing Ali tomorrow.* Fark küçüktür:
+*going to* ile Present Continuous genellikle birbirinin yerine geçer: *I'm going to see Henry tomorrow / I'm seeing Henry tomorrow.* Fark küçüktür:
 
 - *going to* = **niyet** (kafamda): *I'm going to visit my aunt one day.* (Bir gün teyzemi ziyaret edeceğim.)
 - Present Continuous = **ayarlanmış** (ajandada): *I'm visiting my aunt on Sunday. She's cooking lunch for us.*
@@ -84,7 +84,7 @@ Gelecek hakkında bir cümle kurarken kendine şu soruları sor:
 
 ```dinle baslik="Bir telefon konuşması, üç gelecek"
 A: What are you doing on Saturday? | Cumartesi ne yapıyorsun?
-B: I'm playing tennis with Mert in the morning. | Sabah Mert'le tenis oynuyorum.
+B: I'm playing tennis with Nick in the morning. | Sabah Nick'le tenis oynuyorum.
 A: And in the afternoon? | Ya öğleden sonra?
 B: Nothing yet. I'm going to clean the flat, I think. | Henüz bir şey yok. Sanırım daireyi temizleyeceğim.
 A: There's a great film at the Odeon. It starts at four. | Odeon'da harika bir film var. Dörtte başlıyor.
@@ -97,7 +97,7 @@ B: Oh, really? OK, I'll come with you! The flat can wait. | Gerçekten mi? Tamam
 
 | Yanlış | Doğru | Neden? |
 | --- | --- | --- |
-| ~~I meet Ali tomorrow.~~ | I'**m meeting** Ali tomorrow. | Kişisel plan → Continuous. |
+| ~~I meet Henry tomorrow.~~ | I'**m meeting** Henry tomorrow. | Kişisel plan → Continuous. |
 | ~~The train is leaving at 7 every day.~~ | The train **leaves** at 7. | Tarife → Simple. |
 | ~~What do you do tonight?~~ | What **are you doing** tonight? | Gelecek plan sorusu. |
 | ~~I'm becoming a pilot one day.~~ | I'**m going to** become a pilot. | Belirsiz niyet → *going to*. |
@@ -199,7 +199,7 @@ Ms Grant: Great. I think I'll work from home on Friday. | Harika. Sanırım cuma
 
 ```yaz baslik="Kesinleşmiş planlar"
 I {{'m meeting|am meeting}} Sarah for coffee at four. (meet)
-We {{'re flying|are flying}} to Antalya next Friday. (fly)
+We {{'re flying|are flying}} to Miami next Friday. (fly)
 My parents {{'re coming|are coming}} to stay this weekend. (come)
 She {{'s starting|is starting}} her new job on Monday. (start)
 What {{are you doing}} tonight? (you / do)
@@ -221,7 +221,7 @@ Our plane {{lands}} at 10:45. (land)
 "I've got a headache." "Wait, I {{'ll get|will get}} you some water." (get)
 I {{'m having|am having}} dinner with Tom tomorrow. We booked a table. (have)
 Look at the traffic! We {{'re going to miss|are going to miss}} the plane. (miss)
-I think Turkey {{will win}} the next World Cup. (win)
+I think Brazil {{will win}} the next World Cup. (win)
 I {{'m going to learn|am going to learn}} Japanese one day. (learn)
 "There's no milk." "Oh, I {{'ll buy|will buy}} some." (buy)
 The film {{starts}} at 9:30. (start)
@@ -369,7 +369,7 @@ Gelecek haftanın ajandasını çıkar. Her gün için bir plan söyle (Present 
 
 > Tahmin: *think* + *will*.
 
-**14.** "Have you got plans for the summer?" "Yes, we ___ a house in Bodrum. We paid last week."
+**14.** "Have you got plans for the summer?" "Yes, we ___ a house in Cornwall. We paid last week."
 
 - [ ] 'll rent
 - [x] 're renting

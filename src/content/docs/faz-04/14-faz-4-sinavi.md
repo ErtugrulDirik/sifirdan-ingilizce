@@ -111,22 +111,22 @@ Kayıt için görüşülecek kişi: Mrs {{Hartley}}
 
 ### Dinleme 3: Uzun konuşma
 
-Ece ve arkadaşı Max, Ece'nin yeni işi hakkında konuşuyor. İki kez dinle ve 11–15. soruları cevapla.
+Laura ve arkadaşı Max, Laura'nın yeni işi hakkında konuşuyor. İki kez dinle ve 11–15. soruları cevapla.
 
 ```dinle baslik="Yeni iş" gizli aksan="en-GB"
-Max: Hi Ece! How's the new job? | Selam Ece! Yeni iş nasıl?
-Ece: It's great, thanks. It's much better than my old job. The people are friendlier and the office is nearer my flat, so I walk to work now. | Harika, teşekkürler. Eski işimden çok daha iyi. İnsanlar daha cana yakın ve ofis daireme daha yakın, bu yüzden artık işe yürüyorum.
+Max: Hi Laura! How's the new job? | Selam Laura! Yeni iş nasıl?
+Laura: It's great, thanks. It's much better than my old job. The people are friendlier and the office is nearer my flat, so I walk to work now. | Harika, teşekkürler. Eski işimden çok daha iyi. İnsanlar daha cana yakın ve ofis daireme daha yakın, bu yüzden artık işe yürüyorum.
 Max: Lucky you! Do you have to work long hours? | Şanslısın! Uzun saatler çalışmak zorunda mısın?
-Ece: Not really. I start at nine and finish at five. And I don't have to work at weekends. | Pek değil. Dokuzda başlayıp beşte bitiriyorum. Hafta sonları da çalışmak zorunda değilim.
+Laura: Not really. I start at nine and finish at five. And I don't have to work at weekends. | Pek değil. Dokuzda başlayıp beşte bitiriyorum. Hafta sonları da çalışmak zorunda değilim.
 Max: And what do you do exactly? | Tam olarak ne yapıyorsun?
-Ece: I write the texts for the company's website. I've written about thirty pages so far. | Şirketin web sitesi için metinler yazıyorum. Şimdiye kadar otuz kadar sayfa yazdım.
+Laura: I write the texts for the company's website. I've written about thirty pages so far. | Şirketin web sitesi için metinler yazıyorum. Şimdiye kadar otuz kadar sayfa yazdım.
 Max: Have you met the big boss yet? | Büyük patronla tanıştın mı?
-Ece: Yes, I met her on my second day. She's very nice, but she speaks really fast! | Evet, ikinci günümde tanıştım. Çok iyi biri ama çok hızlı konuşuyor!
+Laura: Yes, I met her on my second day. She's very nice, but she speaks really fast! | Evet, ikinci günümde tanıştım. Çok iyi biri ama çok hızlı konuşuyor!
 Max: Are you going to stay there for a long time? | Orada uzun süre kalacak mısın?
-Ece: I hope so. Next year I'm going to ask them for a course in web design. | Umarım. Gelecek yıl onlardan web tasarımı kursu isteyeceğim.
+Laura: I hope so. Next year I'm going to ask them for a course in web design. | Umarım. Gelecek yıl onlardan web tasarımı kursu isteyeceğim.
 ```
 
-**11.** Ece işe nasıl gidiyor?
+**11.** Laura işe nasıl gidiyor?
 
 - [ ] Otobüsle
 - [x] Yürüyerek
@@ -134,7 +134,7 @@ Ece: I hope so. Next year I'm going to ask them for a course in web design. | Um
 
 > *so I walk to work now.* (4.12)
 
-**12.** Ece hafta sonu çalışmak zorunda mı?
+**12.** Laura hafta sonu çalışmak zorunda mı?
 
 - [ ] Evet, cumartesi.
 - [x] Hayır.
@@ -142,7 +142,7 @@ Ece: I hope so. Next year I'm going to ask them for a course in web design. | Um
 
 > *I don't have to work at weekends.* (4.8)
 
-**13.** Ece şimdiye kadar kaç sayfa yazdı?
+**13.** Laura şimdiye kadar kaç sayfa yazdı?
 
 - [x] Yaklaşık 30
 - [ ] Yaklaşık 13
@@ -150,7 +150,7 @@ Ece: I hope so. Next year I'm going to ask them for a course in web design. | Um
 
 > *I've written about thirty pages so far.* (4.7)
 
-**14.** Ece patronla ne zaman tanıştı?
+**14.** Laura patronla ne zaman tanıştı?
 
 - [ ] İlk günü
 - [x] İkinci günü
@@ -158,7 +158,7 @@ Ece: I hope so. Next year I'm going to ask them for a course in web design. | Um
 
 > *I met her on my second day.* (4.7)
 
-**15.** Ece'nin gelecek yıl için planı:
+**15.** Laura'nın gelecek yıl için planı:
 
 - [ ] İşten ayrılmak
 - [ ] Yurt dışına gitmek
@@ -232,18 +232,18 @@ Last weekend was amazing. On Saturday we went to the mountains. First we walked 
 
 ### Dinleme 5: Eşleştirme
 
-Oliver, arkadaşı Leyla'ya ailesindeki herkesin gelecek hafta sonu ne yapacağını anlatıyor. İki kez dinle. Her kişinin ne yapacağını seç.
+Oliver, arkadaşı Maria'ya ailesindeki herkesin gelecek hafta sonu ne yapacağını anlatıyor. İki kez dinle. Her kişinin ne yapacağını seç.
 
 ```dinle baslik="Aile planları" gizli aksan="en-GB"
-Leyla: So, what's your family doing next weekend, Oliver? | Gelecek hafta sonu ailen ne yapıyor Oliver?
+Maria: So, what's your family doing next weekend, Oliver? | Gelecek hafta sonu ailen ne yapıyor Oliver?
 Oliver: Well, everyone's busy! My dad's playing in a golf competition on Saturday. He's really excited. | Herkes meşgul! Babam cumartesi bir golf turnuvasında oynuyor. Çok heyecanlı.
-Leyla: And your mum? | Ya annen?
+Maria: And your mum? | Ya annen?
 Oliver: She's going to paint the kitchen. She bought the paint yesterday. | Mutfağı boyayacak. Boyayı dün aldı.
-Leyla: What about your sister? | Ya kız kardeşin?
+Maria: What about your sister? | Ya kız kardeşin?
 Oliver: Emma's flying to Rome with her friends. They booked it months ago. | Emma arkadaşlarıyla Roma'ya uçuyor. Aylar önce ayırttılar.
-Leyla: Wow. And your grandad? | Vay. Ya deden?
+Maria: Wow. And your grandad? | Vay. Ya deden?
 Oliver: Grandad's going fishing, of course. He goes every weekend! | Dedem tabii ki balığa gidiyor. Her hafta sonu gider!
-Leyla: And you? | Ya sen?
+Maria: And you? | Ya sen?
 Oliver: Me? I'm going to help Mum in the kitchen, I think. Or maybe I'll just sleep! | Ben mi? Sanırım annemle mutfakta yardım edeceğim. Ya da belki sadece uyurum!
 ```
 
@@ -333,13 +333,13 @@ Her metin ne diyor? Doğru açıklamayı seç.
 
 > *closed on Monday ... Open as usual from Tuesday.*
 
-> **Tom, the meeting is now at 3, not 2. Can you tell the others? Thanks! — Ali**
+> **Tom, the meeting is now at 3, not 2. Can you tell the others? Thanks! — Henry**
 
 **30.**
 
 - [ ] Toplantı saat ikide.
 - [x] Toplantı ikiden üçe alındı; Tom diğerlerine haber vermeli.
-- [ ] Ali toplantıya gelemiyor.
+- [ ] Henry toplantıya gelemiyor.
 
 > *now at 3, not 2. Can you tell the others?*
 
@@ -428,17 +428,17 @@ Metni oku ve 39–45. soruları cevapla.
 
 > **The boy who walks to school for three hours**
 >
-> Every morning, fourteen-year-old Kemal gets up at half past four. While most children are still sleeping, he puts on his boots, takes a torch and starts walking. His school is in the next valley, and the walk takes him almost three hours.
+> Every morning, fourteen-year-old Patrick gets up at half past four. While most children are still sleeping, he puts on his boots, takes a torch and starts walking. His school is in the next valley, and the walk takes him almost three hours.
 >
-> "There isn't a bus," Kemal explains. "My father drove me when I was younger, but our car broke down two years ago, and we can't afford to buy a new one."
+> "There isn't a bus," Patrick explains. "My father drove me when I was younger, but our car broke down two years ago, and we can't afford to buy a new one."
 >
 > In winter, the path is often icy and dangerous. "Last January, I fell and hurt my arm," he says. "But I didn't stop going. My teachers have helped me a lot, and I don't want to miss my lessons."
 >
-> Kemal is the best student in his class, and he has already won two maths competitions. His dream is to become an engineer. "I'm going to build a road to my village," he says. "Then the children after me won't have to walk so far."
+> Patrick is the best student in his class, and he has already won two maths competitions. His dream is to become an engineer. "I'm going to build a road to my village," he says. "Then the children after me won't have to walk so far."
 >
-> Last month, a TV programme told Kemal's story. Since then, people have offered to help, and a company has promised to give the village a small school bus next year.
+> Last month, a TV programme told Patrick's story. Since then, people have offered to help, and a company has promised to give the village a small school bus next year.
 
-**39.** Kemal kaçta kalkıyor?
+**39.** Patrick kaçta kalkıyor?
 
 - [x] 04.30
 - [ ] 05.30
@@ -446,23 +446,23 @@ Metni oku ve 39–45. soruları cevapla.
 
 > *gets up at half past four*
 
-**40.** Kemal'in babası neden onu artık okula götürmüyor?
+**40.** Patrick'in babası neden onu artık okula götürmüyor?
 
 - [ ] Çok meşgul.
 - [x] Arabaları bozuldu ve yenisini almaya paraları yetmiyor.
-- [ ] Kemal yürümeyi seviyor.
+- [ ] Patrick yürümeyi seviyor.
 
 > *our car broke down ... we can't afford to buy a new one.*
 
 **41.** Geçen ocak ne oldu?
 
-- [ ] Kemal okulu bıraktı.
-- [x] Kemal düşüp kolunu incitti.
+- [ ] Patrick okulu bıraktı.
+- [x] Patrick düşüp kolunu incitti.
 - [ ] Yol kapandı.
 
 > *I fell and hurt my arm.*
 
-**42.** Kemal hakkında hangisi doğru?
+**42.** Patrick hakkında hangisi doğru?
 
 - [ ] Sınıfının en kötü öğrencisi.
 - [x] İki matematik yarışması kazandı.
@@ -470,7 +470,7 @@ Metni oku ve 39–45. soruları cevapla.
 
 > *he has already won two maths competitions.*
 
-**43.** Kemal'in hayali:
+**43.** Patrick'in hayali:
 
 - [x] Mühendis olup köyüne yol yapmak
 - [ ] Öğretmen olmak
@@ -480,7 +480,7 @@ Metni oku ve 39–45. soruları cevapla.
 
 **44.** Televizyon programından sonra ne oldu?
 
-- [ ] Kemal başka bir okula gitti.
+- [ ] Patrick başka bir okula gitti.
 - [x] Bir şirket köye okul otobüsü vermeye söz verdi.
 - [ ] Köye yeni bir yol yapıldı.
 
@@ -567,7 +567,7 @@ E-postayı oku. Her boşluğa **bir kelime** yaz.
 > Thanks for your message. Sorry I didn't answer earlier, but I've (53) ___ really busy this week! I'm writing (54) ___ ask you something. Are you free (55) ___ Saturday evening? My band is playing at the Blue Café, and I'd love you to come. It starts (56) ___ eight o'clock. You don't (57) ___ to buy a ticket, because it's free. (58) ___ you like to have dinner with us before the concert? Let me know!
 >
 > Love,
-> Ela
+> Ivy
 
 ```yaz baslik="53–58. Tek kelime"
 53. I've {{been}} really busy
@@ -612,7 +612,7 @@ E-postayı oku. Her boşluğa **bir kelime** yaz.
 > I'm so happy you're coming! I'll meet you in arrivals, next to the café. On Saturday we're going to visit the old city, and on Sunday we're taking a boat trip. It's going to be hot, so bring shorts and sunglasses. But bring a jumper too, because the evenings are cool.
 >
 > See you soon!
-> Defne
+> Isabel
 
 (59 kelime)
 

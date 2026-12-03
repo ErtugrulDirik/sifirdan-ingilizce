@@ -96,7 +96,7 @@ Does your flat have a balcony? No, it doesn't. | Dairenin balkonu var mı? Hayı
 | She**'s** tired. | is |
 | She**'s got** a car. | **has** |
 | He**'s got** brown eyes. | **has** |
-| Ali**'s** car | sahiplik |
+| Henry**'s** car | sahiplik |
 
 ## Görünüş: have got ile tarif
 
@@ -324,7 +324,7 @@ Ailenden ya da arkadaşlarından birini 5–6 cümleyle tarif et: boy (*to be*),
 <details>
 <summary>Model cevap</summary>
 
-> My best friend is Derya. She's thirty and she's quite tall. She's got long, straight, dark hair and brown eyes. She hasn't got glasses. She's got a small flat in Kadıköy and she has a lovely dog, Fındık. She doesn't have a car, but she's got a red bike.
+> My best friend is Erin. She's thirty and she's quite tall. She's got long, straight, dark hair and brown eyes. She hasn't got glasses. She's got a small flat in Camden and she has a lovely dog, Fındık. She doesn't have a car, but she's got a red bike.
 
 </details>
 

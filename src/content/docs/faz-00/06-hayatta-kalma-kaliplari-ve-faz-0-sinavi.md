@@ -130,7 +130,7 @@ Great! | Harika!
 
 ```kelime
 # Selam ve nezaket
-hello | /həˈləʊ/ | merhaba | Hello, I'm Ali. | Merhaba, ben Ali.
+hello | /həˈləʊ/ | merhaba | Hello, I'm Henry. | Merhaba, ben Henry.
 goodbye | /ɡʊdˈbaɪ/ | hoşça kal | Goodbye, see you tomorrow. | Hoşça kal, yarın görüşürüz.
 morning | /ˈmɔːnɪŋ/ | sabah | Good morning! | Günaydın!
 afternoon | /ˌɑːftəˈnuːn/ | öğleden sonra | Good afternoon. | İyi günler.
@@ -177,21 +177,21 @@ today | /təˈdeɪ/ | bugün | See you today. | Bugün görüşürüz.
 
 ## Dinleme: bir sabah
 
-Selin İngiltere'de bir dil okulunda. **Metne bakmadan** dinle.
+Clara İngiltere'de bir dil okulunda. **Metne bakmadan** dinle.
 
 ```dinle baslik="Okulda bir sabah" gizli aksan="en-GB"
 Teacher: Good morning, everyone! | Herkese günaydın!
-Selin: Good morning! Sorry, I'm late. | Günaydın! Özür dilerim, geç kaldım.
-Teacher: That's OK, Selin. Please sit down. | Sorun değil Selin. Lütfen otur.
-Selin: Excuse me, I have a question. What does "homework" mean? | Affedersiniz, bir sorum var. "Homework" ne demek?
+Clara: Good morning! Sorry, I'm late. | Günaydın! Özür dilerim, geç kaldım.
+Teacher: That's OK, Clara. Please sit down. | Sorun değil Clara. Lütfen otur.
+Clara: Excuse me, I have a question. What does "homework" mean? | Affedersiniz, bir sorum var. "Homework" ne demek?
 Teacher: It's work for home. You do it after school. | Ev için iş. Okuldan sonra yaparsın.
-Selin: Sorry? Can you speak more slowly, please? | Efendim? Daha yavaş konuşabilir misiniz lütfen?
+Clara: Sorry? Can you speak more slowly, please? | Efendim? Daha yavaş konuşabilir misiniz lütfen?
 Teacher: Of course. Work. For. Home. | Tabii. İş. Ev. İçin.
-Selin: Ah, I understand. Thank you very much. | Ah, anladım. Çok teşekkür ederim.
+Clara: Ah, I understand. Thank you very much. | Ah, anladım. Çok teşekkür ederim.
 Teacher: You're welcome. | Rica ederim.
 ```
 
-**1.** Selin derse nasıl giriyor?
+**1.** Clara derse nasıl giriyor?
 
 - [ ] Erken geliyor.
 - [x] Geç kalıyor ve özür diliyor.
@@ -199,7 +199,7 @@ Teacher: You're welcome. | Rica ederim.
 
 > *Sorry, I'm late.* Bir hata oldu → *sorry*.
 
-**2.** Selin soru sormadan önce ne diyor?
+**2.** Clara soru sormadan önce ne diyor?
 
 - [x] Excuse me
 - [ ] Sorry
@@ -207,7 +207,7 @@ Teacher: You're welcome. | Rica ederim.
 
 > Bir şey yapmadan önce dikkat çekmek: *Excuse me*.
 
-**3.** Selin ne istiyor?
+**3.** Clara ne istiyor?
 
 - [ ] Bir kelimenin yazılışını
 - [x] Öğretmenin daha yavaş konuşmasını
@@ -493,7 +493,7 @@ Eight. They walk to school.
 
 **21.** *How are you?* sorusuna uygun cevap:
 
-- [ ] I'm Ali.
+- [ ] I'm Henry.
 - [x] I'm fine, thanks. And you?
 - [ ] I'm from Turkey.
 

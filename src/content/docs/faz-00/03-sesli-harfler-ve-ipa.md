@@ -144,7 +144,7 @@ walk. work. | yürümek – çalışmak
 # /ɪ/ ve /iː/
 ship | /ʃɪp/ | gemi | The ship is big. | Gemi büyük.
 sheep | /ʃiːp/ | koyun | The sheep are white. | Koyunlar beyaz.
-live | /lɪv/ | yaşamak | I live in Konya. | Konya'da yaşıyorum.
+live | /lɪv/ | yaşamak | I live in York. | York'ta yaşıyorum.
 leave | /liːv/ | ayrılmak, bırakmak | Please don't leave. | Lütfen gitme.
 # /e/ ve /æ/
 bed | /bed/ | yatak | The bed is comfortable. | Yatak rahat.
@@ -166,7 +166,7 @@ work | /wɜːk/ | iş, çalışmak | I'm at work. | İşteyim.
 bird | /bɜːd/ | kuş | The bird is small. | Kuş küçük.
 about | /əˈbaʊt/ | hakkında | It's about music. | Müzik hakkında.
 # Çift sesliler
-name | /neɪm/ | ad | My name is Ali. | Adım Ali.
+name | /neɪm/ | ad | My name is Henry. | Adım Henry.
 time | /taɪm/ | zaman, saat | What time is it? | Saat kaç?
 boy | /bɔɪ/ | erkek çocuk | He's a good boy. | O iyi bir çocuk.
 house | /haʊs/ | ev | It's a big house. | Büyük bir ev.
@@ -272,7 +272,7 @@ Her satırı 🔊 ile dinle ve duyduğun kelimeyi yaz.
 The {{ship}} is in the sea.
 Please {{sit}} down.
 I have two {{men}} in my team.
-I {{live}} in Ankara.
+I {{live}} in Leeds.
 My {{hat}} is black.
 The glass is {{full}}.
 ```

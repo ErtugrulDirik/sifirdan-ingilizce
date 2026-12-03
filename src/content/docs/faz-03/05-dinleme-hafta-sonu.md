@@ -1,11 +1,11 @@
 ---
 title: "3.5 Dinleme: hafta sonu ne yaptın?"
-description: "Gündelik anlatıyı takip etmek: sıra bildiren kelimeler (first, then, after that, in the end), tepki verme (Really? That sounds great! Oh no!), üç farklı ses ve hızda hafta sonu anlatısı, not alma tablosu; konuşma görevi: kendi hafta sonunu anlat. 15 soruluk sınav."
+description: "Gündelik anlatıyı takip etmek: sıra bildiren kelimeler (first, then, after that, in the end), tepki verme (Really? That sounds great! Oh no!), İngiliz ve Amerikan aksanıyla, farklı hızlarda üç hafta sonu anlatısı, not alma tablosu; konuşma görevi: kendi hafta sonunu anlat. 15 soruluk sınav."
 beceriler: [dinleme, konusma, kelime, sinav]
 sure: 50
 ---
 
-Pazartesi sabahı ofiste, okulda ya da bir kafede en sık duyacağın soru: ***How was your weekend?*** ya da ***What did you do at the weekend?*** Bu derste yeni dilbilgisi yok. Sesleri tarayıcının okuma motoru seslendirdiği için aksanlar, cihazındaki seslere göre değişebilir; Sophie İngiliz, Marcus Amerikan aksanıyla ayarlı. 3.1–3.4'te öğrendiğin Past Simple'ı **gerçek bir konuşmada** takip etmeyi ve cevap vermeyi çalışacağız.
+Pazartesi sabahı ofiste, okulda ya da bir kafede en sık duyacağın soru: ***How was your weekend?*** ya da ***What did you do at the weekend?*** Bu derste yeni dilbilgisi yok. 3.1–3.4'te öğrendiğin Past Simple'ı **gerçek bir konuşmada** takip etmeyi ve cevap vermeyi çalışacağız.
 
 ## Kavram: bir anlatıyı takip etmek
 
@@ -57,7 +57,7 @@ Finally, I got home at midnight. | En sonunda gece yarısı eve geldim.
 | Sadece dinliyorum | *Uh-huh. / Right. / I see.* | Hı hı. Anlıyorum. |
 
 ```dinle baslik="Tepkiler"
-I went to a Tarkan concert on Saturday. Wow, really? That sounds amazing! | Cumartesi Tarkan konserine gittim. Vay, gerçekten mi? Harika!
+I went to an Adele concert on Saturday. Wow, really? That sounds amazing! | Cumartesi Adele konserine gittim. Vay, gerçekten mi? Harika!
 I lost my wallet on the bus. Oh no! That's terrible. | Otobüste cüzdanımı kaybettim. Eyvah! Çok kötü.
 I stayed at home and watched films all day. Sounds relaxing! | Evde kalıp bütün gün film izledim. Kulağa dinlendirici geliyor!
 We didn't go to the beach because it rained. Oh, that's a shame. | Yağmur yağdığı için plaja gitmedik. Ah, yazık.
@@ -187,18 +187,18 @@ Marcus: I'm better, thanks. What about you? | Daha iyiyim, teşekkürler. Ya sen
 
 > *I woke up with a terrible cold.*
 
-## Anlatı 3: Priya (daha hızlı, kesintisiz)
+## Anlatı 3: Rachel (İngiliz aksanı, daha hızlı, kesintisiz)
 
 Bu anlatıda araya giren biri yok: tek kişi, kesintisiz ve daha hızlı. Sıra kelimelerine dikkat et.
 
-```dinle baslik="Anlatı 3: Priya" gizli
+```dinle baslik="Anlatı 3: Rachel" gizli aksan="en-GB"
 So, on Saturday morning I had my driving test. I was so nervous! First, the examiner asked me some questions, and then we drove around the city for forty minutes. | Cumartesi sabahı ehliyet sınavım vardı. Çok gergindim! Önce sınav görevlisi bana birkaç soru sordu, sonra kırk dakika şehirde dolaştık.
 I made one small mistake at a roundabout, but in the end I passed! | Bir göbekte küçük bir hata yaptım ama sonunda geçtim!
 After that, I called my mum and she cried. Then in the evening my friends took me to a Thai restaurant to celebrate. | Ondan sonra annemi aradım, ağladı. Sonra akşam arkadaşlarım kutlamak için beni bir Tay restoranına götürdü.
 On Sunday, I borrowed my dad's car and drove to my grandmother's house. It was my first drive alone! | Pazar günü babamın arabasını ödünç alıp büyükannemin evine gittim. Tek başıma ilk sürüşümdü!
 ```
 
-**7.** Priya'nın cumartesi sabahı ne vardı?
+**7.** Rachel'nın cumartesi sabahı ne vardı?
 
 - [ ] İş görüşmesi
 - [x] Ehliyet sınavı
@@ -229,7 +229,7 @@ On Sunday, I borrowed my dad's car and drove to my grandmother's house. It was m
 | --- | --- | --- | --- | --- |
 | 1 | Sophie | Londra, annesi ve babası | Müze → İtalyan restoranı → nehir yürüyüşü; pazar: evde yemek, kâğıt | Güzel, sonunda üzgün |
 | 2 | Marcus | Kardeşi, basketbol | Maç (kaybettiler) → araba kayıp → hasta, yatakta dizi | Kötü |
-| 3 | Priya | Sınav, arkadaşlar, büyükanne | Ehliyet sınavı → geçti → annesini aradı → Tay restoranı; pazar: tek başına sürüş | Gergin ama mutlu |
+| 3 | Rachel | Sınav, arkadaşlar, büyükanne | Ehliyet sınavı → geçti → annesini aradı → Tay restoranı; pazar: tek başına sürüş | Gergin ama mutlu |
 
 </details>
 
@@ -261,7 +261,7 @@ Arkadaşın hafta sonunu anlatıyor. Kalın kısmı soran soruyu yaz.
 
 ```yaz baslik="Karşı soru"
 I went to a concert. → {{Who did you go with?}} // kiminle?
-We went **to Ayvalık**. → {{Where did you go?}}
+We went **to Whitby**. → {{Where did you go?}}
 It was **amazing**. → {{How was it?}}
 We came back **on Sunday night**. → {{When did you come back?}}
 ```
@@ -370,16 +370,16 @@ Geçen hafta sonunu **1 dakika** boyunca anlat. Telefonuna kaydet.
 Şimdi dinle ve son yedi soruyu cevapla.
 
 ```dinle baslik="Sınav dinlemesi" gizli aksan="en-GB"
-Ben: How was your weekend, Zeynep? | Hafta sonun nasıldı Zeynep?
-Zeynep: Busy! On Saturday morning I went to my nephew's football match. He scored two goals! | Yoğun! Cumartesi sabahı yeğenimin futbol maçına gittim. İki gol attı!
+Ben: How was your weekend, Rosie? | Hafta sonun nasıldı Rosie?
+Rosie: Busy! On Saturday morning I went to my nephew's football match. He scored two goals! | Yoğun! Cumartesi sabahı yeğenimin futbol maçına gittim. İki gol attı!
 Ben: Brilliant! | Harika!
-Zeynep: Then we all had lunch at my sister's house. After that, I went shopping for a new coat, but I didn't find anything. | Sonra hep birlikte kız kardeşimin evinde öğle yemeği yedik. Ondan sonra yeni bir mont almaya gittim ama hiçbir şey bulamadım.
+Rosie: Then we all had lunch at my sister's house. After that, I went shopping for a new coat, but I didn't find anything. | Sonra hep birlikte kız kardeşimin evinde öğle yemeği yedik. Ondan sonra yeni bir mont almaya gittim ama hiçbir şey bulamadım.
 Ben: That's a shame. And Sunday? | Yazık. Ya pazar?
-Zeynep: On Sunday I went hiking with my running club. We walked fifteen kilometres! In the end, it started to rain, so we took a bus back. | Pazar günü koşu kulübümle doğa yürüyüşüne gittim. On beş kilometre yürüdük! Sonunda yağmur başladı, biz de otobüsle döndük.
+Rosie: On Sunday I went hiking with my running club. We walked fifteen kilometres! In the end, it started to rain, so we took a bus back. | Pazar günü koşu kulübümle doğa yürüyüşüne gittim. On beş kilometre yürüdük! Sonunda yağmur başladı, biz de otobüsle döndük.
 Ben: Wow, I just stayed in and watched films! | Vay, ben sadece evde kalıp film izledim!
 ```
 
-**9.** Zeynep cumartesi sabahı nereye gitti?
+**9.** Rosie cumartesi sabahı nereye gitti?
 
 - [ ] Alışverişe
 - [x] Yeğeninin futbol maçına
@@ -399,11 +399,11 @@ Ben: Wow, I just stayed in and watched films! | Vay, ben sadece evde kalıp film
 
 - [x] Kız kardeşinin evinde
 - [ ] Bir restoranda
-- [ ] Zeynep'in evinde
+- [ ] Rosie'nin evinde
 
 > *at my sister's house*
 
-**12.** Zeynep yeni bir mont aldı mı?
+**12.** Rosie yeni bir mont aldı mı?
 
 - [ ] Evet
 - [x] Hayır

@@ -183,16 +183,16 @@ how much | /haʊ ˈmʌtʃ/ | ne kadar | How much is it? | Ne kadar?
 
 ```dinle baslik="Partide" gizli aksan="en-US"
 Jake: Hi, I'm Jake. Are you a friend of Lisa? | Selam, ben Jake. Lisa'nın arkadaşı mısın?
-Deniz: Yes, I am. I'm Deniz. Nice to meet you. | Evet. Ben Deniz. Memnun oldum.
+Natalie: Yes, I am. I'm Natalie. Nice to meet you. | Evet. Ben Natalie. Memnun oldum.
 Jake: Nice to meet you too. Are you a student? | Ben de. Öğrenci misin?
-Deniz: No, I'm not. I'm a nurse. I'm thirty. | Hayır. Hemşireyim. Otuz yaşındayım.
+Natalie: No, I'm not. I'm a nurse. I'm thirty. | Hayır. Hemşireyim. Otuz yaşındayım.
 Jake: Really? I'm thirty too! | Gerçekten mi? Ben de otuz yaşındayım!
-Deniz: What's your phone number, Jake? | Telefon numaran ne Jake?
+Natalie: What's your phone number, Jake? | Telefon numaran ne Jake?
 Jake: It's five five five, two one eight, four zero seven zero. | 555 218 4070.
-Deniz: Five five five, two one eight, four zero seven zero. Great. | 555 218 4070. Harika.
+Natalie: Five five five, two one eight, four zero seven zero. Great. | 555 218 4070. Harika.
 ```
 
-**1.** Deniz kaç yaşında?
+**1.** Natalie kaç yaşında?
 
 - [ ] 13
 - [x] 30

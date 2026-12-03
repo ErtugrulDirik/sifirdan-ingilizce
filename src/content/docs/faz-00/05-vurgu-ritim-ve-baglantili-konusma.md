@@ -86,7 +86,7 @@ Cümlede hangi kelimeler vurgulanır? Genel kural:
 ```dinle baslik="Cümle vurgusu"
 I WANT to GO to LONdon. | Londra'ya gitmek istiyorum.
 WHERE are you FROM? | Nerelisin?
-She's a TEACHer at a SCHOOL in ANkara. | Ankara'da bir okulda öğretmen.
+She's a TEACHer at a SCHOOL in ANkara. | Leeds'te bir okulda öğretmen.
 I CAN'T COME on MONday. | Pazartesi gelemem.
 ```
 

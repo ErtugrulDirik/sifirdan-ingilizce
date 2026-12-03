@@ -5,21 +5,21 @@ beceriler: [dilbilgisi, okuma, dinleme, sinav]
 sure: 55
 ---
 
-Faz 4'e hoş geldin. Bu fazda planlarını anlatacak, deneyimlerinden söz edecek ve şeyleri **karşılaştıracaksın**. Karşılaştırmayla başlıyoruz: *İstanbul Ankara'dan büyük. Bu telefon daha ucuz. Bugün dünden daha iyi.*
+Faz 4'e hoş geldin. Bu fazda planlarını anlatacak, deneyimlerinden söz edecek ve şeyleri **karşılaştıracaksın**. Karşılaştırmayla başlıyoruz: *Sydney Leeds'ten büyük. Bu telefon daha ucuz. Bugün dünden daha iyi.*
 
 ## Kavram
 
-Türkçede karşılaştırma için **-den** eki ve **daha** kelimesini kullanırız: *Ali Can**dan** (**daha**) uzun.* İngilizcede de iki parça var:
+Türkçede karşılaştırma için **-den** eki ve **daha** kelimesini kullanırız: *Henry Dan'**dan** (**daha**) uzun.* İngilizcede de iki parça var:
 
 | Türkçe | İngilizce |
 | --- | --- |
 | daha uzun | **taller** (tall + -er) |
 | daha pahalı | **more** expensive |
-| Can**dan** | **than** Can |
+| Dan'**dan** | **than** Dan |
 
-*Ali is **taller than** Can.* — *This phone is **more expensive than** that one.*
+*Henry is **taller than** Dan.* — *This phone is **more expensive than** that one.*
 
-Türkçede sıra *Can'dan daha uzun*; İngilizcede tersi: *taller than Can*. **than** her zaman karşılaştırılan şeyden **önce** gelir.
+Türkçede sıra *Dan'dan daha uzun*; İngilizcede tersi: *taller than Dan*. **than** her zaman karşılaştırılan şeyden **önce** gelir.
 
 ## Yapı 1: Kısa sıfatlar: -er
 
@@ -36,7 +36,7 @@ Türkçede sıra *Can'dan daha uzun*; İngilizcede tersi: *taller than Can*. **t
 My brother is taller than me. | Kardeşim benden uzun.
 The train is faster than the bus. | Tren otobüsten hızlı.
 This hotel is cheaper than that one. | Bu otel ötekinden ucuz.
-Summer in Adana is hotter than summer in Istanbul. | Adana'da yaz İstanbul'dakinden daha sıcak.
+Summer in Phoenix is hotter than summer in Sydney. | Phoenix'te yaz Sydney'dekinden daha sıcak.
 Our new flat is bigger than the old one. | Yeni dairemiz eskisinden büyük.
 ```
 
@@ -122,7 +122,7 @@ Farkın ne kadar olduğunu söylemek için comparative'den önce:
 
 | Kelime | Anlam | Örnek |
 | --- | --- | --- |
-| **much / a lot / far** | çok daha | *London is **much** more expensive than Ankara.* |
+| **much / a lot / far** | çok daha | *London is **much** more expensive than Leeds.* |
 | **a bit / a little / slightly** | biraz daha | *I'm **a bit** taller than my dad.* |
 | **even** | hatta daha da | *It was cold yesterday, but today it's **even** colder.* |
 
@@ -143,7 +143,7 @@ This exam was even harder than the last one. | Bu sınav öncekinden de zordu.
 | ~~more taller~~ | **taller** | Aynı kural. |
 | ~~expensiver~~ | **more expensive** | Uzun sıfat → *more*. |
 | ~~She is taller from me.~~ / ~~than from~~ | taller **than** me | *-den* → *than*. |
-| ~~Ali than taller.~~ | taller **than Ali** | Sıra: sıfat + than + isim. |
+| ~~Henry than taller.~~ | taller **than Henry** | Sıra: sıfat + than + isim. |
 | ~~gooder~~, ~~badder~~ | **better**, **worse** | Düzensiz. |
 | ~~very bigger~~ | **much bigger** | *very* değil *much*. |
 | ~~biger~~, ~~hoter~~ | **bigger**, **hotter** | Son harf ikilenir. |
@@ -153,7 +153,7 @@ This exam was even harder than the last one. | Bu sınav öncekinden de zordu.
 
 ```kelime
 # Şehir sıfatları
-crowded | /ˈkraʊdɪd/ | kalabalık | Istanbul is more crowded than Izmir. | İstanbul İzmir'den kalabalık.
+crowded | /ˈkraʊdɪd/ | kalabalık | Sydney is more crowded than San Diego. | Sydney San Diego'dan kalabalık.
 quiet | /ˈkwaɪət/ | sessiz, sakin | The village is quieter. | Köy daha sakin.
 noisy | /ˈnɔɪzi/ | gürültülü | The city is noisier. | Şehir daha gürültülü.
 safe | /seɪf/ | güvenli | This area is safer. | Bu bölge daha güvenli.
@@ -181,61 +181,61 @@ even | /ˈiːvn/ | hatta, daha da | even worse | daha da kötü
 less | /les/ | daha az | less expensive | daha az pahalı
 ```
 
-## Okuma: İzmir mi, Londra mı?
+## Okuma: Cape Town mı, Londra mı?
 
-Londra'da bir yıl yaşayan Ege, blogunda iki şehri karşılaştırıyor. Oku ve soruları cevapla.
+Londra'da bir yıl yaşayan Oscar, blogunda iki şehri karşılaştırıyor. Oku ve soruları cevapla.
 
-> **Izmir or London?**
+> **Cape Town or London?**
 >
-> Last year I moved from Izmir to London for my job. People often ask me: "Which city is better?" It isn't an easy question!
+> Last year I moved from Cape Town to London for my job. People often ask me: "Which city is better?" It isn't an easy question!
 >
-> London is much bigger than Izmir. It has about nine million people, and Izmir has about four million. So, of course, London is more crowded and the underground is busier, especially in the morning. Izmir feels quieter and more relaxed.
+> London is much bigger than Cape Town. It has about nine million people, and Cape Town has about four and a half million. So, of course, London is more crowded and the underground is busier, especially in the morning. Cape Town feels quieter and more relaxed.
 >
-> The weather is very different. Izmir is a lot hotter and sunnier. In London it rains more often, but the summers are cooler and more comfortable. I prefer that!
+> The weather is very different. Cape Town is a lot hotter and sunnier. In London it rains more often, but the summers are cooler and more comfortable. I prefer that!
 >
-> London is far more expensive than Izmir. My rent here is three times higher, and a coffee costs about four pounds. But salaries are higher too.
+> London is far more expensive than Cape Town. My rent here is three times higher, and a coffee costs about four pounds. But salaries are higher too.
 >
-> For me, the food in Izmir is better. The fish is fresher and the fruit tastes nicer. But London has more museums, theatres and concerts, and most of the museums are free.
+> For me, the food in Cape Town is better. The fish is fresher and the fruit tastes nicer. But London has more museums, theatres and concerts, and most of the museums are free.
 >
-> So, which city is better? I think London is more exciting, but Izmir is home.
+> So, which city is better? I think London is more exciting, but Cape Town is home.
 
 **1.** Hangi şehrin nüfusu daha fazla?
 
 - [x] Londra
-- [ ] İzmir
+- [ ] Cape Town
 
 > *London is much bigger ... about nine million people.*
 
-**2.** Ege'ye göre hangi şehir daha sakin?
+**2.** Oscar'a göre hangi şehir daha sakin?
 
 - [ ] Londra
-- [x] İzmir
+- [x] Cape Town
 
-> *Izmir feels quieter and more relaxed.*
+> *Cape Town feels quieter and more relaxed.*
 
-**3.** Ege Londra'nın yazları hakkında ne düşünüyor?
+**3.** Oscar Londra'nın yazları hakkında ne düşünüyor?
 
 - [x] Daha serin ve rahat; bunu tercih ediyor.
 - [ ] Çok sıcak.
-- [ ] İzmir'in yazlarından daha güneşli.
+- [ ] Cape Town'ın yazlarından daha güneşli.
 
 > *the summers are cooler and more comfortable. I prefer that!*
 
 **4.** Londra'da kira ne kadar?
 
-- [ ] İzmir'le aynı
+- [ ] Cape Town'la aynı
 - [ ] İki katı
 - [x] Üç katı
 
 > *My rent here is three times higher.*
 
-**5.** Ege'ye göre İzmir hangi konuda daha iyi?
+**5.** Oscar'a göre Cape Town hangi konuda daha iyi?
 
 - [ ] Müzeler
 - [x] Yemek
 - [ ] Maaşlar
 
-> *the food in Izmir is better.*
+> *the food in Cape Town is better.*
 
 ## Alıştırmalar
 
@@ -287,7 +287,7 @@ Aşağıdakilerden birini seç ve 5–6 cümleyle karşılaştır: *şehir ↔ k
 <details>
 <summary>Model cevap: şehir ↔ köy</summary>
 
-> I grew up in a village, but now I live in Ankara. The city is much more exciting than the village. There are more shops, cinemas and restaurants. But the village is quieter and safer, and the air is cleaner. Life in the city is more expensive, and the traffic is worse. People in the village are a bit friendlier, I think. For me, the village is better for a holiday, but the city is better for work.
+> I grew up in a village, but now I live in Leeds. The city is much more exciting than the village. There are more shops, cinemas and restaurants. But the village is quieter and safer, and the air is cleaner. Life in the city is more expensive, and the traffic is worse. People in the village are a bit friendlier, I think. For me, the village is better for a holiday, but the city is better for work.
 
 </details>
 
@@ -359,7 +359,7 @@ Aşağıdakilerden birini seç ve 5–6 cümleyle karşılaştır: *şehir ↔ k
 
 > Gündelik: *than me*.
 
-**9.** London is ___ more expensive than Ankara.
+**9.** London is ___ more expensive than Leeds.
 
 - [ ] very
 - [x] much

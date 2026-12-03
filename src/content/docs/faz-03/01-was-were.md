@@ -74,7 +74,7 @@ Dikkat: *Were you ...?* sorusuna cevap **I was** ile verilir, çünkü soru *sen
 ```dinle baslik="Wh- soruları"
 Where were you last night? I was at my sister's. | Dün gece neredeydin? Kız kardeşimdeydim.
 How was your weekend? It was great. | Hafta sonun nasıldı? Harikaydı.
-Who was your first teacher? Mrs Yılmaz. | İlk öğretmenin kimdi? Yılmaz Hanım.
+Who was your first teacher? Mrs Wilson. | İlk öğretmenin kimdi? Bayan Wilson.
 Why were you late? The bus was late. | Neden geç kaldın? Otobüs gecikti.
 What was the weather like? It was sunny. | Hava nasıldı? Güneşliydi.
 How much was it? It was ten pounds. | Ne kadardı? On pounddu.
@@ -110,15 +110,15 @@ Was there a park? Yes, there was. | Park var mıydı? Evet, vardı.
 | Yanlış | Doğru |
 | --- | --- |
 | ~~I born in 1995.~~ | I **was born** in 1995. |
-| ~~She borned in Izmir.~~ | She **was born** in Izmir. |
+| ~~She borned in San Diego.~~ | She **was born** in San Diego. |
 | ~~Where did you born?~~ | Where **were** you **born**? |
 | ~~When you were born?~~ | When **were** you born? |
 
 ```dinle baslik="Doğum"
-I was born in Trabzon in 1998. | 1998'de Trabzon'da doğdum.
+I was born in Boston in 1998. | 1998'de Boston'da doğdum.
 My sister was born in May. | Kız kardeşim mayısta doğdu.
 Where were you born? I was born in Germany. | Nerede doğdun? Almanya'da doğdum.
-When was Atatürk born? In 1881. | Atatürk ne zaman doğdu? 1881'de.
+When was Shakespeare born? In 1564. | Shakespeare ne zaman doğdu? 1564'te.
 ```
 
 Yıl okumayı hatırla (1.3): *1998 = nineteen ninety-eight, 2010 = twenty ten ya da two thousand and ten, 2005 = two thousand and five.*
@@ -167,7 +167,7 @@ childhood | /ˈtʃaɪldhʊd/ | çocukluk | My childhood was happy. | Çocukluğu
 century | /ˈsentʃəri/ | yüzyıl | It was in the 19th century. | 19. yüzyıldaydı.
 past | /pɑːst/ | geçmiş | Forget the past. | Geçmişi unut.
 # Sıfatlar
-born | /bɔːn/ | doğmuş | I was born in Bursa. | Bursa'da doğdum.
+born | /bɔːn/ | doğmuş | I was born in Bristol. | Bristol'da doğdum.
 shy | /ʃaɪ/ | utangaç | I was very shy. | Çok utangaçtım.
 naughty | /ˈnɔːti/ | yaramaz | He was a naughty boy. | Yaramaz bir çocuktu.
 strict | /strɪkt/ | sıkı, katı | My teacher was strict. | Öğretmenim katıydı.
@@ -190,7 +190,7 @@ toy | /tɔɪ/ | oyuncak | There were a lot of toys. | Çok oyuncak vardı.
 ```dinle baslik="Çocukken" gizli aksan="en-GB"
 Emma: I was born in a small village in Wales. There were only two hundred people! My school was tiny. There were only twelve children in my class. I was very happy there. | Galler'de küçük bir köyde doğdum. Sadece iki yüz kişi vardı! Okulum minicikti. Sınıfımda sadece on iki çocuk vardı. Orada çok mutluydum.
 Daniel: I was born in London, but my parents were from Jamaica. Our flat was very small and the street was always crowded and noisy. I wasn't a good student. I was naughty! | Londra'da doğdum ama annemle babam Jamaikalıydı. Dairemiz çok küçüktü ve sokak hep kalabalık ve gürültülüydü. İyi bir öğrenci değildim. Yaramazdım!
-Aylin: I was born in Izmir in 1990. My grandparents were farmers, and every summer we were at their farm. There wasn't a TV, but there were a lot of animals. I was scared of the cows! | 1990'da İzmir'de doğdum. Büyükannemle büyükbabam çiftçiydi ve her yaz onların çiftliğindeydik. Televizyon yoktu ama çok hayvan vardı. İneklerden korkardım!
+Molly: I was born in San Diego in 1990. My grandparents were farmers, and every summer we were at their farm. There wasn't a TV, but there were a lot of animals. I was scared of the cows! | 1990'da San Diego'da doğdum. Büyükannemle büyükbabam çiftçiydi ve her yaz onların çiftliğindeydik. Televizyon yoktu ama çok hayvan vardı. İneklerden korkardım!
 ```
 
 **1.** Emma'nın köyünde kaç kişi vardı?
@@ -225,7 +225,7 @@ Aylin: I was born in Izmir in 1990. My grandparents were farmers, and every summ
 
 > *I wasn't a good student. I was naughty!*
 
-**5.** Aylin'in büyükannesinin çiftliğinde ne yoktu?
+**5.** Molly'nin büyükannesinin çiftliğinde ne yoktu?
 
 - [x] Televizyon
 - [ ] Hayvan
@@ -242,7 +242,7 @@ I {{was}} at the dentist yesterday.
 My friends {{were}} at the beach.
 It {{was}} a beautiful day.
 You {{were}} right!
-Ali and I {{were}} classmates.
+Henry and I {{were}} classmates.
 The tickets {{were}} very expensive.
 There {{was}} a big tree in our garden.
 There {{were}} three bedrooms in the flat.
@@ -264,7 +264,7 @@ you / at work yesterday? → {{Were you at work yesterday?}}
 — (✗) → {{No, I wasn't.|No, I was not.}}
 the film / good? → {{Was the film good?}}
 — (✓) → {{Yes, it was.}}
-your parents / born in Ankara? → {{Were your parents born in Ankara?}}
+your parents / born in Leeds? → {{Were your parents born in Leeds?}}
 — (✓) → {{Yes, they were.}}
 ```
 
@@ -273,7 +273,7 @@ your parents / born in Ankara? → {{Were your parents born in Ankara?}}
 Kalın bilgiyi soran soruyu yaz.
 
 ```yaz baslik="Soru yaz"
-I was **in Bodrum** last week. → {{Where were you last week?}}
+I was **in Cornwall** last week. → {{Where were you last week?}}
 The party was **great**. → {{How was the party?}}
 She was born **in 2001**. → {{When was she born?|What year was she born?}}
 They were late **because of the traffic**. → {{Why were they late?}}
@@ -292,7 +292,7 @@ dün sabah → {{yesterday morning}}
 ### F. Hatayı düzelt
 
 ```yaz baslik="Doğru cümleyi yaz"
-I born in Izmir. → {{I was born in Izmir.}}
+I born in San Diego. → {{I was born in San Diego.}}
 We was very tired. → {{We were very tired.}}
 Did you at home yesterday? → {{Were you at home yesterday?}}
 I was in Rome the last year. → {{I was in Rome last year.}}
@@ -300,7 +300,7 @@ I was in Rome the last year. → {{I was in Rome last year.}}
 
 ### G. Konuşma
 
-Soruları dinle, kendin için en az iki cümleyle cevap ver: *Where were you born? → I was born in Konya. It was a big hospital in the city centre.*
+Soruları dinle, kendin için en az iki cümleyle cevap ver: *Where were you born? → I was born in York. It was a big hospital in the city centre.*
 
 ```dinle baslik="Kendin için cevapla"
 Where were you born? | Nerede doğdun?

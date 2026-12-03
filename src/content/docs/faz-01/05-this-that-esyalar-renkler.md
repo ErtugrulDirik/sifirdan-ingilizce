@@ -74,8 +74,8 @@ Bu kelimeler bir ismin önünde de kullanılabilir. Kural aynı: isim tekilse *t
 
 ### Telefonda ve tanıştırırken this
 
-- Telefonda kendini tanıtırken: ***This is** Ali.* (Ben Ali.) ~~I am Ali~~ telefonda pek kullanılmaz.
-- Birini tanıştırırken: ***This is** my friend Can.* (Bu arkadaşım Can.) — 1.10'da.
+- Telefonda kendini tanıtırken: ***This is** Henry.* (Ben Henry.) ~~I am Henry~~ telefonda pek kullanılmaz.
+- Birini tanıştırırken: ***This is** my friend Dan.* (Bu arkadaşım Dan.) — 1.10'da.
 
 ## Renkler
 
@@ -167,20 +167,20 @@ Bir yolcu havalimanındaki kayıp eşya bürosunda. **Metne bakmadan iki kez din
 
 ```dinle baslik="Kayıp eşya bürosu" gizli aksan="en-GB"
 Officer: Good morning. Can I help you? | Günaydın. Yardımcı olabilir miyim?
-Ayla: Yes, please. My bag isn't here. | Evet, lütfen. Çantam burada değil.
+Julia: Yes, please. My bag isn't here. | Evet, lütfen. Çantam burada değil.
 Officer: OK. What colour is it? | Tamam. Ne renk?
-Ayla: It's black. It's a big black bag. | Siyah. Büyük siyah bir çanta.
+Julia: It's black. It's a big black bag. | Siyah. Büyük siyah bir çanta.
 Officer: Is that your bag, there? | Şuradaki çanta sizin mi?
-Ayla: No, it isn't. That bag is dark blue. | Hayır. O çanta lacivert.
+Julia: No, it isn't. That bag is dark blue. | Hayır. O çanta lacivert.
 Officer: What about this one? | Peki bu?
-Ayla: Yes! That's my bag! Thank you. Oh, and my glasses. | Evet! Bu benim çantam! Teşekkürler. Ah, bir de gözlüğüm.
+Julia: Yes! That's my bag! Thank you. Oh, and my glasses. | Evet! Bu benim çantam! Teşekkürler. Ah, bir de gözlüğüm.
 Officer: Are these your glasses? | Bu gözlük sizin mi?
-Ayla: No, they aren't. My glasses are brown. | Hayır. Benim gözlüğüm kahverengi.
+Julia: No, they aren't. My glasses are brown. | Hayır. Benim gözlüğüm kahverengi.
 Officer: Sorry. What about those, on the desk? | Üzgünüm. Peki masanın üstündekiler?
-Ayla: Yes, those are my glasses! | Evet, onlar benim gözlüğüm!
+Julia: Yes, those are my glasses! | Evet, onlar benim gözlüğüm!
 ```
 
-**1.** Ayla'nın çantası ne renk?
+**1.** Julia'nın çantası ne renk?
 
 - [ ] Lacivert
 - [x] Siyah
@@ -188,7 +188,7 @@ Ayla: Yes, those are my glasses! | Evet, onlar benim gözlüğüm!
 
 > *It's a big black bag.*
 
-**2.** Görevlinin ilk gösterdiği çanta neden Ayla'nın değil?
+**2.** Görevlinin ilk gösterdiği çanta neden Julia'nın değil?
 
 - [x] Lacivert.
 - [ ] Küçük.
@@ -196,15 +196,15 @@ Ayla: Yes, those are my glasses! | Evet, onlar benim gözlüğüm!
 
 > *That bag is dark blue.*
 
-**3.** Ayla'nın gözlüğü nerede?
+**3.** Julia'nın gözlüğü nerede?
 
 - [ ] Çantasının içinde
 - [x] Masanın üstünde
 - [ ] Görevlinin elinde
 
-> *What about those, on the desk? – Yes, those are my glasses!* Görevlinin elindekiler (*these*) Ayla'nın değil.
+> *What about those, on the desk? – Yes, those are my glasses!* Görevlinin elindekiler (*these*) Julia'nın değil.
 
-**4.** Ayla'nın gözlüğü ne renk?
+**4.** Julia'nın gözlüğü ne renk?
 
 - [ ] Siyah
 - [x] Kahverengi
@@ -357,11 +357,11 @@ Masanın ya da odanın fotoğrafını çek. 6–8 cümleyle anlat: *this, that, 
 
 > Uzun /iː/, sonu /z/.
 
-**10.** Telefonda "Merhaba, ben Ece." hangisi?
+**10.** Telefonda "Merhaba, ben Laura." hangisi?
 
-- [ ] Hello, I'm this Ece.
-- [x] Hello, this is Ece.
-- [ ] Hello, that is Ece.
+- [ ] Hello, I'm this Laura.
+- [x] Hello, this is Laura.
+- [ ] Hello, that is Laura.
 
 > Telefonda kendini *This is ...* ile tanıtırsın.
 

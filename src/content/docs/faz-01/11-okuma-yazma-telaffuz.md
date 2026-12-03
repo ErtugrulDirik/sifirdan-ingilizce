@@ -80,11 +80,11 @@ Aşağıda bir dil değişimi sitesine yazılmış üç profil var. Her metni **
 
 ### Metin 3
 
-> **Hi! I'm Burcu.**
+> **Hi! I'm Diana.**
 >
-> I'm from Turkey. I'm forty-five and I'm an English teacher in a small town near Bolu. I'm married and I've got two children. My son is eighteen and my daughter is fifteen. My husband is a farmer. Our house is small, but our garden is very big. My students are lovely, but they aren't very quiet! I'm here because I want to talk to people from different countries.
+> I'm from Ireland. I'm forty-five and I'm an English teacher in a small town near Galway. I'm married and I've got two children. My son is eighteen and my daughter is fifteen. My husband is a farmer. Our house is small, but our garden is very big. My students are lovely, but they aren't very quiet! I'm here because I want to talk to people from different countries.
 
-**8.** Burcu'nun mesleği ne?
+**8.** Diana'nın mesleği ne?
 
 - [x] İngilizce öğretmeni
 - [ ] Çiftçi
@@ -92,7 +92,7 @@ Aşağıda bir dil değişimi sitesine yazılmış üç profil var. Her metni **
 
 > *I'm an English teacher.*
 
-**9.** Burcu'nun kızı kaç yaşında?
+**9.** Diana'nın kızı kaç yaşında?
 
 - [ ] 18
 - [x] 15
@@ -100,7 +100,7 @@ Aşağıda bir dil değişimi sitesine yazılmış üç profil var. Her metni **
 
 > *my daughter is fifteen.*
 
-**10.** Burcu'nun öğrencileri hakkında hangisi doğru?
+**10.** Diana'nın öğrencileri hakkında hangisi doğru?
 
 - [ ] Çok sessizler.
 - [x] Çok tatlılar ama sessiz değiller.
@@ -120,8 +120,8 @@ Türkçe ile İngilizcenin yazım kuralları çoğunlukla aynı, ama birkaç ön
 
 | Kural | Örnek | Türkçeden farkı |
 | --- | --- | --- |
-| Cümlenin ilk harfi | **M**y name is Can. | Aynı |
-| **I** (ben) her zaman | Can and **I** are friends. | Türkçede *ben* küçük |
+| Cümlenin ilk harfi | **M**y name is Dan. | Aynı |
+| **I** (ben) her zaman | Dan and **I** are friends. | Türkçede *ben* küçük |
 | Kişi ve yer adları | **A**li, **L**ondon, **T**urkey | Aynı |
 | Milliyetler ve diller | **T**urkish, **E**nglish, **J**apanese | Türkçede de büyük, ama İngilizcede istisna yok |
 | Günler ve aylar | **M**onday, **J**une | Türkçede küçük (*pazartesi, haziran*)! |
@@ -135,25 +135,25 @@ Türkçe ile İngilizcenin yazım kuralları çoğunlukla aynı, ama birkaç ön
 | ? | question mark | Soru sonunda: *Where are you from?* |
 | ! | exclamation mark | Şaşkınlık, heyecan: *That's great!* |
 | , | comma | Liste: *red, blue and green* · *but*'tan önce: *I'm tired, but I'm happy.* |
-| ' | apostrophe | Kısaltma ve sahiplik: *I'm, Ali's* |
+| ' | apostrophe | Kısaltma ve sahiplik: *I'm, Henry's* |
 
 Listede son iki öğe arasında genellikle **virgül yok**, *and* var: *Turkish, English **and** German.*
 
 :::caution[Türkçede kesme işareti, İngilizcede yok]
-Türkçede özel isimlere gelen ekler kesme işaretiyle ayrılır: *Ankara'da, Ali'nin*. İngilizcede ek olmadığı için kesme işareti de yoktur: ~~in Ankara'~~ değil, **in Ankara**. Kesme işareti sadece **kısaltmada** (*I'm*) ve **sahiplikte** (*Ali's*) kullanılır.
+Türkçede özel isimlere gelen ekler kesme işaretiyle ayrılır: *Leeds'te, Henry'nin*. İngilizcede ek olmadığı için kesme işareti de yoktur: ~~in Leeds'~~ değil, **in Leeds**. Kesme işareti sadece **kısaltmada** (*I'm*) ve **sahiplikte** (*Henry's*) kullanılır.
 :::
 
 ## Cümle birleştirme: and ve but
 
-Kısa cümleleri art arda yazmak metni çocukça gösterir: *I'm Can. I'm from Izmir. I'm a student. I'm happy.* İki bağlaçla metin akıcılaşır:
+Kısa cümleleri art arda yazmak metni çocukça gösterir: *I'm Dan. I'm from San Diego. I'm a student. I'm happy.* İki bağlaçla metin akıcılaşır:
 
-- **and** (ve): **benzer** bilgileri birleştirir. *I'm from Izmir **and** I'm a student.*
-- **but** (ama): **zıt** bilgileri birleştirir. *I'm from Izmir, **but** I'm in Ankara now.* (*but*'tan önce genellikle virgül.)
+- **and** (ve): **benzer** bilgileri birleştirir. *I'm from San Diego **and** I'm a student.*
+- **but** (ama): **zıt** bilgileri birleştirir. *I'm from San Diego, **but** I'm in Leeds now.* (*but*'tan önce genellikle virgül.)
 
 ```dinle baslik="and ve but"
 I'm a teacher and my wife is a doctor. | Ben öğretmenim, eşim de doktor.
 My flat is small, but it's very nice. | Dairem küçük ama çok güzel.
-She's Turkish, but she isn't from Turkey. She's from Germany. | O Türk ama Türkiye'den değil. Almanya'dan.
+She's Italian, but she isn't from Italy. She's from Germany. | O İtalyan ama İtalya'dan değil. Almanya'dan.
 We're tired and we're hungry. | Yorgunuz ve açız.
 ```
 
@@ -185,9 +185,9 @@ These are his keys. | Bunlar onun anahtarları.
 
 ```dinle baslik="/s/, /z/, /ɪz/"
 cats. Mark's. aunts. | /s/
-friends. Ali's. cousins. | /z/
+friends. Henry's. cousins. | /z/
 nieces. James's. glasses. | /ɪz/
-My aunt's nieces are Ali's cousins. | Teyzemin yeğenleri Ali'nin kuzenleri.
+My aunt's nieces are Henry's cousins. | Teyzemin yeğenleri Henry'nin kuzenleri.
 ```
 
 ## Kelime
@@ -205,14 +205,14 @@ practise | /ˈpræktɪs/ | pratik yapmak | I practise English every day. | Her g
 same | /seɪm/ | aynı | We're the same age. | Aynı yaştayız.
 different | /ˈdɪfrənt/ | farklı | They're from different countries. | Farklı ülkelerdenler.
 both | /bəʊθ/ | ikisi de | My parents are both doctors. | Annem de babam da doktor.
-flag | /flæɡ/ | bayrak | The Turkish flag is red and white. | Türk bayrağı kırmızı ve beyaz.
+flag | /flæɡ/ | bayrak | The Japanese flag is red and white. | Japon bayrağı kırmızı ve beyaz.
 town | /taʊn/ | kasaba, küçük şehir | It's a small town. | Küçük bir kasaba.
 garden | /ˈɡɑːdn/ | bahçe | Our garden is big. | Bahçemiz büyük.
 quiet | /ˈkwaɪət/ | sessiz | The library is quiet. | Kütüphane sessiz.
 lovely | /ˈlʌvli/ | çok tatlı, hoş | My students are lovely. | Öğrencilerim çok tatlı.
 funny | /ˈfʌni/ | komik | My uncle is very funny. | Amcam çok komik.
 clever | /ˈklevə/ | zeki | She's very clever. | O çok zeki.
-food | /fuːd/ | yemek | Turkish food is great. | Türk yemekleri harika.
+food | /fuːd/ | yemek | Italian food is great. | İtalyan yemekleri harika.
 ```
 
 ## Alıştırmalar
@@ -222,12 +222,12 @@ food | /fuːd/ | yemek | Turkish food is great. | Türk yemekleri harika.
 Cümleyi doğru büyük harflerle yeniden yaz.
 
 ```yaz baslik="Büyük harfleri düzelt"
-my name is elif. → {{My name is Elif.}}
+my name is helen. → {{My name is Helen.}}
 i'm from turkey. → {{I'm from Turkey.}}
 she speaks english and german. → {{She speaks English and German.}}
 my birthday is in june. → {{My birthday is in June.}}
 mr smith is on monday. → {{Mr Smith is on Monday.}}
-ali and i are turkish. → {{Ali and I are Turkish.}}
+henry and i are english. → {{Henry and I are English.}}
 ```
 
 ### B. and mı, but mı?
@@ -257,8 +257,8 @@ Eksik noktalamayı ekle (virgül, soru işareti, nokta, kesme işareti).
 
 ```yaz baslik="Noktalamayı düzelt"
 where are you from → {{Where are you from?}}
-im from Bursa → {{I'm from Bursa.}}
-Alis car is red → {{Ali's car is red.}}
+im from Bristol → {{I'm from Bristol.}}
+Alis car is red → {{Henry's car is red.}}
 I speak Turkish English and French → {{I speak Turkish, English and French.}}
 ```
 
@@ -267,7 +267,7 @@ I speak Turkish English and French → {{I speak Turkish, English and French.}}
 ```yaz baslik="Dinle ve yaz" dinle
 {{He's}} {{his}} cousin.
 {{These}} are my {{keys}}.
-I {{live}} in Izmir.
+I {{live}} in San Diego.
 She's {{fifteen}}.
 My {{sister}} speaks {{Chinese}}.
 ```
@@ -287,9 +287,9 @@ Bir dil değişimi sitesi için kendi profilini yaz. Yukarıdaki üç metni örn
 <details>
 <summary>Model cevap (64 kelime)</summary>
 
-> **Hi, I'm Tolga!**
+> **Hi, I'm Victor!**
 >
-> I'm twenty-six and I'm from Eskişehir, but I'm in Istanbul now. I'm a sales manager at a big company. My parents are retired and they're in Eskişehir. My sister is a dentist. Her name is Gül and she's very funny. I'm not married, but I've got a lovely cat! My English is OK, but my German isn't very good. Nice to meet you!
+> I'm twenty-six and I'm from Oxford, but I'm in Sydney now. I'm a sales manager at a big company. My parents are retired and they're in Oxford. My sister is a dentist. Her name is Bella and she's very funny. I'm not married, but I've got a lovely cat! My English is OK, but my German isn't very good. Nice to meet you!
 
 **Değerlendirme ölçütleri:**
 
@@ -317,17 +317,17 @@ Bir dil değişimi sitesi için kendi profilini yaz. Yukarıdaki üç metni örn
 
 **2.** Hangisi doğru yazılmış?
 
-- [ ] Can and i are friends.
-- [x] Can and I are friends.
+- [ ] Dan and i are friends.
+- [x] Dan and I are friends.
 - [ ] can and I are friends.
 
 > *I* ve cümlenin ilk harfi büyük.
 
 **3.** Hangisi doğru?
 
-- [ ] I'm in Ankara' now.
-- [x] I'm in Ankara now.
-- [ ] I'm in Ankara'da now.
+- [ ] I'm in Leeds' now.
+- [x] I'm in Leeds now.
+- [ ] I'm in Leeds'te now.
 
 > İngilizcede yer adına ek ve kesme işareti gelmez.
 

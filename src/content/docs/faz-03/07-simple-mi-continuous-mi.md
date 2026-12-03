@@ -14,7 +14,7 @@ sure: 60
 | **Yapı** | I work / She works | I'm working / She's working |
 | **Anlam** | Her zaman, genellikle, alışkanlık | Şu an, bu günlerde, geçici |
 | **Gerçekler** | *Water boils at 100°C.* | — |
-| **Kalıcı durum** | *I live in Ankara.* (orası evim) | *I'm living in Ankara this year.* (geçici) |
+| **Kalıcı durum** | *I live in Leeds.* (orası evim) | *I'm living in Leeds this year.* (geçici) |
 | **Alışkanlık** | *I usually walk to work.* | *I'm taking the bus this week.* (istisna) |
 | **İşaret kelimeleri** | always, usually, often, sometimes, never, every day, on Mondays | now, right now, at the moment, today, this week, these days, Look!, Listen! |
 
@@ -52,7 +52,7 @@ Do you understand me? | Beni anlıyor musun?
 I don't remember his name. | Adını hatırlamıyorum.
 She wants a new phone. | Yeni bir telefon istiyor.
 I need help right now. | Şu an yardıma ihtiyacım var.
-This bag belongs to Ayşe. | Bu çanta Ayşe'ye ait.
+This bag belongs to Alice. | Bu çanta Alice'e ait.
 I hear a strange noise. | Garip bir ses duyuyorum.
 It costs fifty pounds. | Elli pound tutuyor.
 ```

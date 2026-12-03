@@ -68,7 +68,7 @@ an umbrella. an uncle. | bir şemsiye, bir amca
 - **Çoğul** isimlerden önce: ~~a books~~ → *books*
 - **Sayılamayan** isimlerden önce: ~~a water~~ → *water* (2.10'da)
 - **Sıfat tek başınaysa**: ~~She's a tired.~~ → *She's tired.* (1.1)
-- **Özel isimlerden** önce: ~~a Ali~~
+- **Özel isimlerden** önce: ~~a Henry~~
 
 ## Kavram 2: Çoğul, Türkçeyle bir fark
 

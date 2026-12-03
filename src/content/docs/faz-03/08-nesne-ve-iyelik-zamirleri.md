@@ -14,9 +14,9 @@ Türkçede *ben* zamirine ek getiririz: *ben**i**, bana, ben**im**le, ben**imki*
 | Türkçe | İngilizce | Türü |
 | --- | --- | --- |
 | **Ben** geldim. | **I** came. | Özne zamiri |
-| Ali **beni** gördü. | Ali saw **me**. | Nesne zamiri |
-| Ali **bana** yardım etti. | Ali helped **me**. | Nesne zamiri |
-| Ali **benimle** geldi. | Ali came **with me**. | Edat + nesne zamiri |
+| Henry **beni** gördü. | Henry saw **me**. | Nesne zamiri |
+| Henry **bana** yardım etti. | Henry helped **me**. | Nesne zamiri |
+| Henry **benimle** geldi. | Henry came **with me**. | Edat + nesne zamiri |
 | **Benim** kitabım | **my** book | İyelik sıfatı |
 | Bu kitap **benimki**. | This book is **mine**. | İyelik zamiri |
 
@@ -106,7 +106,7 @@ Günlük konuşmada tek başına zamir gerektiğinde nesne zamiri kullanılır:
 Türkçede iyelik zamiri *-ki* ekiyle kurulur: *benimki, seninki, onunki, bizimki, onlarınki*.
 
 ```dinle baslik="Benimki, seninki"
-Is this pen yours? No, it isn't mine. It's Ali's. | Bu kalem senin mi? Hayır, benim değil. Ali'nin.
+Is this pen yours? No, it isn't mine. It's Henry's. | Bu kalem senin mi? Hayır, benim değil. Henry'nin.
 Your phone is new. Mine is very old. | Senin telefonun yeni. Benimki çok eski.
 Their house is bigger than ours. | Onların evi bizimkinden büyük.
 That isn't her coat. Hers is red. | O onun ceketi değil. Onunki kırmızı.
@@ -132,7 +132,7 @@ A friend of mine lives in Canada. | Bir arkadaşım Kanada'da yaşıyor.
 
 ```dinle baslik="Whose is this?"
 Whose is this umbrella? It's mine. | Bu şemsiye kimin? Benim.
-Whose bag is this? It's Elif's. | Bu kimin çantası? Elif'in.
+Whose bag is this? It's Helen's. | Bu kimin çantası? Helen'in.
 Whose are these shoes? They're his. | Bu ayakkabılar kimin? Onun.
 Whose turn is it? It's yours! | Sıra kimde? Sende!
 ```
@@ -189,17 +189,17 @@ Bir tren istasyonunun kayıp eşya bürosundasın. **Metne bakmadan iki kez dinl
 
 ```dinle baslik="Kayıp eşya" gizli aksan="en-GB"
 Clerk: Good morning. Can I help you? | Günaydın. Yardımcı olabilir miyim?
-Mr Kaya: Yes, please. My wife and I left two bags on the train yesterday. | Evet, lütfen. Eşimle dün trende iki çanta unuttuk.
+Mr Brooks: Yes, please. My wife and I left two bags on the train yesterday. | Evet, lütfen. Eşimle dün trende iki çanta unuttuk.
 Clerk: OK. Can you describe them? | Tamam. Onları tarif edebilir misiniz?
-Mr Kaya: Mine is a small black backpack. Hers is a big brown bag. | Benimki küçük siyah bir sırt çantası. Onunki büyük kahverengi bir çanta.
+Mr Brooks: Mine is a small black backpack. Hers is a big brown bag. | Benimki küçük siyah bir sırt çantası. Onunki büyük kahverengi bir çanta.
 Clerk: Let me look. Is this yours? | Bir bakayım. Bu sizin mi?
-Mr Kaya: Yes! That's mine. Thank you! And is that brown bag hers? | Evet! O benim. Teşekkürler! O kahverengi çanta da onun mu?
+Mr Brooks: Yes! That's mine. Thank you! And is that brown bag hers? | Evet! O benim. Teşekkürler! O kahverengi çanta da onun mu?
 Clerk: This one? There's a name in it. Is your wife's name Sarah Jones? | Bu mu? İçinde bir isim var. Eşinizin adı Sarah Jones mı?
-Mr Kaya: No, it isn't. That isn't hers. Her name's Nur. | Hayır. O onun değil. Onun adı Nur.
+Mr Brooks: No, it isn't. That isn't hers. Her name's Jane. | Hayır. O onun değil. Onun adı Jane.
 Clerk: Sorry. We haven't got her bag. Can you give me your phone number? We can call you. | Üzgünüm. Onun çantası bizde yok. Telefon numaranızı verebilir misiniz? Sizi arayabiliriz.
 ```
 
-**1.** Bay Kaya'nın çantası nasıl?
+**1.** Bay Brooks'un çantası nasıl?
 
 - [x] Küçük siyah sırt çantası
 - [ ] Büyük kahverengi çanta
@@ -215,7 +215,7 @@ Clerk: Sorry. We haven't got her bag. Can you give me your phone number? We can 
 
 > *Hers is a big brown bag.*
 
-**3.** Bay Kaya kendi çantasını buldu mu?
+**3.** Bay Brooks kendi çantasını buldu mu?
 
 - [x] Evet
 - [ ] Hayır
@@ -243,12 +243,12 @@ Clerk: Sorry. We haven't got her bag. Can you give me your phone number? We can 
 ### A. Nesne zamiri
 
 ```yaz baslik="Kalın kelimenin yerine zamir yaz"
-I see **Ali** every day. → I see {{him}} every day.
+I see **Henry** every day. → I see {{him}} every day.
 Call **your mother**. → Call {{her}}.
 I don't like **these shoes**. → I don't like {{them}}.
 She lives near **my husband and me**. → She lives near {{us}}.
 Give **the book** to me. → Give {{it}} to me.
-Can you help **Elif and Can**? → Can you help {{them}}?
+Can you help **Helen and Dan**? → Can you help {{them}}?
 ```
 
 ### B. Edat + zamir
@@ -323,7 +323,7 @@ Evindeki beş eşyayı (masadaki, çantandaki) düşün. Her biri için *Whose .
 
 > Edattan sonra nesne zamiri.
 
-**4.** This book isn't ___. It's Can's.
+**4.** This book isn't ___. It's Dan's.
 
 - [x] mine
 - [ ] my

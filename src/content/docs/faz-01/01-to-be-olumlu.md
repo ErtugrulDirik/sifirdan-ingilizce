@@ -61,8 +61,8 @@ they | onlar
 
 Türkçede tek bir *o* var; İngilizcede üç tane. Hangisini seçeceğini anlamak için kime ya da neye işaret ettiğine bak:
 
-- *Ahmet* → **he** · *Zeynep* → **she** · *the table* (masa) → **it** · *my cat* (kedim) → **it**
-- *Ahmet and Zeynep* → **they** · *the books* (kitaplar) → **they** · *Ahmet and I* → **we**
+- *Kevin* → **he** · *Rosie* → **she** · *the table* (masa) → **it** · *my cat* (kedim) → **it**
+- *Kevin and Rosie* → **they** · *the books* (kitaplar) → **they** · *Kevin and I* → **we**
 
 :::tip[it: Türkçede olmayan özne]
 Türkçede *Soğuk.*, *Saat beş.*, *Pahalı.* diye öznesiz cümleler kurarız. İngilizcede özne şarttır; bu boşluğu **it** doldurur: *It is cold. It is five o'clock. It is expensive.*
@@ -83,8 +83,8 @@ Türkçede *Soğuk.*, *Saat beş.*, *Pahalı.* diye öznesiz cümleler kurarız.
 Kural üç satırda:
 
 - **I** → **am** (sadece *I* ile).
-- **he, she, it** ve **tek bir isim** (*Ali, my mother, the car*) → **is**.
-- **you, we, they** ve **çoğul isimler** (*Ali and Can, the cars*) → **are**.
+- **he, she, it** ve **tek bir isim** (*Henry, my mother, the car*) → **is**.
+- **you, we, they** ve **çoğul isimler** (*Henry and Dan, the cars*) → **are**.
 
 ### Kısaltmalar
 
@@ -94,13 +94,13 @@ Konuşmada neredeyse her zaman kısaltma kullanılır: *I am* değil *I'm*. Yaz�
 I am happy. I'm happy. | Mutluyum.
 You are right. You're right. | Haklısın.
 He is busy. He's busy. | O meşgul.
-She is from Izmir. She's from Izmir. | O İzmirli.
+She is from San Diego. She's from San Diego. | O San Diego'dan.
 It is late. It's late. | Geç oldu.
 We are ready. We're ready. | Hazırız.
 They are friends. They're friends. | Onlar arkadaş.
 ```
 
-İsimlerle de *is* kısaltılabilir: *Ali's a doctor.*, *My mother's at home.* Ama *are* isimlerle kısaltılmaz: ~~The books're~~ yazılmaz.
+İsimlerle de *is* kısaltılabilir: *Henry's a doctor.*, *My mother's at home.* Ama *are* isimlerle kısaltılmaz: ~~The books're~~ yazılmaz.
 
 :::caution[Kısaltmanın okunuşu]
 *you're* ile *your* (senin), *they're* ile *their* (onların) ve *there* (orada), *it's* ile *its* (onun) aynı ya da çok benzer okunur. Yazarken karıştırma: **it's** = *it is*, **its** = onun (*The cat is hungry. Its bowl is empty.*). Bunları 1.7'de ayrıntılı göreceğiz.
@@ -137,7 +137,7 @@ It's expensive. | Pahalı.
 ```dinle baslik="Yer"
 I'm **at** home. | Evdeyim.
 She's **at** work. | O iş yerinde.
-We're **in** Ankara. | Ankara'dayız.
+We're **in** Leeds. | Leeds'teyiz.
 The keys are **on** the table. | Anahtarlar masanın üstünde.
 ```
 
@@ -172,7 +172,7 @@ Türkçe konuşanların bu konuda en sık yaptığı hatalar. Her birini sesli o
 | ~~I am work in a bank.~~ | **I work in a bank.** | *work* zaten fiil; yanına *am* gelmez. *am/is/are* ile diğer fiiller birlikte kullanılmaz (2.1'de). |
 | ~~I have 30 years.~~ | **I'm 30.** | Yaş *to be* ile söylenir. |
 | ~~He is a engineer.~~ | **He's an engineer.** | Sesli harfle başlayan kelimeden önce *an*. |
-| ~~Ali and Can is friends.~~ | **Ali and Can are friends.** | İki kişi = çoğul = *are*. |
+| ~~Henry and Dan is friends.~~ | **Henry and Dan are friends.** | İki kişi = çoğul = *are*. |
 | ~~She is in home.~~ | **She's at home.** | *at home* kalıptır. |
 | ~~i am happy.~~ | **I am happy.** | *I* her zaman büyük harf. |
 
@@ -210,50 +210,50 @@ married | /ˈmærid/ | evli | My parents are married. | Annemle babam evli.
 single | /ˈsɪŋɡl/ | bekâr | My brother is single. | Erkek kardeşim bekâr.
 young | /jʌŋ/ | genç | You're young. | Gençsin.
 old | /əʊld/ | yaşlı, eski | My car is old. | Arabam eski.
-friend | /frend/ | arkadaş | Can is my best friend. | Can benim en iyi arkadaşım.
+friend | /frend/ | arkadaş | Dan is my best friend. | Dan benim en iyi arkadaşım.
 # Nerede?
 at home | /ət ˈhəʊm/ | evde | I'm at home. | Evdeyim.
 at work | /ət ˈwɜːk/ | işte | Dad is at work. | Babam işte.
 at school | /ət ˈskuːl/ | okulda | The kids are at school. | Çocuklar okulda.
-from | /frɒm/ | -den, -dan | I'm from Bursa. | Bursalıyım.
+from | /frɒm/ | -den, -dan | I'm from Bristol. | Bristol'danım.
 ```
 
 ## Dinleme: dil okulunda kayıt
 
-Selin, Londra'daki bir dil okuluna kayıt yaptırıyor. **Önce metne bakmadan iki kez dinle**, sonra soruları cevapla. Konuşmanın İngiliz aksanıyla geldiğine dikkat et.
+Clara, Londra'daki bir dil okuluna kayıt yaptırıyor. **Önce metne bakmadan iki kez dinle**, sonra soruları cevapla. Konuşmanın İngiliz aksanıyla geldiğine dikkat et.
 
 ```dinle baslik="Kayıt masasında" gizli aksan="en-GB"
 Receptionist: Good morning! Welcome to the London School of English. | Günaydın! London School of English'e hoş geldiniz.
-Selin: Good morning. I'm a new student. | Günaydın. Ben yeni bir öğrenciyim.
+Clara: Good morning. I'm a new student. | Günaydın. Ben yeni bir öğrenciyim.
 Receptionist: Great. What's your name, please? | Harika. Adınız nedir, lütfen?
-Selin: My name's Selin Kaya. | Adım Selin Kaya.
-Receptionist: And where are you from, Selin? | Peki nerelisiniz Selin?
-Selin: I'm from Turkey. I'm from Izmir. | Türkiye'denim. İzmirliyim.
+Clara: My name's Clara Brooks. | Adım Clara Brooks.
+Receptionist: And where are you from, Clara? | Peki nerelisiniz Clara?
+Clara: I'm from the USA. I'm from San Diego. | ABD'denim. San Diego'danım.
 Receptionist: Lovely. Are you a university student? | Ne güzel. Üniversite öğrencisi misiniz?
-Selin: No, I'm not. I'm a nurse. I'm twenty-six. | Hayır, değilim. Hemşireyim. Yirmi altı yaşındayım.
+Clara: No, I'm not. I'm a nurse. I'm twenty-six. | Hayır, değilim. Hemşireyim. Yirmi altı yaşındayım.
 Receptionist: OK. Your teacher is Mr Brown. He's very nice. | Tamam. Öğretmeniniz Bay Brown. Çok iyi biridir.
-Selin: Where is he now? | Şu an nerede?
+Clara: Where is he now? | Şu an nerede?
 Receptionist: He's in Room 4. The other students are there too. | 4 numaralı odada. Diğer öğrenciler de orada.
-Selin: Thank you very much. | Çok teşekkür ederim.
+Clara: Thank you very much. | Çok teşekkür ederim.
 ```
 
-**1.** Selin nereli?
+**1.** Clara nereli?
 
 - [ ] Londra
-- [ ] İstanbul
-- [x] İzmir
+- [ ] Sydney
+- [x] San Diego
 
-> *I'm from Turkey. I'm from Izmir.*
+> *I'm from the USA. I'm from San Diego.*
 
-**2.** Selin'in mesleği ne?
+**2.** Clara'nın mesleği ne?
 
 - [ ] Üniversite öğrencisi
 - [ ] Öğretmen
 - [x] Hemşire
 
-> *No, I'm not. I'm a nurse.* Selin üniversite öğrencisi olmadığını söylüyor.
+> *No, I'm not. I'm a nurse.* Clara üniversite öğrencisi olmadığını söylüyor.
 
-**3.** Selin kaç yaşında?
+**3.** Clara kaç yaşında?
 
 - [ ] 16
 - [x] 26
@@ -277,7 +277,7 @@ Selin: Thank you very much. | Çok teşekkür ederim.
 
 > *He's in Room 4. The other students are there too.*
 
-Şimdi metni aç ve şu soruları kendine sor: Selin hangi cümlelerde *am*, resepsiyonist hangilerinde *is* ve *are* kullanıyor? Neden?
+Şimdi metni aç ve şu soruları kendine sor: Clara hangi cümlelerde *am*, resepsiyonist hangilerinde *is* ve *are* kullanıyor? Neden?
 
 ## Alıştırmalar
 
@@ -288,13 +288,13 @@ I {{am}} a student.
 My father {{is}} a driver.
 You {{are}} my best friend.
 It {{is}} very cold today.
-Elif and Deniz {{are}} sisters.
+Helen and Natalie {{are}} sisters.
 We {{are}} at school.
 The coffee {{is}} hot.
 They {{are}} from Germany.
 She {{is}} twenty years old.
 The books {{are}} on the table.
-My name {{is}} Kerem.
+My name {{is}} Owen.
 Mr and Mrs Smith {{are}} married.
 ```
 
@@ -313,11 +313,11 @@ they are → {{they're}}
 ### C. Doğru zamiri seç
 
 ```yaz baslik="he, she, it, we ya da they?"
-Ayşe → {{she}}
-Mehmet → {{he}}
+Alice → {{she}}
+Philip → {{he}}
 the phone → {{it}}
 my parents → {{they}}
-Ali and I → {{we}}
+Henry and I → {{we}}
 the dog → {{it}}
 the students → {{they}}
 my grandmother → {{she}}
@@ -345,7 +345,7 @@ I student. → {{I'm a student.|I am a student.}}
 She tired. → {{She's tired.|She is tired.}}
 I have 18 years. → {{I'm 18.|I am 18.|I'm 18 years old.|I am 18 years old.|I'm eighteen.|I am eighteen.}}
 He is a engineer. → {{He's an engineer.|He is an engineer.}}
-Can and Ece is friends. → {{Can and Ece are friends.}}
+Dan and Laura is friends. → {{Dan and Laura are friends.}}
 We are in home. → {{We're at home.|We are at home.}}
 ```
 
@@ -357,7 +357,7 @@ Kısaltmalı ya da kısaltmasız yazabilirsin; ikisi de kabul edilir.
 Ben mühendisim. → {{I'm an engineer.|I am an engineer.}}
 O (kadın) çok mutlu. → {{She's very happy.|She is very happy.}}
 Hava soğuk. → {{It's cold.|It is cold.}}
-Biz Ankara'dayız. → {{We're in Ankara.|We are in Ankara.}}
+Biz Leeds'teyiz. → {{We're in Leeds.|We are in Leeds.}}
 Onlar aç. → {{They're hungry.|They are hungry.}}
 Sen geç kaldın. → {{You're late.|You are late.}}
 Babam evde. → {{My father is at home.|My father's at home.|My dad is at home.|My dad's at home.}}
@@ -371,7 +371,7 @@ Kendini 5–6 cümleyle tanıt. Sadece bu derste öğrendiklerini kullan: adın,
 <details>
 <summary>Model cevap</summary>
 
-> Hello! My name's Burak. I'm twenty-nine years old. I'm from Turkey. I'm from Trabzon, but I'm in Istanbul now. I'm a software engineer. I'm at home today and I'm very happy.
+> Hello! My name's Chris. I'm twenty-nine years old. I'm from the USA. I'm from Boston, but I'm in Sydney now. I'm a software engineer. I'm at home today and I'm very happy.
 
 Kontrol listesi:
 
@@ -387,11 +387,11 @@ Kontrol listesi:
 Aşağıdaki cümleleri **Yavaş** hızda dinle ve her cümleden sonra durdurup sesli tekrar et. Sonra **Normal** hızda, ses bitmeden kendin de söyleyerek (gölgeleme) tekrar et. Kısaltmaları (*I'm, she's*) tek hece gibi, akıcı söylemeye çalış.
 
 ```dinle baslik="Gölgeleme"
-Hi, I'm Burak. | Selam, ben Burak.
-I'm from Trabzon. | Trabzonluyum.
+Hi, I'm Chris. | Selam, ben Chris.
+I'm from Boston. | Boston'danım.
 I'm an engineer. | Mühendisim.
 My wife's a doctor. | Eşim doktor.
-We're in Istanbul now. | Şimdi İstanbul'dayız.
+We're in Sydney now. | Şimdi Sydney'deyiz.
 We're very happy here. | Burada çok mutluyuz.
 ```
 
@@ -433,7 +433,7 @@ Son olarak telefonunun ses kaydedicisini aç ve G'de yazdığın paragrafı oku.
 
 > *you* tek kişi için de olsa her zaman *are* alır.
 
-**5.** "Ali and Zeynep" yerine hangi zamir gelir?
+**5.** "Henry and Rosie" yerine hangi zamir gelir?
 
 - [ ] we
 - [x] they
@@ -516,8 +516,8 @@ Son olarak telefonunun ses kaydedicisini aç ve G'de yazdığın paragrafı oku.
 **15.** Hangisinde hata **yok**?
 
 - [ ] i am happy.
-- [ ] Ali and me are friends.
-- [x] Ali and I are friends.
+- [ ] Henry and me are friends.
+- [x] Henry and I are friends.
 
 > *I* her zaman büyük harftir; özne konumunda *me* değil *I* kullanılır.
 

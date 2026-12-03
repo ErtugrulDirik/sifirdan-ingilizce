@@ -15,7 +15,7 @@ sure: 55
 | --- | --- | --- |
 | **by** + araç (artikelsiz) | *by bus, by train, by car, by bike, by taxi, by plane, by metro* | ~~by the bus~~, ~~with bus~~ |
 | **on foot** | *I go to work on foot.* | ~~by foot~~ (yaygın ama standart değil) |
-| **walk / drive / cycle / fly** | *I walk to work. We drove to Izmir.* | Fiille anlatmak daha doğal. |
+| **walk / drive / cycle / fly** | *I walk to work. We drove to San Diego.* | Fiille anlatmak daha doğal. |
 | **take** + the + araç | *I take the bus. She took a taxi.* | |
 
 ```dinle baslik="Ulaşım"
@@ -32,7 +32,7 @@ She cycles to work every day. | Her gün işe bisikletle gider.
 | Otobüs, tren, metro, uçak, gemi, bisiklet, motosiklet (ayakta durabildiğin ya da üstüne oturduğun) | **get on** | **get off** |
 | Araba, taksi (eğilerek girdiğin küçük araç) | **get in / into** | **get out of** |
 
-*Get on the bus at Kızılay and **get off** at the third stop.*
+*Get on the bus at Victoria Station and **get off** at the third stop.*
 *Get in the car! — She **got out of** the taxi.*
 
 ### catch ↔ miss
@@ -62,7 +62,7 @@ platform | /ˈplætfɔːm/ | peron | The train leaves from platform 4. | Tren 4.
 stop | /stɒp/ | durak | Get off at the next stop. | Bir sonraki durakta in.
 station | /ˈsteɪʃn/ | istasyon | Where's the station? | İstasyon nerede?
 line | /laɪn/ | hat | Take the red line. | Kırmızı hattı kullan.
-change | /tʃeɪndʒ/ | aktarma yapmak | Change at Taksim. | Taksim'de aktarma yap.
+change | /tʃeɪndʒ/ | aktarma yapmak | Change at Oxford Circus. | Oxford Circus'ta aktarma yap.
 fare | /feə/ | ücret (yolculuk) | How much is the fare? | Ücret ne kadar?
 off-peak | /ˌɒf ˈpiːk/ | yoğun olmayan saat | Off-peak tickets are cheaper. | Yoğun olmayan saat biletleri daha ucuz.
 rush hour | /ˈrʌʃ aʊə/ | trafik saati | Avoid the rush hour. | Trafik saatinden kaçın.
@@ -154,34 +154,34 @@ side effects | /ˈsaɪd ɪˌfekts/ | yan etkiler | Are there any side effects? |
 
 ## Dinleme 1: istasyonda
 
-Yabancı bir turist İstanbul'da metro istasyonunda yol soruyor. **Metne bakmadan iki kez dinle.**
+Yabancı bir turist Londra'da metro istasyonunda yol soruyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Metro istasyonu" gizli aksan="en-US"
-Tourist: Excuse me. How do I get to the Grand Bazaar? | Affedersiniz. Kapalıçarşı'ya nasıl giderim?
-Local: Take the M2 metro to Şişhane. Then you have to change. | M2 metrosuyla Şişhane'ye gidin. Sonra aktarma yapmanız gerekiyor.
+Tourist: Excuse me. How do I get to the British Museum? | Affedersiniz. British Museum'a nasıl giderim?
+Local: Take the Jubilee line to Bond Street. Then you have to change. | Jubilee hattıyla Bond Street'e gidin. Sonra aktarma yapmanız gerekiyor.
 Tourist: Change to what? | Neye aktarma?
-Local: Walk to Karaköy and take the T1 tram. Get off at Beyazıt. The Bazaar is right next to the stop. | Karaköy'e yürüyün ve T1 tramvayına binin. Beyazıt'ta inin. Çarşı durağın hemen yanında.
+Local: Take the Central line and get off at Tottenham Court Road. The museum is a five-minute walk from the station. | Central hattına binin ve Tottenham Court Road'da inin. Müze istasyondan beş dakika yürüme mesafesinde.
 Tourist: How long does it take? | Ne kadar sürüyor?
 Local: About thirty-five minutes. But don't go now. It's rush hour and the trains are very crowded. | Otuz beş dakika kadar. Ama şimdi gitmeyin. Trafik saati ve trenler çok kalabalık.
 Tourist: And where can I buy a ticket? | Bileti nereden alabilirim?
-Local: Use the machine over there. Buy an Istanbulkart. You can use it on the metro, the tram and the ferry. | Şuradaki makineyi kullanın. Bir İstanbulkart alın. Metroda, tramvayda ve vapurda kullanabilirsiniz.
+Local: Use the machine over there. Buy an Oyster card. You can use it on the Tube, the buses and the trains. | Şuradaki makineyi kullanın. Bir Oyster kart alın. Metroda, otobüslerde ve trenlerde kullanabilirsiniz.
 ```
 
-**1.** Turist önce hangi metroya binecek?
+**1.** Turist önce hangi hatta binecek?
 
-- [x] M2
-- [ ] T1
-- [ ] M1
+- [x] Jubilee
+- [ ] Central
+- [ ] Victoria
 
-> *Take the M2 metro to Şişhane.*
+> *Take the Jubilee line to Bond Street.*
 
 **2.** Turist nerede inecek?
 
-- [ ] Karaköy
-- [ ] Şişhane
-- [x] Beyazıt
+- [ ] Bond Street
+- [ ] Oxford Circus
+- [x] Tottenham Court Road
 
-> *Get off at Beyazıt.*
+> *get off at Tottenham Court Road.*
 
 **3.** Yolculuk ne kadar sürüyor?
 
@@ -193,7 +193,7 @@ Local: Use the machine over there. Buy an Istanbulkart. You can use it on the me
 
 **4.** Yerel kişi neden şimdi gitmemesini söylüyor?
 
-- [ ] Çarşı kapalı.
+- [ ] Müze kapalı.
 - [x] Trafik saati; trenler çok kalabalık.
 - [ ] Yağmur yağıyor.
 

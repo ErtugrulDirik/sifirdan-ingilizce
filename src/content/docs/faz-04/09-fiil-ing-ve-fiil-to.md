@@ -186,7 +186,7 @@ go running | /ɡəʊ ˈrʌnɪŋ/ | koşuya çıkmak | I go running every morning
 
 ```dinle baslik="Sesli mesajlar" gizli aksan="en-GB"
 Hi, I'm Daniel. I'm thirty-two and I'm a chef, so of course I love cooking! In my free time I enjoy going hiking and taking photos of nature. I can't stand sitting at home all weekend. I'm learning to speak Italian at the moment, and I hope to visit Sicily next year. I'd like to meet someone who likes travelling. | Merhaba, ben Daniel. Otuz iki yaşındayım ve aşçıyım, bu yüzden tabii ki yemek yapmaya bayılıyorum. Boş zamanlarımda doğa yürüyüşüne çıkmaktan ve doğa fotoğrafları çekmekten keyif alırım. Bütün hafta sonu evde oturmaya dayanamam. Şu sıralar İtalyanca konuşmayı öğreniyorum ve gelecek yıl Sicilya'yı ziyaret etmeyi umuyorum. Seyahat etmeyi seven biriyle tanışmak isterim.
-Hello! My name's Aylin. I'm a teacher. I love reading and I'm really interested in history. I don't mind cooking, but I'm not very good at it! I hate getting up early at weekends. Last month I decided to start running, and now I go running three times a week. I'd love to go to Italy too! | Merhaba! Adım Aylin. Öğretmenim. Okumaya bayılırım ve tarihle gerçekten ilgiliyim. Yemek yapmayı sorun etmem ama pek iyi değilimdir! Hafta sonları erken kalkmaktan nefret ederim. Geçen ay koşmaya başlamaya karar verdim ve şimdi haftada üç kez koşuya çıkıyorum. Ben de İtalya'ya gitmeyi çok isterim!
+Hello! My name's Molly. I'm a teacher. I love reading and I'm really interested in history. I don't mind cooking, but I'm not very good at it! I hate getting up early at weekends. Last month I decided to start running, and now I go running three times a week. I'd love to go to Italy too! | Merhaba! Adım Molly. Öğretmenim. Okumaya bayılırım ve tarihle gerçekten ilgiliyim. Yemek yapmayı sorun etmem ama pek iyi değilimdir! Hafta sonları erken kalkmaktan nefret ederim. Geçen ay koşmaya başlamaya karar verdim ve şimdi haftada üç kez koşuya çıkıyorum. Ben de İtalya'ya gitmeyi çok isterim!
 ```
 
 **1.** Daniel'ın mesleği ne?
@@ -213,7 +213,7 @@ Hello! My name's Aylin. I'm a teacher. I love reading and I'm really interested 
 
 > *I'm learning to speak Italian.*
 
-**4.** Aylin yemek yapma konusunda ne diyor?
+**4.** Molly yemek yapma konusunda ne diyor?
 
 - [ ] Nefret ediyor.
 - [x] Sorun etmiyor ama pek iyi değil.
@@ -221,7 +221,7 @@ Hello! My name's Aylin. I'm a teacher. I love reading and I'm really interested 
 
 > *I don't mind cooking, but I'm not very good at it!*
 
-**5.** Aylin geçen ay ne karar verdi?
+**5.** Molly geçen ay ne karar verdi?
 
 - [ ] İtalyanca öğrenmeye
 - [x] Koşmaya başlamaya
@@ -242,7 +242,7 @@ I hope {{to see}} you soon. (see)
 He hates {{getting}} up early. (get)
 Don't forget {{to buy}} some milk. (buy)
 I don't mind {{helping}} you. (help)
-They're planning {{to move}} to Izmir. (move)
+They're planning {{to move}} to San Diego. (move)
 Stop {{talking}}, please! (talk)
 ```
 
@@ -258,7 +258,7 @@ Do you like {{dancing}}? (dance)
 ### C. go + -ing
 
 ```yaz baslik="go + -ing"
-Every winter we go {{skiing}} in Uludağ. (ski)
+Every winter we go {{skiing}} in Colorado. (ski)
 Let's go {{shopping}} on Saturday. (shop)
 My grandfather goes {{fishing}} every morning. (fish)
 ```
@@ -290,7 +290,7 @@ Bir arkadaşlık uygulaması ya da dil değişimi sitesi için 60–80 kelimelik
 <details>
 <summary>Model cevap</summary>
 
-> Hi! I'm Burak, I'm 28 and I work in IT. I love playing football and I enjoy watching old films. I can't stand people who are always late! I'm good at cooking Turkish food, so I'd love to cook for you one day. I'm learning English because I want to work abroad. Next summer I hope to travel around Europe by train. I'd like to meet people who are interested in learning Turkish.
+> Hi! I'm Chris, I'm 28 and I work in IT. I love playing football and I enjoy watching old films. I can't stand people who are always late! I'm good at cooking Indian food, so I'd love to cook for you one day. I'm learning English because I want to work abroad. Next summer I hope to travel around Europe by train. I'd like to meet people who are interested in learning Turkish.
 
 </details>
 

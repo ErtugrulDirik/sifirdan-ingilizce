@@ -180,19 +180,19 @@ bench | /bentʃ/ | bank | A man is sitting on a bench. | Bir adam bankta oturuyo
 
 ## Dinleme: Şu an ne yapıyorsun?
 
-Deniz, İngiltere'de yaşayan arkadaşı Olivia'yı arıyor. **Metne bakmadan iki kez dinle.**
+Natalie, İngiltere'de yaşayan arkadaşı Olivia'yı arıyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Telefonda" gizli aksan="en-GB"
 Olivia: Hello? | Alo?
-Deniz: Hi Olivia, it's Deniz! Are you busy? | Selam Olivia, ben Deniz! Meşgul müsün?
+Natalie: Hi Olivia, it's Natalie! Are you busy? | Selam Olivia, ben Natalie! Meşgul müsün?
 Olivia: Hi! Well, a bit. I'm cooking dinner for my in-laws. They're arriving at seven! | Selam! Biraz. Kayınpederimle kayınvalidem için akşam yemeği pişiriyorum. Yedide geliyorlar!
-Deniz: Oh, sorry! What are you making? | Ah, pardon! Ne yapıyorsun?
+Natalie: Oh, sorry! What are you making? | Ah, pardon! Ne yapıyorsun?
 Olivia: Roast chicken. And James is cleaning the living room. Well, he says he's cleaning. Actually, he's watching football! | Fırında tavuk. James de oturma odasını temizliyor. Yani temizliyorum diyor. Aslında futbol izliyor!
-Deniz: Ha! And where are the kids? | Ha! Çocuklar nerede?
+Natalie: Ha! And where are the kids? | Ha! Çocuklar nerede?
 Olivia: Emily's doing her homework and Max is playing in the garden. It's not raining for once! What about you? What are you doing? | Emily ödevini yapıyor, Max bahçede oynuyor. Bir kerelik de olsa yağmur yağmıyor! Ya sen? Ne yapıyorsun?
-Deniz: I'm sitting on the ferry. I'm going home from work. The sun is setting and it's beautiful. | Vapurda oturuyorum. İşten eve gidiyorum. Güneş batıyor, çok güzel.
+Natalie: I'm sitting on the ferry. I'm going home from work. The sun is setting and it's beautiful. | Vapurda oturuyorum. İşten eve gidiyorum. Güneş batıyor, çok güzel.
 Olivia: Lucky you! Listen, can I call you back tomorrow? | Şanslısın! Bak, seni yarın arayabilir miyim?
-Deniz: Of course. Good luck with dinner! | Tabii. Yemekte başarılar!
+Natalie: Of course. Good luck with dinner! | Tabii. Yemekte başarılar!
 ```
 
 **1.** Olivia şu an ne yapıyor?
@@ -227,7 +227,7 @@ Deniz: Of course. Good luck with dinner! | Tabii. Yemekte başarılar!
 
 > *It's not raining for once!*
 
-**5.** Deniz şu an nerede?
+**5.** Natalie şu an nerede?
 
 - [ ] İşte
 - [x] Vapurda
@@ -278,7 +278,7 @@ where / they / go? → {{Where are they going?}}
 
 ```yaz baslik="Doğru biçim"
 Look! It {{'s snowing|is snowing}}. (snow)
-It {{snows}} a lot in Erzurum in winter. (snow)
+It {{snows}} a lot in Chicago in winter. (snow)
 I {{'m reading|am reading}} a great book at the moment. (read)
 I {{read}} a book every month. (read)
 Shh! The baby {{'s sleeping|is sleeping}}. (sleep)

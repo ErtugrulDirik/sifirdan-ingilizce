@@ -11,7 +11,7 @@ Faz 4'ün son öğretim dersi. Telefonda konuşmak yabancı dilde en zor işlerd
 
 | Durum | Arayan | Cevap veren |
 | --- | --- | --- |
-| Açılış | *Hello, **this is** Deniz.* / *Hi, **it's** Deniz.* (~~I am Deniz~~) | *Hello?* / *Good morning, Smith & Co. How can I help you?* |
+| Açılış | *Hello, **this is** Natalie.* / *Hi, **it's** Natalie.* (~~I am Natalie~~) | *Hello?* / *Good morning, Smith & Co. How can I help you?* |
 | Birini istemek | ***Can I speak to** Mr Brown, please?* / *Is Anna there?* | ***Speaking.*** (Benim.) / ***Who's calling, please?*** |
 | Bekletmek | — | ***Hold on**, please.* / ***Just a moment.*** / *I'll put you through.* (Bağlıyorum.) |
 | Kişi yok | — | *I'm afraid she's **not available** / **out** at the moment.* |
@@ -21,17 +21,17 @@ Faz 4'ün son öğretim dersi. Telefonda konuşmak yabancı dilde en zor işlerd
 | Kapanış | *Thanks. **Bye!*** / ***Speak soon!*** | ***Thanks for calling.*** |
 
 :::caution[Telefonda "I am ..." denmez]
-Telefonda kendini tanıtırken ~~I am Deniz~~ ya da ~~My name is Deniz~~ (resmî değilse) yerine **This is Deniz** ya da **It's Deniz** de. Birini sorarken de ~~Are you Anna?~~ yerine **Is that Anna?** (O Anna mı?)
+Telefonda kendini tanıtırken ~~I am Natalie~~ ya da ~~My name is Natalie~~ (resmî değilse) yerine **This is Natalie** ya da **It's Natalie** de. Birini sorarken de ~~Are you Anna?~~ yerine **Is that Anna?** (O Anna mı?)
 :::
 
 ```dinle baslik="İş telefonu" aksan="en-GB"
 Receptionist: Good morning, Green Travel. How can I help you? | Günaydın, Green Travel. Size nasıl yardımcı olabilirim?
-Ali: Hello. This is Ali Yıldız. Can I speak to Sarah Jones, please? | Merhaba. Ben Ali Yıldız. Sarah Jones ile görüşebilir miyim lütfen?
+Henry: Hello. This is Henry Young. Can I speak to Sarah Jones, please? | Merhaba. Ben Henry Young. Sarah Jones ile görüşebilir miyim lütfen?
 Receptionist: Hold on, please. I'll put you through. ... I'm sorry, she's in a meeting at the moment. Can I take a message? | Bekleyin lütfen. Bağlıyorum. ... Üzgünüm, şu an toplantıda. Mesaj bırakmak ister misiniz?
-Ali: Yes, please. Could you ask her to call me back? It's about our trip to Spain. | Evet, lütfen. Beni geri aramasını söyleyebilir misiniz? İspanya gezimizle ilgili.
+Henry: Yes, please. Could you ask her to call me back? It's about our trip to Spain. | Evet, lütfen. Beni geri aramasını söyleyebilir misiniz? İspanya gezimizle ilgili.
 Receptionist: Of course. Can I have your number? | Tabii. Numaranızı alabilir miyim?
-Ali: It's 0532 714 2286. | 0532 714 2286.
-Receptionist: Thank you, Mr Yıldız. I'll give her the message. | Teşekkürler Yıldız Bey. Mesajınızı ileteceğim.
+Henry: It's 0532 714 2286. | 0532 714 2286.
+Receptionist: Thank you, Mr Young. I'll give her the message. | Teşekkürler Bay Young. Mesajınızı ileteceğim.
 ```
 
 ### Numara okumak
@@ -146,17 +146,17 @@ another time | /əˈnʌðə taɪm/ | başka bir zaman | Maybe another time. | Be
 
 > **E-posta C**
 >
-> **From:** Elif
+> **From:** Helen
 > **Subject:** Re: Housewarming!
 >
 > Hi Tom,
 >
-> Thanks so much for the invitation, and congratulations on the new flat! I'd love to come, but I'm afraid I'm going to my cousin's wedding in Bursa that weekend. I'm really sorry to miss it.
+> Thanks so much for the invitation, and congratulations on the new flat! I'd love to come, but I'm afraid I'm going to my cousin's wedding in Bristol that weekend. I'm really sorry to miss it.
 >
 > Why don't we meet for coffee the week after? Then you can show me the photos!
 >
 > Love,
-> Elif
+> Helen
 
 **1.** Tom neden parti veriyor?
 
@@ -189,14 +189,14 @@ another time | /əˈnʌðə taɪm/ | başka bir zaman | Maybe another time. | Be
 
 > *Partners are welcome.*
 
-**5.** Elif daveti kabul ediyor mu?
+**5.** Helen daveti kabul ediyor mu?
 
 - [ ] Evet
 - [x] Hayır, kibarca reddediyor.
 
 > *I'd love to come, but I'm afraid I'm going to my cousin's wedding.*
 
-**6.** Elif ne öneriyor?
+**6.** Helen ne öneriyor?
 
 - [x] Bir hafta sonra kahve içmeyi
 - [ ] Partiye geç gelmeyi
@@ -208,17 +208,17 @@ another time | /əˈnʌðə taɪm/ | başka bir zaman | Maybe another time. | Be
 
 ```dinle baslik="Telefonda davet" gizli aksan="en-GB"
 Jack: Hello? | Alo?
-Selin: Hi Jack, it's Selin. Are you free on Sunday? | Selam Jack, ben Selin. Pazar boş musun?
+Clara: Hi Jack, it's Clara. Are you free on Sunday? | Selam Jack, ben Clara. Pazar boş musun?
 Jack: Sunday? Let me think. In the morning I'm playing football, but I'm free after that. Why? | Pazar mı? Bir düşüneyim. Sabah futbol oynuyorum ama sonrasında boşum. Neden?
-Selin: It's my birthday, and a few friends are coming to my place for lunch. Would you like to come? | Doğum günüm ve birkaç arkadaş öğle yemeğine bana geliyor. Gelmek ister misin?
+Clara: It's my birthday, and a few friends are coming to my place for lunch. Would you like to come? | Doğum günüm ve birkaç arkadaş öğle yemeğine bana geliyor. Gelmek ister misin?
 Jack: I'd love to! What time? | Çok isterim! Saat kaçta?
-Selin: About one o'clock. | Bir civarı.
+Clara: About one o'clock. | Bir civarı.
 Jack: Hmm, the match finishes at twelve. Is half past one OK? | Hmm, maç on ikide bitiyor. Bir buçuk olur mu?
-Selin: Sure, no problem. | Tabii, sorun değil.
+Clara: Sure, no problem. | Tabii, sorun değil.
 Jack: Great. Shall I bring anything? | Harika. Bir şey getireyim mi?
-Selin: No, you don't have to bring anything. Just come! | Hayır, bir şey getirmek zorunda değilsin. Sadece gel!
-Jack: Sorry, Selin, you're breaking up. Did you say bring something? | Pardon Selin, sesin kesiliyor. Bir şey getir mi dedin?
-Selin: No! Just come! I'll send you a message with the address. | Hayır! Sadece gel! Adresi mesajla gönderirim.
+Clara: No, you don't have to bring anything. Just come! | Hayır, bir şey getirmek zorunda değilsin. Sadece gel!
+Jack: Sorry, Clara, you're breaking up. Did you say bring something? | Pardon Clara, sesin kesiliyor. Bir şey getir mi dedin?
+Clara: No! Just come! I'll send you a message with the address. | Hayır! Sadece gel! Adresi mesajla gönderirim.
 ```
 
 **7.** Jack pazar sabahı ne yapıyor?
@@ -229,7 +229,7 @@ Selin: No! Just come! I'll send you a message with the address. | Hayır! Sadece
 
 > *In the morning I'm playing football.*
 
-**8.** Selin neden yemek veriyor?
+**8.** Clara neden yemek veriyor?
 
 - [ ] Yeni eve taşındı.
 - [x] Doğum günü.
@@ -267,23 +267,23 @@ Gündelik e-posta yapısını (2.13) hatırla: *Hi ..., / Thanks for ... / Best 
 
 > **Subject: Picnic on Sunday?**
 >
-> Hi Can,
+> Hi Dan,
 >
-> Some friends and I are having a picnic at Emirgan Park this Sunday, 20th April, from 12 o'clock. The tulips are beautiful at the moment! We're making sandwiches, so you don't have to bring food, but could you bring some fruit? Please let me know by Friday.
+> Some friends and I are having a picnic at Kew Gardens this Sunday, 20th April, from 12 o'clock. The tulips are beautiful at the moment! We're making sandwiches, so you don't have to bring food, but could you bring some fruit? Please let me know by Friday.
 >
 > Hope you can come!
-> Zeynep
+> Rosie
 
 > **Subject: Re: Picnic on Sunday?**
 >
-> Hi Zeynep,
+> Hi Rosie,
 >
 > Thanks for inviting me! It sounds lovely. I'd love to come, but I'm afraid I'm working on Sunday. I have to cover for a colleague. I'm really sorry!
 >
 > Why don't we meet for breakfast next weekend instead?
 >
 > Best wishes,
-> Can
+> Dan
 
 **Kendini kontrol et:**
 
@@ -302,9 +302,9 @@ Gündelik e-posta yapısını (2.13) hatırla: *Hi ..., / Thanks for ... / Best 
 
 **1.** Telefonda kendini tanıtırken:
 
-- [ ] I am Deniz.
-- [x] Hi, it's Deniz.
-- [ ] Here is Deniz.
+- [ ] I am Natalie.
+- [x] Hi, it's Natalie.
+- [ ] Here is Natalie.
 
 > *It's / This is ...*
 

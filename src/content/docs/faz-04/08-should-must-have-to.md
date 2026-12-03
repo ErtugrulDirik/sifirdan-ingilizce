@@ -155,21 +155,21 @@ staff | /stɑːf/ | personel | staff only | sadece personel
 
 ## Dinleme: doktorda
 
-Emre birkaç haftadır kendini iyi hissetmiyor ve doktora gidiyor. **Metne bakmadan iki kez dinle.**
+Harry birkaç haftadır kendini iyi hissetmiyor ve doktora gidiyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Doktor tavsiyeleri" gizli aksan="en-GB"
-Doctor: So, Mr Kaya, what seems to be the problem? | Evet Bay Kaya, sorun nedir?
-Emre: I always feel tired, and I often have headaches. | Hep yorgun hissediyorum ve sık sık başım ağrıyor.
+Doctor: So, Mr Brooks, what seems to be the problem? | Evet Bay Brooks, sorun nedir?
+Harry: I always feel tired, and I often have headaches. | Hep yorgun hissediyorum ve sık sık başım ağrıyor.
 Doctor: I see. How many hours do you sleep? | Anlıyorum. Kaç saat uyuyorsunuz?
-Emre: About five. I have to start work at seven, and I work late most evenings. | Beş kadar. İşe yedide başlamak zorundayım ve çoğu akşam geç saate kadar çalışıyorum.
+Harry: About five. I have to start work at seven, and I work late most evenings. | Beş kadar. İşe yedide başlamak zorundayım ve çoğu akşam geç saate kadar çalışıyorum.
 Doctor: That's not enough. You should sleep at least seven hours. And how much coffee do you drink? | Bu yeterli değil. En az yedi saat uyumalısınız. Ne kadar kahve içiyorsunuz?
-Emre: Six or seven cups a day. | Günde altı yedi fincan.
+Harry: Six or seven cups a day. | Günde altı yedi fincan.
 Doctor: That's too much. You shouldn't drink coffee after lunch. And you should drink more water. | Bu çok fazla. Öğle yemeğinden sonra kahve içmemelisiniz. Ve daha çok su içmelisiniz.
-Emre: Do I have to take any medicine? | Herhangi bir ilaç almak zorunda mıyım?
+Harry: Do I have to take any medicine? | Herhangi bir ilaç almak zorunda mıyım?
 Doctor: No, you don't have to take medicine. But you must take a break from work. You mustn't work at the weekends for a month. Come back and see me in four weeks. | Hayır, ilaç almak zorunda değilsiniz. Ama işe ara vermelisiniz. Bir ay boyunca hafta sonları çalışmamalısınız. Dört hafta sonra tekrar gelin.
 ```
 
-**1.** Emre'nin sorunu ne?
+**1.** Harry'nin sorunu ne?
 
 - [x] Hep yorgun ve sık sık başı ağrıyor.
 - [ ] Midesi ağrıyor.
@@ -177,7 +177,7 @@ Doctor: No, you don't have to take medicine. But you must take a break from work
 
 > *I always feel tired, and I often have headaches.*
 
-**2.** Doktora göre Emre en az kaç saat uyumalı?
+**2.** Doktora göre Harry en az kaç saat uyumalı?
 
 - [ ] Beş
 - [ ] Altı
@@ -193,14 +193,14 @@ Doctor: No, you don't have to take medicine. But you must take a break from work
 
 > *You shouldn't drink coffee after lunch.*
 
-**4.** Emre ilaç almak zorunda mı?
+**4.** Harry ilaç almak zorunda mı?
 
 - [ ] Evet
 - [x] Hayır
 
 > *you don't have to take medicine.*
 
-**5.** Doktor Emre'ye neyi yasaklıyor?
+**5.** Doktor Harry'ye neyi yasaklıyor?
 
 - [ ] Kahve içmeyi
 - [ ] Spor yapmayı
@@ -222,7 +222,7 @@ I'm putting on weight. → You {{shouldn't|should not}} eat so much fast food.
 ### B. have to / has to / had to
 
 ```yaz baslik="Zorunluluk"
-In Turkey, you {{have to}} be 18 to drive.
+In the UK, you {{have to}} be 17 to drive.
 My sister is a nurse. She {{has to}} work at night.
 Yesterday the bus didn't come, so I {{had to}} walk.
 {{Do}} you have to wear a uniform at school?

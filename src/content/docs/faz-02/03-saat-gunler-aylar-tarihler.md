@@ -215,21 +215,21 @@ winter | /ˈwɪntə/ | kış | It snows in winter. | Kışın kar yağar.
 
 ## Dinleme: randevu almak
 
-Deniz, diş hekiminden randevu almak için arıyor. **Metne bakmadan iki kez dinle.**
+Natalie, diş hekiminden randevu almak için arıyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Diş hekimi randevusu" gizli aksan="en-GB"
 Receptionist: Good morning, Smile Dental. How can I help you? | Günaydın, Smile Dental. Nasıl yardımcı olabilirim?
-Deniz: Hello. I'd like an appointment with Dr Patel, please. | Merhaba. Dr Patel'den randevu almak istiyorum lütfen.
+Natalie: Hello. I'd like an appointment with Dr Patel, please. | Merhaba. Dr Patel'den randevu almak istiyorum lütfen.
 Receptionist: Let me see. Is Tuesday OK? The twelfth of March? | Bir bakayım. Salı uygun mu? 12 Mart?
-Deniz: Sorry, I work on Tuesdays. Do you have anything on Thursday? | Pardon, salıları çalışıyorum. Perşembe bir şey var mı?
+Natalie: Sorry, I work on Tuesdays. Do you have anything on Thursday? | Pardon, salıları çalışıyorum. Perşembe bir şey var mı?
 Receptionist: Thursday the fourteenth... Yes, at quarter past four. | Perşembe, 14'ü... Evet, dördü çeyrek geçe.
-Deniz: Hmm, I finish work at five. Is there anything later? | Hmm, işten beşte çıkıyorum. Daha geç bir şey var mı?
+Natalie: Hmm, I finish work at five. Is there anything later? | Hmm, işten beşte çıkıyorum. Daha geç bir şey var mı?
 Receptionist: Yes, at half past five. | Evet, beş buçukta.
-Deniz: Perfect. Thursday the fourteenth at half past five. | Mükemmel. Perşembe, 14'ü, beş buçuk.
+Natalie: Perfect. Thursday the fourteenth at half past five. | Mükemmel. Perşembe, 14'ü, beş buçuk.
 Receptionist: Lovely. See you then. | Güzel. O zaman görüşürüz.
 ```
 
-**1.** Deniz neden salıyı istemiyor?
+**1.** Natalie neden salıyı istemiyor?
 
 - [ ] Salı tatil.
 - [x] Salıları çalışıyor.
@@ -245,7 +245,7 @@ Receptionist: Lovely. See you then. | Güzel. O zaman görüşürüz.
 
 > *Thursday the fourteenth.* Ay daha önce söylenmiş: *the twelfth of March*.
 
-**3.** Deniz işten kaçta çıkıyor?
+**3.** Natalie işten kaçta çıkıyor?
 
 - [ ] 4.15
 - [x] 5.00

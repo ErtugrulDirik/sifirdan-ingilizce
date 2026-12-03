@@ -141,17 +141,17 @@ Her diyaloğu **önce metne bakmadan iki kez** dinle, soruları cevapla. Sonra m
 
 ```dinle baslik="Londra'da kafe" gizli aksan="en-GB"
 Barista: Hiya, what can I get you? | Selam, ne alırsın?
-Gizem: Hi. Can I have a medium latte, please? | Selam. Orta boy bir latte alabilir miyim lütfen?
+Holly: Hi. Can I have a medium latte, please? | Selam. Orta boy bir latte alabilir miyim lütfen?
 Barista: Sure. Anything else? | Tabii. Başka bir şey?
-Gizem: Yes, I'd like a piece of carrot cake. | Evet, bir dilim havuçlu kek istiyorum.
+Holly: Yes, I'd like a piece of carrot cake. | Evet, bir dilim havuçlu kek istiyorum.
 Barista: Lovely. Eat in or take away? | Güzel. Burada mı, paket mi?
-Gizem: Eat in, please. | Burada, lütfen.
+Holly: Eat in, please. | Burada, lütfen.
 Barista: That's six twenty, please. | 6,20 lütfen.
-Gizem: Can I pay by card? | Kartla ödeyebilir miyim?
+Holly: Can I pay by card? | Kartla ödeyebilir miyim?
 Barista: Of course. Just tap it there. | Tabii. Şuraya dokundurun yeter.
 ```
 
-**1.** Gizem hangi boy latte istiyor?
+**1.** Holly hangi boy latte istiyor?
 
 - [ ] Küçük
 - [x] Orta
@@ -159,7 +159,7 @@ Barista: Of course. Just tap it there. | Tabii. Şuraya dokundurun yeter.
 
 > *a medium latte*.
 
-**2.** Gizem ne yiyecek?
+**2.** Holly ne yiyecek?
 
 - [ ] Peynirli sandviç
 - [x] Bir dilim havuçlu kek
@@ -167,7 +167,7 @@ Barista: Of course. Just tap it there. | Tabii. Şuraya dokundurun yeter.
 
 > *a piece of carrot cake*.
 
-**3.** Gizem nerede yiyecek?
+**3.** Holly nerede yiyecek?
 
 - [x] Kafede
 - [ ] Paket alıp götürecek
@@ -186,17 +186,17 @@ Barista: Of course. Just tap it there. | Tabii. Şuraya dokundurun yeter.
 
 ```dinle baslik="Fast food" gizli aksan="en-US"
 Cashier: Hi there! What can I get for you today? | Selam! Bugün ne alırsınız?
-Kaan: Could I get a chicken burger, please? | Tavuk burger alabilir miyim lütfen?
+Alan: Could I get a chicken burger, please? | Tavuk burger alabilir miyim lütfen?
 Cashier: Sure. Do you want fries with that? | Tabii. Yanında patates ister misiniz?
-Kaan: Yes, please. Small fries. And a large lemonade. | Evet, lütfen. Küçük patates. Bir de büyük limonata.
+Alan: Yes, please. Small fries. And a large lemonade. | Evet, lütfen. Küçük patates. Bir de büyük limonata.
 Cashier: Any sauce? Ketchup, mayo? | Sos? Ketçap, mayonez?
-Kaan: Just ketchup. No onions in the burger, please. | Sadece ketçap. Burgerde soğan olmasın lütfen.
+Alan: Just ketchup. No onions in the burger, please. | Sadece ketçap. Burgerde soğan olmasın lütfen.
 Cashier: No problem. For here or to go? | Sorun değil. Burada mı, götürmek için mi?
-Kaan: To go. | Götürmek için.
+Alan: To go. | Götürmek için.
 Cashier: OK, that'll be eleven forty-five. | Tamam, 11,45 tutuyor.
 ```
 
-**5.** Kaan burgerde neyi istemiyor?
+**5.** Alan burgerde neyi istemiyor?
 
 - [ ] Ketçap
 - [x] Soğan
@@ -204,7 +204,7 @@ Cashier: OK, that'll be eleven forty-five. | Tamam, 11,45 tutuyor.
 
 > *No onions in the burger, please.*
 
-**6.** Kaan hangi içeceği alıyor?
+**6.** Alan hangi içeceği alıyor?
 
 - [ ] Küçük kola
 - [x] Büyük limonata
@@ -232,19 +232,19 @@ Cashier: OK, that'll be eleven forty-five. | Tamam, 11,45 tutuyor.
 
 ```dinle baslik="Restoran" gizli aksan="en-GB"
 Waiter: Good evening. Are you ready to order? | İyi akşamlar. Sipariş vermeye hazır mısınız?
-Selin: Yes. I'd like the tomato soup as a starter, please. | Evet. Başlangıç olarak domates çorbası istiyorum lütfen.
+Clara: Yes. I'd like the tomato soup as a starter, please. | Evet. Başlangıç olarak domates çorbası istiyorum lütfen.
 Waiter: And for your main course? | Ana yemek olarak?
-Selin: I'll have the grilled fish with salad. | Izgara balık ve salata alayım.
+Clara: I'll have the grilled fish with salad. | Izgara balık ve salata alayım.
 Mark: And I'll have the steak, please. | Ben de biftek alayım lütfen.
 Waiter: How would you like your steak? | Bifteğiniz nasıl olsun?
 Mark: Medium, please. | Orta pişmiş, lütfen.
 Waiter: And anything to drink? | İçecek bir şey?
 Mark: A bottle of water, please. | Bir şişe su lütfen.
 Waiter: Still or sparkling? | Sade mi, maden suyu mu?
-Selin: Still, please. | Sade, lütfen.
+Clara: Still, please. | Sade, lütfen.
 ```
 
-**9.** Selin başlangıç olarak ne istiyor?
+**9.** Clara başlangıç olarak ne istiyor?
 
 - [x] Domates çorbası
 - [ ] Salata
@@ -271,15 +271,15 @@ Selin: Still, please. | Sade, lütfen.
 
 ```dinle baslik="Şikâyet" gizli aksan="en-US"
 Waitress: Is everything OK here? | Her şey yolunda mı?
-Ahmet: Sorry, but I think this is the wrong order. I ordered the vegetable pasta, not the chicken. | Kusura bakmayın ama sanırım bu yanlış sipariş. Sebzeli makarna istedim, tavuklu değil.
+Kevin: Sorry, but I think this is the wrong order. I ordered the vegetable pasta, not the chicken. | Kusura bakmayın ama sanırım bu yanlış sipariş. Sebzeli makarna istedim, tavuklu değil.
 Waitress: Oh, I'm so sorry. I'll change it right away. | Ah, çok özür dilerim. Hemen değiştiriyorum.
-Ahmet: Thank you. And my coffee is cold. | Teşekkürler. Bir de kahvem soğuk.
+Kevin: Thank you. And my coffee is cold. | Teşekkürler. Bir de kahvem soğuk.
 Waitress: I'm really sorry. I'll bring you a fresh one. | Gerçekten özür dilerim. Size tazesini getireceğim.
-Ahmet: Thanks. Could we have the bill after that, please? | Teşekkürler. Ondan sonra hesabı alabilir miyiz lütfen?
+Kevin: Thanks. Could we have the bill after that, please? | Teşekkürler. Ondan sonra hesabı alabilir miyiz lütfen?
 Waitress: Of course. And the coffee is free. | Tabii. Kahve de ikramımız.
 ```
 
-**12.** Ahmet ne sipariş etmişti?
+**12.** Kevin ne sipariş etmişti?
 
 - [ ] Tavuklu makarna
 - [x] Sebzeli makarna
@@ -363,9 +363,9 @@ Four. That's seven ninety-nine.
 
 ### E. Gölgeleme
 
-Diyalog 1'deki Gizem'in repliklerini önce **Yavaş**, sonra **Normal** hızda dinle ve onunla aynı anda söyle.
+Diyalog 1'deki Holly'nin repliklerini önce **Yavaş**, sonra **Normal** hızda dinle ve onunla aynı anda söyle.
 
-```dinle baslik="Gölgeleme: Gizem" aksan="en-GB"
+```dinle baslik="Gölgeleme: Holly" aksan="en-GB"
 Hi. Can I have a medium latte, please? | Selam. Orta boy bir latte alabilir miyim lütfen?
 Yes, I'd like a piece of carrot cake. | Evet, bir dilim havuçlu kek istiyorum.
 Eat in, please. | Burada, lütfen.

@@ -148,7 +148,7 @@ suddenly | /ˈsʌdnli/ | aniden | Suddenly, it started to rain. | Aniden yağmur
 politely | /pəˈlaɪtli/ | kibarca | He asked politely. | Kibarca sordu.
 patiently | /ˈpeɪʃntli/ | sabırla | She waited patiently. | Sabırla bekledi.
 angrily | /ˈæŋɡrɪli/ | öfkeyle | He shouted angrily. | Öfkeyle bağırdı.
-fluently | /ˈfluːəntli/ | akıcı bir şekilde | She speaks Turkish fluently. | Akıcı Türkçe konuşur.
+fluently | /ˈfluːəntli/ | akıcı bir şekilde | She speaks Japanese fluently. | Akıcı Japonca konuşur.
 perfectly | /ˈpɜːfɪktli/ | mükemmel bir şekilde | It works perfectly. | Mükemmel çalışıyor.
 # -ly ile biten sıfatlar
 friendly | /ˈfrendli/ | cana yakın | a friendly dog | cana yakın bir köpek
@@ -159,21 +159,21 @@ silly | /ˈsɪli/ | aptalca, saçma | a silly question | saçma bir soru
 
 ## Dinleme: sürücü kursu
 
-Ezgi ilk direksiyon dersini yapıyor. **Metne bakmadan iki kez dinle.**
+Ruby ilk direksiyon dersini yapıyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Direksiyon dersi" gizli aksan="en-GB"
-Instructor: OK, Ezgi. Start the engine slowly. Good. Now drive forward carefully. | Tamam Ezgi. Motoru yavaşça çalıştır. Güzel. Şimdi dikkatlice ileri sür.
-Ezgi: Like this? | Böyle mi?
+Instructor: OK, Ruby. Start the engine slowly. Good. Now drive forward carefully. | Tamam Ruby. Motoru yavaşça çalıştır. Güzel. Şimdi dikkatlice ileri sür.
+Ruby: Like this? | Böyle mi?
 Instructor: Yes, very well. But you're driving a bit fast. Slow down, please. | Evet, çok iyi. Ama biraz hızlı sürüyorsun. Yavaşla lütfen.
-Ezgi: Sorry! I'm nervous. | Pardon! Gerginim.
+Ruby: Sorry! I'm nervous. | Pardon! Gerginim.
 Instructor: That's normal. Breathe deeply. You're doing fine. Now turn left at the corner. | Bu normal. Derin nefes al. İyi gidiyorsun. Şimdi köşeden sola dön.
-Ezgi: Oh no, a bus! | Eyvah, otobüs!
+Ruby: Oh no, a bus! | Eyvah, otobüs!
 Instructor: Stay calm. Stop here. Good. Wait patiently. Now go. | Sakin ol. Burada dur. Güzel. Sabırla bekle. Şimdi git.
-Ezgi: Phew! How did I do? | Of! Nasıl yaptım?
+Ruby: Phew! How did I do? | Of! Nasıl yaptım?
 Instructor: Honestly? Very well for a first lesson. You learn quickly. But you hardly looked in the mirror! | Açıkçası mı? İlk ders için çok iyi. Çabuk öğreniyorsun. Ama aynaya neredeyse hiç bakmadın!
 ```
 
-**1.** Eğitmen Ezgi'den nasıl sürmesini istiyor?
+**1.** Eğitmen Ruby'den nasıl sürmesini istiyor?
 
 - [ ] Hızlıca
 - [x] Dikkatlice
@@ -181,7 +181,7 @@ Instructor: Honestly? Very well for a first lesson. You learn quickly. But you h
 
 > *Now drive forward carefully.*
 
-**2.** Ezgi'nin ilk hatası ne?
+**2.** Ruby'nin ilk hatası ne?
 
 - [x] Biraz hızlı sürüyor.
 - [ ] Çok yavaş sürüyor.
@@ -189,7 +189,7 @@ Instructor: Honestly? Very well for a first lesson. You learn quickly. But you h
 
 > *you're driving a bit fast.*
 
-**3.** Ezgi nasıl hissediyor?
+**3.** Ruby nasıl hissediyor?
 
 - [ ] Mutlu
 - [x] Gergin
@@ -197,7 +197,7 @@ Instructor: Honestly? Very well for a first lesson. You learn quickly. But you h
 
 > *I'm nervous.*
 
-**4.** Eğitmene göre Ezgi nasıl öğreniyor?
+**4.** Eğitmene göre Ruby nasıl öğreniyor?
 
 - [x] Çabuk
 - [ ] Yavaş
@@ -207,9 +207,9 @@ Instructor: Honestly? Very well for a first lesson. You learn quickly. But you h
 
 **5.** Eğitmen hangi sorunu söylüyor?
 
-- [ ] Ezgi çok yavaş durdu.
-- [x] Ezgi aynaya neredeyse hiç bakmadı.
-- [ ] Ezgi otobüse çarptı.
+- [ ] Ruby çok yavaş durdu.
+- [x] Ruby aynaya neredeyse hiç bakmadı.
+- [ ] Ruby otobüse çarptı.
 
 > *you hardly looked in the mirror!*
 
@@ -403,8 +403,8 @@ Kendini ve ailenden birini anlat: neyi **iyi**, neyi **kötü** yaparsınız? En
 Şimdi dinle ve son beş soruyu cevapla.
 
 ```dinle baslik="Sınav dinlemesi" gizli aksan="en-US"
-Coach: Great game today, team! Ali, you played really well. You ran fast and you passed the ball perfectly. | Bugün harika maçtı takım! Ali, gerçekten iyi oynadın. Hızlı koştun ve topu mükemmel pasladın.
-Ali: Thanks, coach! | Teşekkürler hocam!
+Coach: Great game today, team! Henry, you played really well. You ran fast and you passed the ball perfectly. | Bugün harika maçtı takım! Henry, gerçekten iyi oynadın. Hızlı koştun ve topu mükemmel pasladın.
+Henry: Thanks, coach! | Teşekkürler hocam!
 Coach: Tom, you worked hard, but you shot badly. We need to practise that. | Tom, sıkı çalıştın ama kötü şut çektin. Bunun üzerinde çalışmamız gerek.
 Tom: I know. I was nervous. | Biliyorum. Gergindim.
 Coach: And Leo, you hardly moved in the second half! Are you OK? | Leo, ikinci yarıda neredeyse hiç kıpırdamadın! İyi misin?
@@ -412,7 +412,7 @@ Leo: Sorry, I don't feel well. I think I've got a temperature. | Üzgünüm, ken
 Coach: Then go home and rest. See you on Thursday, everyone! | O zaman eve git ve dinlen. Perşembe görüşürüz herkese!
 ```
 
-**16.** Ali nasıl oynadı?
+**16.** Henry nasıl oynadı?
 
 - [x] Çok iyi
 - [ ] Kötü
@@ -420,7 +420,7 @@ Coach: Then go home and rest. See you on Thursday, everyone! | O zaman eve git v
 
 > *you played really well.*
 
-**17.** Ali pasları nasıl verdi?
+**17.** Henry pasları nasıl verdi?
 
 - [ ] Kötü
 - [ ] Yavaş

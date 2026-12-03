@@ -159,7 +159,7 @@ chicken | /ˈtʃɪkɪn/ | tavuk (eti) | Chicken or fish? | Tavuk mu balık mı?
 fish | /fɪʃ/ | balık (eti) | Fish is healthy. | Balık sağlıklıdır.
 cheese | /tʃiːz/ | peynir | White cheese and olives. | Beyaz peynir ve zeytin.
 butter | /ˈbʌtə/ | tereyağı | Bread and butter. | Ekmek ve tereyağı.
-yoghurt | /ˈjɒɡət/ | yoğurt | Turkish yoghurt is great. | Türk yoğurdu harika.
+yoghurt | /ˈjɒɡət/ | yoğurt | Greek yoghurt is great. | Yunan yoğurdu harika.
 honey | /ˈhʌni/ | bal | Honey is sweet. | Bal tatlıdır.
 jam | /dʒæm/ | reçel | Strawberry jam. | Çilek reçeli.
 soup | /suːp/ | çorba | Lentil soup. | Mercimek çorbası.
@@ -192,17 +192,17 @@ spoon | /spuːn/ | kaşık | Two spoons of sugar. | İki kaşık şeker.
 
 ## Dinleme: alışveriş listesi
 
-Murat ve Jenny akşam yemeği için alışveriş listesi yapıyor. **Metne bakmadan iki kez dinle.**
+Scott ve Jenny akşam yemeği için alışveriş listesi yapıyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Akşam yemeği listesi" gizli aksan="en-US"
 Jenny: OK, let's make pasta tonight. How much pasta do we have? | Tamam, bu akşam makarna yapalım. Ne kadar makarnamız var?
-Murat: Not much. Only half a packet. Let's buy two packets. | Fazla yok. Sadece yarım paket. İki paket alalım.
+Scott: Not much. Only half a packet. Let's buy two packets. | Fazla yok. Sadece yarım paket. İki paket alalım.
 Jenny: And tomatoes? How many tomatoes are there? | Domates? Kaç domates var?
-Murat: There aren't any. We need a kilo. | Hiç yok. Bir kiloya ihtiyacımız var.
+Scott: There aren't any. We need a kilo. | Hiç yok. Bir kiloya ihtiyacımız var.
 Jenny: Is there any cheese? | Hiç peynir var mı?
-Murat: Yes, there's some cheese in the fridge. But there isn't any milk. | Evet, buzdolabında biraz peynir var. Ama hiç süt yok.
+Scott: Yes, there's some cheese in the fridge. But there isn't any milk. | Evet, buzdolabında biraz peynir var. Ama hiç süt yok.
 Jenny: OK, a carton of milk. And for dessert? | Tamam, bir kutu süt. Peki tatlı?
-Murat: A big bar of chocolate! | Büyük bir kalıp çikolata!
+Scott: A big bar of chocolate! | Büyük bir kalıp çikolata!
 Jenny: And a bottle of water. That's all. | Bir de bir şişe su. Hepsi bu.
 ```
 

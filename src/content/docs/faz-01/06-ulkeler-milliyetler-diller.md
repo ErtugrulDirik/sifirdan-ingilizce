@@ -120,7 +120,7 @@ Where is she from? She's from Brazil. | O nereli? Brezilyalı.
 Are you Spanish? No, I'm not. I'm Mexican. | İspanyol musun? Hayır. Meksikalıyım.
 What languages do you speak? | Hangi dilleri konuşuyorsun?
 I speak Turkish, English and a little German. | Türkçe, İngilizce ve biraz Almanca konuşuyorum.
-Which city are you from? I'm from Gaziantep. | Hangi şehirdensin? Gaziantep'tenim.
+Which city are you from? I'm from Birmingham. | Hangi şehirdensin? Birmingham'danım.
 ```
 
 *Where are you from?* sorusunda **from** cümlenin sonunda kalır ve güçlü biçimde söylenir: /frɒm/ (0.5). Türkçeden çevirip ~~From where are you?~~ deme.
@@ -171,7 +171,7 @@ Arabic | /ˈærəbɪk/ | Arapça | I speak Arabic. | Arapça konuşuyorum.
 country | /ˈkʌntri/ | ülke | What country are you from? | Hangi ülkedensin?
 city | /ˈsɪti/ | şehir | Which city? | Hangi şehir?
 language | /ˈlæŋɡwɪdʒ/ | dil | English is an international language. | İngilizce uluslararası bir dildir.
-capital | /ˈkæpɪtl/ | başkent | Ankara is the capital of Turkey. | Ankara Türkiye'nin başkenti.
+capital | /ˈkæpɪtl/ | başkent | London is the capital of England. | Londra İngiltere'nin başkenti.
 passport | /ˈpɑːspɔːt/ | pasaport | Your passport, please. | Pasaportunuz lütfen.
 nationality | /ˌnæʃəˈnæləti/ | uyruk | What's your nationality? | Uyruğunuz nedir?
 ```
@@ -182,33 +182,33 @@ Londra havalimanında pasaport kontrolü. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Pasaport kontrolü" gizli aksan="en-GB"
 Officer: Good afternoon. Passport, please. | İyi günler. Pasaport lütfen.
-Kaan: Here you are. | Buyurun.
+Alan: Here you are. | Buyurun.
 Officer: Thank you. Where are you from? | Teşekkürler. Nerelisiniz?
-Kaan: I'm from Turkey. I'm from Antalya. | Türkiye'denim. Antalyalıyım.
+Alan: I'm from the USA. I'm from Miami. | ABD'denim. Miami'denim.
 Officer: And is this lady with you? | Bu hanım sizinle mi?
-Kaan: Yes, she's my wife. But she isn't Turkish. She's Greek. | Evet, eşim. Ama Türk değil. Yunan.
+Alan: Yes, she's my wife. But she isn't American. She's Greek. | Evet, eşim. Ama Amerikalı değil. Yunan.
 Officer: I see. Are you here on holiday? | Anlıyorum. Tatil için mi buradasınız?
-Kaan: No, we aren't. We're here for a conference. | Hayır. Bir konferans için buradayız.
+Alan: No, we aren't. We're here for a conference. | Hayır. Bir konferans için buradayız.
 Officer: OK. Is your conference in London? | Tamam. Konferansınız Londra'da mı?
-Kaan: No, it's in Edinburgh, in Scotland. | Hayır, Edinburgh'da, İskoçya'da.
+Alan: No, it's in Edinburgh, in Scotland. | Hayır, Edinburgh'da, İskoçya'da.
 Officer: Lovely. Welcome to the UK. | Ne güzel. Birleşik Krallık'a hoş geldiniz.
 ```
 
-**1.** Kaan hangi şehirden?
+**1.** Alan hangi şehirden?
 
-- [ ] İstanbul
-- [x] Antalya
+- [ ] Sydney
+- [x] Miami
 - [ ] Edinburgh
 
-> *I'm from Antalya.*
+> *I'm from Miami.*
 
-**2.** Kaan'ın eşinin milliyeti ne?
+**2.** Alan'ın eşinin milliyeti ne?
 
-- [ ] Türk
+- [ ] Amerikalı
 - [x] Yunan
 - [ ] İskoç
 
-> *She isn't Turkish. She's Greek.*
+> *She isn't American. She's Greek.*
 
 **3.** Neden İngiltere'deler?
 
@@ -250,7 +250,7 @@ the Netherlands → {{Dutch}}
 Başkentin hangi ülkede olduğunu yaz.
 
 ```yaz baslik="Başkent → ülke"
-Ankara is in {{Turkey|Türkiye}}.
+Ottawa is in {{Canada}}.
 Berlin is in {{Germany}}.
 Madrid is in {{Spain}}.
 Tokyo is in {{Japan}}.
@@ -449,7 +449,7 @@ Aşağıdaki kişileri tanıt. Örnek: *This is Marco. He's from Italy. He's Ita
 ```dinle baslik="Sınav dinlemesi" gizli aksan="en-US"
 Hi, I'm Lucas. I'm from Brazil, but I'm in Canada now. | Selam, ben Lucas. Brezilyalıyım ama şu an Kanada'dayım.
 My girlfriend is Mei. She's Chinese. | Kız arkadaşım Mei. O Çinli.
-Our friends Ali and Elif are Turkish. They're from Izmir. | Arkadaşlarımız Ali ve Elif Türk. İzmirliler.
+Our friends Henry and Helen are American. They're from San Diego. | Arkadaşlarımız Henry ve Helen Amerikalı. San Diego'dan.
 I speak Portuguese, English and a little Spanish. | Portekizce, İngilizce ve biraz İspanyolca konuşuyorum.
 ```
 
@@ -477,13 +477,13 @@ I speak Portuguese, English and a little Spanish. | Portekizce, İngilizce ve bi
 
 > *She's Chinese.*
 
-**19.** Ali ve Elif nereli?
+**19.** Henry ve Helen nereli?
 
-- [x] İzmir
-- [ ] İstanbul
-- [ ] Ankara
+- [x] San Diego
+- [ ] Sydney
+- [ ] Leeds
 
-> *They're from Izmir.*
+> *They're from San Diego.*
 
 **20.** Lucas hangi dili **biraz** konuşuyor?
 
@@ -494,5 +494,5 @@ I speak Portuguese, English and a little Spanish. | Portekizce, İngilizce ve bi
 > *a little Spanish*.
 
 :::note[Bir sonraki ders]
-1.7'de *my, your, his, her* gibi iyelik sıfatlarını ve *Ali's car* gibi *'s* yapısını öğreneceğiz. Türkçede tek *onun* var ama İngilizcede iki tane: *his* ve *her*.
+1.7'de *my, your, his, her* gibi iyelik sıfatlarını ve *Henry's car* gibi *'s* yapısını öğreneceğiz. Türkçede tek *onun* var ama İngilizcede iki tane: *his* ve *her*.
 :::

@@ -18,24 +18,24 @@ Faz 2'nin, dolayısıyla **A1 seviyesinin** sonuna geldin. Bu sınav Faz 2'nin b
 
 ### 1A. Ev arkadaşı aranıyor
 
-Sam, evindeki boş oda için bir ev arkadaşı arıyor. Ayla odayı görmeye geliyor. İki kez dinle, sonra 1–7. soruları cevapla.
+Sam, evindeki boş oda için bir ev arkadaşı arıyor. Julia odayı görmeye geliyor. İki kez dinle, sonra 1–7. soruları cevapla.
 
 ```dinle baslik="Boş oda" gizli aksan="en-GB"
-Sam: Hi, are you Ayla? | Merhaba, Ayla sen misin?
-Ayla: Yes, I am. Nice to meet you. | Evet, benim. Tanıştığımıza memnun oldum.
+Sam: Hi, are you Julia? | Merhaba, Julia sen misin?
+Julia: Yes, I am. Nice to meet you. | Evet, benim. Tanıştığımıza memnun oldum.
 Sam: Come in. This is the kitchen. There's a big table and there are four chairs. | Gel içeri. Burası mutfak. Büyük bir masa ve dört sandalye var.
-Ayla: It's lovely. Is there a washing machine? | Çok güzel. Çamaşır makinesi var mı?
+Julia: It's lovely. Is there a washing machine? | Çok güzel. Çamaşır makinesi var mı?
 Sam: Yes, there is. It's in the bathroom. | Evet, var. Banyoda.
-Sam: So, what do you do, Ayla? | Peki, ne iş yapıyorsun Ayla?
-Ayla: I'm a nurse. I work at the hospital near the station. | Hemşireyim. İstasyonun yakınındaki hastanede çalışıyorum.
+Sam: So, what do you do, Julia? | Peki, ne iş yapıyorsun Julia?
+Julia: I'm a nurse. I work at the hospital near the station. | Hemşireyim. İstasyonun yakınındaki hastanede çalışıyorum.
 Sam: Do you work at night? | Geceleri çalışıyor musun?
-Ayla: Sometimes. I work at night twice a month. | Bazen. Ayda iki kez gece çalışıyorum.
+Julia: Sometimes. I work at night twice a month. | Bazen. Ayda iki kez gece çalışıyorum.
 Sam: OK. Do you smoke? | Tamam. Sigara içiyor musun?
-Ayla: No, I don't. And I haven't got a pet. | Hayır, içmiyorum. Evcil hayvanım da yok.
+Julia: No, I don't. And I haven't got a pet. | Hayır, içmiyorum. Evcil hayvanım da yok.
 Sam: Great. Can you cook? | Harika. Yemek yapabiliyor musun?
-Ayla: Yes, I can. I cook Turkish food every Sunday. | Evet, yapabiliyorum. Her pazar Türk yemeği yaparım.
+Julia: Yes, I can. I cook Italian food every Sunday. | Evet, yapabiliyorum. Her pazar İtalyan yemeği yaparım.
 Sam: Lovely! The room is four hundred and fifty pounds a month. | Ne güzel! Oda aylık dört yüz elli pound.
-Ayla: When is the room free? | Oda ne zaman boş?
+Julia: When is the room free? | Oda ne zaman boş?
 Sam: It's free on the first of March. | Bir Mart'ta boş.
 ```
 
@@ -43,11 +43,11 @@ Sam: It's free on the first of March. | Bir Mart'ta boş.
 
 - [ ] Mutfakta
 - [x] Banyoda
-- [ ] Ayla'nın odasında
+- [ ] Julia'nın odasında
 
 > *It's in the bathroom.* (2.5, 2.6)
 
-**2.** Ayla'nın mesleği ne?
+**2.** Julia'nın mesleği ne?
 
 - [ ] Doktor
 - [x] Hemşire
@@ -55,7 +55,7 @@ Sam: It's free on the first of March. | Bir Mart'ta boş.
 
 > *I'm a nurse.* (1.8)
 
-**3.** Ayla'nın çalıştığı hastane nerede?
+**3.** Julia'nın çalıştığı hastane nerede?
 
 - [x] İstasyonun yakınında
 - [ ] İstasyonun karşısında
@@ -63,7 +63,7 @@ Sam: It's free on the first of March. | Bir Mart'ta boş.
 
 > *near the station* (2.6)
 
-**4.** Ayla geceleri ne sıklıkla çalışır?
+**4.** Julia geceleri ne sıklıkla çalışır?
 
 - [ ] Hiçbir zaman
 - [ ] Haftada iki kez
@@ -71,7 +71,7 @@ Sam: It's free on the first of March. | Bir Mart'ta boş.
 
 > *twice a month* (2.4)
 
-**5.** Ayla hakkında hangisi doğru?
+**5.** Julia hakkında hangisi doğru?
 
 - [x] Sigara içmez ve evcil hayvanı yok.
 - [ ] Sigara içer ama evcil hayvanı yok.
@@ -313,7 +313,7 @@ I drink coffee. → I {{don't drink|do not drink}} coffee.
 
 > *ho-TEL*; ötekiler *WA-ter*, *TA-ble*. (0.5)
 
-**34.** ___ do you live? In Izmir.
+**34.** ___ do you live? In San Diego.
 
 - [ ] What
 - [x] Where
@@ -488,7 +488,7 @@ Jack'e **80–100 kelimelik** bir cevap yaz. Evini, günlük rutinini ve hafta s
 
 > Hi Jack,
 >
-> Thanks for your email! I'm Selin and I live in Izmir with my mother and my brother. Our flat is near the sea. There are three bedrooms, but there isn't a garden.
+> Thanks for your email! I'm Clara and I live in San Diego with my mother and my brother. Our flat is near the sea. There are three bedrooms, but there isn't a garden.
 >
 > I'm a receptionist at a hotel, so I can speak English at work. I usually get up at seven and I always walk to work. In the evening, I often cook or I watch films.
 >
@@ -497,7 +497,7 @@ Jack'e **80–100 kelimelik** bir cevap yaz. Evini, günlük rutinini ve hafta s
 > What about you? Can you swim?
 >
 > Best wishes,
-> Selin
+> Clara
 
 (98 kelime)
 

@@ -5,7 +5,7 @@ beceriler: [telaffuz, dinleme, kelime, sinav]
 sure: 40
 ---
 
-İngilizcede bir kelimeyi duyduğunda nasıl yazıldığını her zaman tahmin edemezsin; bu yüzden İngilizce konuşanlar birbirlerine sık sık **heceleme** yapar: *"Kaya. K-A-Y-A."* Telefonda adını söylerken, otelde rezervasyon yaparken, e-posta adresini verirken harflerin İngilizce adlarını bilmen gerekir. Bu derste 26 harfi, Türkçeyle en çok karışanları ve heceleme kalıplarını öğreneceğiz.
+İngilizcede bir kelimeyi duyduğunda nasıl yazıldığını her zaman tahmin edemezsin; bu yüzden İngilizce konuşanlar birbirlerine sık sık **heceleme** yapar: *"Brooks. B-R-O-O-K-S."* Telefonda adını söylerken, otelde rezervasyon yaparken, e-posta adresini verirken harflerin İngilizce adlarını bilmen gerekir. Bu derste 26 harfi, Türkçeyle en çok karışanları ve heceleme kalıplarını öğreneceğiz.
 
 ## Kavram: harfin adı ve harfin sesi
 
@@ -106,7 +106,7 @@ Bir İngiliz "E" dediğinde Türk kulağı "i" duyar ve **I** yazar; Türk "I" d
 How do you spell that? | Onu nasıl yazıyorsunuz? / Heceler misiniz?
 How do you spell your name? | Adınızı nasıl hecelersiniz?
 Can you spell it, please? | Heceler misiniz lütfen?
-It's K, A, Y, A. | K, A, Y, A.
+It's B, R, double O, K, S. | B, R, çift O, K, S.
 Could you say that again, please? | Tekrar söyler misiniz lütfen?
 Is that with a double L? | Çift L ile mi?
 Capital S. | Büyük S.
@@ -134,8 +134,8 @@ All in small letters. | Hepsi küçük harf.
 | www | **double U, double U, double U** | |
 
 ```dinle baslik="E-posta adresi söylemek"
-My email address is selin dot kaya at mail dot com. | E-posta adresim selin.kaya@mail.com.
-It's ahmet underscore yilmaz at mail dot com. | ahmet_yilmaz@mail.com.
+My email address is clara dot brooks at mail dot com. | E-posta adresim clara.brooks@mail.com.
+It's kevin underscore wilson at mail dot com. | kevin_wilson@mail.com.
 That's info dash help at school dot org. | info-help@school.org.
 ```
 
@@ -143,18 +143,18 @@ That's info dash help at school dot org. | info-help@school.org.
 
 ```dinle baslik="Otel resepsiyonunda" aksan="en-GB"
 Receptionist: Good evening. What's your surname, please? | İyi akşamlar. Soyadınız nedir, lütfen?
-Emre: It's Yildirim. | Yıldırım.
+Harry: It's Whitfield. | Whitfield.
 Receptionist: Sorry, how do you spell that? | Pardon, nasıl yazılıyor?
-Emre: Y, I, L, D, I, R, I, M. | Y, I, L, D, I, R, I, M.
-Receptionist: Y, I, L, D, I, R, I, M. Thank you. And your email address? | Y, I, L, D, I, R, I, M. Teşekkürler. Peki e-posta adresiniz?
-Emre: It's emre dot yildirim at mail dot com. | emre.yildirim@mail.com.
+Harry: W, H, I, T, F, I, E, L, D. | W, H, I, T, F, I, E, L, D.
+Receptionist: W, H, I, T, F, I, E, L, D. Thank you. And your email address? | W, H, I, T, F, I, E, L, D. Teşekkürler. Peki e-posta adresiniz?
+Harry: It's harry dot whitfield at mail dot com. | harry.whitfield@mail.com.
 Receptionist: Is that with a double L in mail? | Mail'de çift L mi var?
-Emre: No, just one L. M, A, I, L. | Hayır, tek L. M, A, I, L.
+Harry: No, just one L. M, A, I, L. | Hayır, tek L. M, A, I, L.
 Receptionist: Perfect. Here's your key. | Mükemmel. Anahtarınız.
 ```
 
 :::tip[Türkçe harfler nasıl hecelenir?]
-Adında Ç, Ş, Ğ, Ö, Ü, I varsa yurt dışındaki formlarda genellikle Türkçe olmayan karşılıkları kullanılır: Ç → C, Ş → S, Ğ → G, Ö → O, Ü → U, I → I. *Çağrı Öztürk* → *Cagri Ozturk*. Pasaportundaki yazımı esas al.
+Adında Ç, Ş, Ğ, Ö, Ü, I varsa yurt dışındaki formlarda genellikle İngiliz alfabesindeki karşılıkları kullanılır: Ç → C, Ş → S, Ğ → G, Ö → O, Ü → U, I → I. Pasaportundaki yazımı esas al ve hecelerken bu karşılıkları söyle.
 :::
 
 ## Kelime
@@ -168,14 +168,14 @@ capital letter | /ˌkæpɪtl ˈletə/ | büyük harf | Names start with a capita
 small letter | /ˌsmɔːl ˈletə/ | küçük harf | Write it in small letters. | Küçük harflerle yaz.
 double | /ˈdʌbl/ | çift | "Anna" has a double N. | "Anna"da çift N var.
 name | /neɪm/ | ad, isim | What's your name? | Adın ne?
-first name | /ˈfɜːst neɪm/ | ad (ön ad) | My first name is Emre. | Adım Emre.
-surname | /ˈsɜːneɪm/ | soyadı | My surname is Yildirim. | Soyadım Yıldırım.
+first name | /ˈfɜːst neɪm/ | ad (ön ad) | My first name is Harry. | Adım Harry.
+surname | /ˈsɜːneɪm/ | soyadı | My surname is Whitfield. | Soyadım Whitfield.
 # İnternet
 email address | /ˈiːmeɪl əˌdres/ | e-posta adresi | What's your email address? | E-posta adresin ne?
-at | /æt/ | @ işareti | It's ali at mail dot com. | ali@mail.com.
+at | /æt/ | @ işareti | It's henry at mail dot com. | henry@mail.com.
 dot | /dɒt/ | nokta (adreste) | mail dot com | mail.com
 dash | /dæʃ/ | tire | info dash help | info-help
-underscore | /ˈʌndəskɔː/ | alt çizgi | ahmet underscore yilmaz | ahmet_yilmaz
+underscore | /ˈʌndəskɔː/ | alt çizgi | kevin underscore wilson | kevin_wilson
 website | /ˈwebsaɪt/ | web sitesi | What's the website? | Web sitesi ne?
 # Kalıplar
 again | /əˈɡen/ | tekrar | Say it again, please. | Tekrar söyle lütfen.
@@ -189,31 +189,31 @@ Bir dil okulunun sekreteri yeni öğrencilerin adlarını telefonda alıyor. **�
 
 ```dinle baslik="Telefonda kayıt" gizli aksan="en-US"
 Secretary: Hello, City Language School. What's your name, please? | Merhaba, City Language School. Adınız lütfen?
-Caller: My name is Ozge Celik. | Adım Özge Çelik.
+Caller: My name is Rose Kirby. | Adım Rose Kirby.
 Secretary: Can you spell your first name, please? | Adınızı heceler misiniz lütfen?
-Caller: O, Z, G, E. | O, Z, G, E.
+Caller: R, O, S, E. | R, O, S, E.
 Secretary: And your surname? | Ya soyadınız?
-Caller: C, E, L, I, K. | C, E, L, I, K.
+Caller: K, I, R, B, Y. | K, I, R, B, Y.
 Secretary: Thank you. And your email address? | Teşekkürler. E-posta adresiniz?
-Caller: It's ozge underscore celik at mail dot com. | ozge_celik@mail.com.
+Caller: It's rose underscore kirby at mail dot com. | rose_kirby@mail.com.
 Secretary: Great. See you on Monday! | Harika. Pazartesi görüşürüz!
 ```
 
 **1.** Arayan kişinin adı nasıl yazılıyor?
 
-- [ ] Ozgi
-- [x] Ozge
-- [ ] Osge
+- [ ] Rosi
+- [x] Rose
+- [ ] Ross
 
-> *O, Z, G, E.* Sondaki harf **E** = "ii". Türk kulağı bunu "i" diye duyup *Ozgi* yazmaya meyillidir.
+> *R, O, S, E.* Sondaki harf **E** = "ii". Türk kulağı bunu "i" diye duyup *Rosi* yazmaya meyillidir.
 
 **2.** Soyadı nasıl yazılıyor?
 
-- [x] Celik
-- [ ] Jelik
-- [ ] Celyk
+- [x] Kirby
+- [ ] Kerby
+- [ ] Kirbi
 
-> *C, E, L, I, K.* C = "sii", I = "ay".
+> *K, I, R, B, Y.* I = "ay", Y = "vay".
 
 **3.** E-posta adresinde hangi işaret var?
 
@@ -221,7 +221,7 @@ Secretary: Great. See you on Monday! | Harika. Pazartesi görüşürüz!
 - [x] Alt çizgi (_)
 - [ ] Nokta (.)
 
-> *ozge underscore celik* → *ozge_celik*.
+> *rose underscore kirby* → *rose_kirby*.
 
 ## Alıştırmalar
 
@@ -252,11 +252,11 @@ Two. J, A, M, E, S.
 Three. E, M, I, L, Y.
 Four. G, E, O, R, G, E.
 Five. H, A, R, R, Y.
-Six. Y, U, S, U, F.
-Seven. K, E, R, E, M.
+Six. J, O, S, E, P, H.
+Seven. O, W, E, N.
 Eight. W, I, L, L, I, A, M.
-Nine. Z, E, Y, N, E, P.
-Ten. A, Y, S, E.
+Nine. R, O, S, I, E.
+Ten. A, L, I, C, E.
 ```
 
 ```yaz baslik="Duyduğun isimleri yaz"
@@ -265,25 +265,25 @@ Ten. A, Y, S, E.
 3 → {{Emily}}
 4 → {{George}}
 5 → {{Harry}}
-6 → {{Yusuf}}
-7 → {{Kerem}}
+6 → {{Joseph}}
+7 → {{Owen}}
 8 → {{William}}
-9 → {{Zeynep}}
-10 → {{Ayse|Ayşe}}
+9 → {{Rosie}}
+10 → {{Alice}}
 ```
 
 ### C. Dikte: e-posta adresleri
 
 ```dinle baslik="E-posta adresleri" gizli
 One. tom dot green at mail dot com
-Two. elif underscore kara at school dot org
+Two. helen underscore clark at school dot org
 Three. info dash help at shop dot com
 Four. j dot smith at work dot net
 ```
 
 ```yaz baslik="Adresleri yaz"
 1 → {{tom.green@mail.com}}
-2 → {{elif_kara@school.org}}
+2 → {{helen_clark@school.org}}
 3 → {{info-help@shop.com}}
 4 → {{j.smith@work.net}}
 ```
@@ -304,9 +304,9 @@ Can you say that {{again}}, please?
 Aşağıdaki kalıpları sesli söyle, sonra kendi bilgilerinle tekrarla. Kendini kaydet ve harfleri, özellikle **E, I, G, J, A, R, Y**'yi doğru söyleyip söylemediğini dinle.
 
 ```dinle baslik="Gölgeleme: heceleme"
-My name is Emre. E, M, R, E. | Adım Emre. E, M, R, E.
-My surname is Yildirim. Y, I, L, D, I, R, I, M. | Soyadım Yıldırım.
-My email is emre dot y at mail dot com. | E-postam emre.y@mail.com.
+My name is Harry. H, A, double R, Y. | Adım Harry. H, A, çift R, Y.
+My surname is Whitfield. W, H, I, T, F, I, E, L, D. | Soyadım Whitfield.
+My email is harry dot w at mail dot com. | E-postam harry.w@mail.com.
 ```
 
 <details>
@@ -387,7 +387,7 @@ My email is emre dot y at mail dot com. | E-postam emre.y@mail.com.
 
 > @ = *at*, . = *dot*.
 
-**9.** *ali_veli@mail.com* adresinde "_" nasıl okunur?
+**9.** *henry_hill@mail.com* adresinde "_" nasıl okunur?
 
 - [ ] dash
 - [ ] dot

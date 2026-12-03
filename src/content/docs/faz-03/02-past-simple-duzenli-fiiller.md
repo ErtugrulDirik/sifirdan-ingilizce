@@ -13,16 +13,16 @@ Past Simple, geçmişte **başlayıp bitmiş** bir olayı anlatır. Olayın ne z
 
 *I **worked** yesterday.* (Dün çalıştım.)
 *She **called** me last night.* (Dün gece beni aradı.)
-*We **lived** in Ankara in 2015.* (2015'te Ankara'da yaşadık.)
+*We **lived** in Leeds in 2015.* (2015'te Leeds'te yaşadık.)
 
 ### -di mi, -miş mi? İngilizcede fark yok
 
 Türkçede geçmişi iki ekle anlatırız:
 
-- **-di:** Gördüğün, bildiğin geçmiş. *Ali geldi.*
-- **-miş:** Duyduğun, sonradan öğrendiğin geçmiş. *Ali gelmiş.*
+- **-di:** Gördüğün, bildiğin geçmiş. *Henry geldi.*
+- **-miş:** Duyduğun, sonradan öğrendiğin geçmiş. *Henry gelmiş.*
 
-İngilizcede bu ayrım **yok**. İkisi de *Ali **arrived**.* Bilginin kaynağını belirtmek istersen ayrı kelimeler eklersin: *Apparently, Ali arrived.* (Anlaşılan Ali gelmiş.) ya da *I heard Ali arrived.* (Ali'nin geldiğini duydum.) Ama gündelik konuşmada çoğu zaman sadece Past Simple yeter.
+İngilizcede bu ayrım **yok**. İkisi de *Henry **arrived**.* Bilginin kaynağını belirtmek istersen ayrı kelimeler eklersin: *Apparently, Henry arrived.* (Anlaşılan Henry gelmiş.) ya da *I heard Henry arrived.* (Henry'nin geldiğini duydum.) Ama gündelik konuşmada çoğu zaman sadece Past Simple yeter.
 
 :::note[Neden önemli?]
 Türkçe düşünürken "*gelmiş* için başka bir zaman olmalı" diye arama. Okuduğun hikâyelerde (*Bir varmış bir yokmuş...*) gördüğün *-miş* de İngilizcede Past Simple'dır: *Once upon a time, there **was** a king. He **lived** in a castle.*
@@ -133,7 +133,7 @@ happen | /ˈhæpən/ | olmak, meydana gelmek | What happened? | Ne oldu?
 # Sık düzenli fiiller 2
 laugh | /lɑːf/ | gülmek | We laughed a lot. | Çok güldük.
 miss | /mɪs/ | kaçırmak; özlemek | I missed the bus. | Otobüsü kaçırdım.
-move | /muːv/ | taşınmak | They moved to Izmir. | İzmir'e taşındılar.
+move | /muːv/ | taşınmak | They moved to San Diego. | San Diego'ya taşındılar.
 plan | /plæn/ | planlamak | We planned a trip. | Bir gezi planladık.
 rain | /reɪn/ | yağmur yağmak | It rained yesterday. | Dün yağmur yağdı.
 stay | /steɪ/ | kalmak | We stayed in a hotel. | Bir otelde kaldık.
@@ -147,23 +147,23 @@ once upon a time | /wʌns əˈpɒn ə taɪm/ | bir zamanlar | Once upon a time, 
 apparently | /əˈpærəntli/ | anlaşılan, duyduğuma göre | Apparently, he moved to Paris. | Anlaşılan Paris'e taşınmış.
 ```
 
-## Dinleme: Can'ın kötü günü
+## Dinleme: Dan'ın kötü günü
 
-Can, arkadaşına dünkü gününü anlatıyor. **Metne bakmadan iki kez dinle.**
+Dan, arkadaşına dünkü gününü anlatıyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Kötü bir gün" gizli aksan="en-GB"
-Lisa: You look tired, Can. What happened? | Yorgun görünüyorsun Can. Ne oldu?
-Can: Oh, yesterday was terrible! I missed the bus in the morning, so I walked to work. | Ah, dün berbattı! Sabah otobüsü kaçırdım, bu yüzden işe yürüdüm.
+Lisa: You look tired, Dan. What happened? | Yorgun görünüyorsun Dan. Ne oldu?
+Dan: Oh, yesterday was terrible! I missed the bus in the morning, so I walked to work. | Ah, dün berbattı! Sabah otobüsü kaçırdım, bu yüzden işe yürüdüm.
 Lisa: How far is it? | Ne kadar uzak?
-Can: Five kilometres! I arrived at ten. My boss wasn't happy. | Beş kilometre! Onda vardım. Patronum mutlu değildi.
+Dan: Five kilometres! I arrived at ten. My boss wasn't happy. | Beş kilometre! Onda vardım. Patronum mutlu değildi.
 Lisa: Oh no! | Eyvah!
-Can: Then I worked until eight in the evening because I needed to finish a report. | Sonra akşam sekize kadar çalıştım çünkü bir raporu bitirmem gerekiyordu.
+Dan: Then I worked until eight in the evening because I needed to finish a report. | Sonra akşam sekize kadar çalıştım çünkü bir raporu bitirmem gerekiyordu.
 Lisa: And after work? | Peki işten sonra?
-Can: I stayed at home. I cooked pasta and I watched a film. But it was so boring that I stopped it after twenty minutes. | Evde kaldım. Makarna pişirdim ve bir film izledim. Ama o kadar sıkıcıydı ki yirmi dakika sonra kapattım.
+Dan: I stayed at home. I cooked pasta and I watched a film. But it was so boring that I stopped it after twenty minutes. | Evde kaldım. Makarna pişirdim ve bir film izledim. Ama o kadar sıkıcıydı ki yirmi dakika sonra kapattım.
 Lisa: Poor you! | Vah vah!
 ```
 
-**1.** Can işe nasıl gitti?
+**1.** Dan işe nasıl gitti?
 
 - [ ] Otobüsle
 - [x] Yürüyerek
@@ -171,7 +171,7 @@ Lisa: Poor you! | Vah vah!
 
 > *I missed the bus in the morning, so I walked to work.*
 
-**2.** Can işe kaçta vardı?
+**2.** Dan işe kaçta vardı?
 
 - [ ] 08.00
 - [ ] 09.00
@@ -179,7 +179,7 @@ Lisa: Poor you! | Vah vah!
 
 > *I arrived at ten.*
 
-**3.** Can neden geç saate kadar çalıştı?
+**3.** Dan neden geç saate kadar çalıştı?
 
 - [x] Bir raporu bitirmesi gerekiyordu.
 - [ ] Patronu istedi.
@@ -285,7 +285,7 @@ Geçen hafta yaptığın beş şeyi söyle. Bu fiillerden seç ve her cümleyi s
 <details>
 <summary>Örnek cevap</summary>
 
-> Last week I worked every day. On Monday evening I called my brother and we talked for an hour. On Wednesday I cleaned the flat. On Saturday I visited my friend Elif and we watched a film. On Sunday I stayed at home and I studied English.
+> Last week I worked every day. On Monday evening I called my brother and we talked for an hour. On Wednesday I cleaned the flat. On Saturday I visited my friend Helen and we watched a film. On Sunday I stayed at home and I studied English.
 
 Okunuşlar: worked /t/, called /d/, talked /t/, cleaned /d/, visited /ɪd/, watched /t/, stayed /d/, studied /d/.
 
@@ -383,11 +383,11 @@ Okunuşlar: worked /t/, called /d/, talked /t/, cleaned /d/, visited /ɪd/, watc
 
 > *was/were* + fiil olmaz; *visit*'in vurgusu ilk hecede, ikilenmez.
 
-**12.** "Ali gelmiş." (sonradan öğrendim) hangisi?
+**12.** "Henry gelmiş." (sonradan öğrendim) hangisi?
 
-- [ ] Ali has came.
-- [x] Ali arrived.
-- [ ] Ali was arrive.
+- [ ] Henry has came.
+- [x] Henry arrived.
+- [ ] Henry was arrive.
 
 > *-miş* için ayrı zaman yok: Past Simple.
 

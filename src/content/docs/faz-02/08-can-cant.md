@@ -178,22 +178,22 @@ I'm afraid | /aɪm əˈfreɪd/ | maalesef | I'm afraid I can't. | Maalesef yapam
 
 ## Dinleme: iş görüşmesi
 
-Bir yaz kampı, çocuk eğitmeni arıyor. Müdür, aday Arda ile görüşüyor. **Metne bakmadan iki kez dinle.** *can* ile *can't*'e özellikle dikkat et.
+Bir yaz kampı, çocuk eğitmeni arıyor. Müdür, aday Hugo ile görüşüyor. **Metne bakmadan iki kez dinle.** *can* ile *can't*'e özellikle dikkat et.
 
 ```dinle baslik="Yaz kampı görüşmesi" gizli aksan="en-GB"
-Manager: So, Arda, can you swim? | Arda, yüzebiliyor musun?
-Arda: Yes, I can. I can swim very well. I'm a lifeguard in summer. | Evet. Çok iyi yüzebilirim. Yazları cankurtaranım.
+Manager: So, Hugo, can you swim? | Hugo, yüzebiliyor musun?
+Hugo: Yes, I can. I can swim very well. I'm a lifeguard in summer. | Evet. Çok iyi yüzebilirim. Yazları cankurtaranım.
 Manager: Great. Can you play any sports? | Harika. Herhangi bir spor yapabiliyor musun?
-Arda: I can play football and volleyball. But I can't play tennis. | Futbol ve voleybol oynayabilirim. Ama tenis oynayamam.
+Hugo: I can play football and volleyball. But I can't play tennis. | Futbol ve voleybol oynayabilirim. Ama tenis oynayamam.
 Manager: That's fine. What about music? Can you play an instrument? | Sorun değil. Müzik? Bir enstrüman çalabiliyor musun?
-Arda: Yes, I can play the guitar. I can't sing very well, though! | Evet, gitar çalabilirim. Ama çok iyi şarkı söyleyemem!
+Hugo: Yes, I can play the guitar. I can't sing very well, though! | Evet, gitar çalabilirim. Ama çok iyi şarkı söyleyemem!
 Manager: Ha! And can you drive? We need a driver for the minibus. | Ha! Araba kullanabiliyor musun? Minibüs için şoföre ihtiyacımız var.
-Arda: Sorry, I can't. I haven't got a licence. | Maalesef kullanamam. Ehliyetim yok.
+Hugo: Sorry, I can't. I haven't got a licence. | Maalesef kullanamam. Ehliyetim yok.
 Manager: OK. Can you start on the first of July? | Tamam. 1 Temmuz'da başlayabilir misin?
-Arda: Yes, I can. | Evet.
+Hugo: Yes, I can. | Evet.
 ```
 
-**1.** Arda yüzebiliyor mu?
+**1.** Hugo yüzebiliyor mu?
 
 - [x] Evet, çok iyi.
 - [ ] Biraz.
@@ -201,7 +201,7 @@ Arda: Yes, I can. | Evet.
 
 > *Yes, I can. I can swim very well.*
 
-**2.** Arda hangi sporu yapamıyor?
+**2.** Hugo hangi sporu yapamıyor?
 
 - [ ] Futbol
 - [ ] Voleybol
@@ -209,7 +209,7 @@ Arda: Yes, I can. | Evet.
 
 > *But I can't play tennis.* Vurgulu ve uzun: /kɑːnt/.
 
-**3.** Arda hangi müzik aletini çalabiliyor?
+**3.** Hugo hangi müzik aletini çalabiliyor?
 
 - [x] Gitar
 - [ ] Piyano
@@ -217,7 +217,7 @@ Arda: Yes, I can. | Evet.
 
 > *I can play the guitar.*
 
-**4.** Arda neden minibüs kullanamıyor?
+**4.** Hugo neden minibüs kullanamıyor?
 
 - [ ] Kullanmayı sevmiyor.
 - [x] Ehliyeti yok.
@@ -225,7 +225,7 @@ Arda: Yes, I can. | Evet.
 
 > *I haven't got a licence.*
 
-**5.** Arda 1 Temmuz'da başlayabilir mi?
+**5.** Hugo 1 Temmuz'da başlayabilir mi?
 
 - [x] Evet
 - [ ] Hayır

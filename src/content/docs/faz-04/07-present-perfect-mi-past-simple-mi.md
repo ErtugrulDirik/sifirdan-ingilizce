@@ -77,9 +77,9 @@ We stayed for a week. | Bir hafta kaldık.
 
 ```dinle baslik="Bir zincir daha"
 A: Have you ever met a famous person? | Hiç ünlü biriyle tanıştın mı?
-B: Yes, I've met Tarkan! | Evet, Tarkan'la tanıştım!
+B: Yes, I've met Ed Sheeran! | Evet, Ed Sheeran'la tanıştım!
 A: Really? Where did you meet him? | Gerçekten mi? Onunla nerede tanıştın?
-B: At the airport in Istanbul. He was very friendly. | İstanbul'daki havalimanında. Çok cana yakındı.
+B: At the airport in Sydney. He was very friendly. | Sydney'deki havalimanında. Çok cana yakındı.
 A: Did you take a photo? | Fotoğraf çektin mi?
 B: Yes, but I was so nervous that it's blurry! | Evet ama o kadar heyecanlıydım ki bulanık çıktı!
 ```
@@ -88,7 +88,7 @@ B: Yes, but I was so nervous that it's blurry! | Evet ama o kadar heyecanlıydı
 
 *How many times ...?* ile Present Perfect kullanılır, çünkü sayım **bugüne kadar** devam ediyor:
 
-*How many times **have** you **been** to Ankara?* — *I've been there **five times**.*
+*How many times **have** you **been** to Leeds?* — *I've been there **five times**.*
 
 Ama dönem bitmişse Past Simple: *How many times **did** you go to the cinema **last year**?*
 
@@ -96,7 +96,7 @@ Ama dönem bitmişse Past Simple: *How many times **did** you go to the cinema *
 
 Hayatı bitmiş biri için Present Perfect kullanılmaz, çünkü "hayat boyu" dönemi kapanmıştır:
 
-~~Atatürk has visited many countries.~~ → *Atatürk **visited** many countries.*
+~~Churchill has visited many countries.~~ → *Churchill **visited** many countries.*
 *My grandmother **never travelled** by plane.* (Büyükannem hiç uçağa binmedi; artık hayatta değil.)
 
 ## Türkçe tuzakları
@@ -141,25 +141,25 @@ blurry | /ˈblɜːri/ | bulanık | The photo is blurry. | Fotoğraf bulanık.
 Bir dil okulunda öğretmenlik için görüşme yapılıyor. **Metne bakmadan iki kez dinle.** Hangi zamanın neden kullanıldığına dikkat et.
 
 ```dinle baslik="Öğretmen görüşmesi" gizli aksan="en-GB"
-Director: So, Ms Aydın, have you ever taught adults before? | Aydın Hanım, daha önce hiç yetişkinlere ders verdiniz mi?
-Selin: Yes, I have. I taught business English at a company in Izmir. | Evet. İzmir'de bir şirkette iş İngilizcesi öğrettim.
+Director: So, Ms Clark, have you ever taught adults before? | Bayan Clark, daha önce hiç yetişkinlere ders verdiniz mi?
+Clara: Yes, I have. I taught business English at a company in San Diego. | Evet. San Diego'da bir şirkette iş İngilizcesi öğrettim.
 Director: When did you do that? | Bunu ne zaman yaptınız?
-Selin: From 2019 to 2022. Then I moved to Ankara. | 2019'dan 2022'ye kadar. Sonra Ankara'ya taşındım.
+Clara: From 2019 to 2022. Then I moved to Leeds. | 2019'dan 2022'ye kadar. Sonra Leeds'e taşındım.
 Director: And have you ever lived in an English-speaking country? | Hiç İngilizce konuşulan bir ülkede yaşadınız mı?
-Selin: Yes. I lived in Canada for a year when I was a student. | Evet. Öğrenciyken bir yıl Kanada'da yaşadım.
+Clara: Yes. I lived in Canada for a year when I was a student. | Evet. Öğrenciyken bir yıl Kanada'da yaşadım.
 Director: Have you used online teaching tools? | Online öğretim araçlarını kullandınız mı?
-Selin: Yes, a lot. I've taught more than two hundred online lessons so far. | Evet, çok. Şimdiye kadar iki yüzden fazla online ders verdim.
+Clara: Yes, a lot. I've taught more than two hundred online lessons so far. | Evet, çok. Şimdiye kadar iki yüzden fazla online ders verdim.
 Director: Excellent. And have you taken any teaching exams? | Harika. Herhangi bir öğretmenlik sınavına girdiniz mi?
-Selin: Yes. I passed the CELTA last year. | Evet. Geçen yıl CELTA'yı geçtim.
+Clara: Yes. I passed the CELTA last year. | Evet. Geçen yıl CELTA'yı geçtim.
 ```
 
-**1.** Selin daha önce yetişkinlere ders vermiş mi?
+**1.** Clara daha önce yetişkinlere ders vermiş mi?
 
-- [x] Evet, İzmir'de bir şirkette.
+- [x] Evet, San Diego'da bir şirkette.
 - [ ] Hayır, hiç.
 - [ ] Evet, Kanada'da.
 
-> *I taught business English at a company in Izmir.*
+> *I taught business English at a company in San Diego.*
 
 **2.** O işte ne kadar çalışmış?
 
@@ -187,7 +187,7 @@ Selin: Yes. I passed the CELTA last year. | Evet. Geçen yıl CELTA'yı geçtim.
 
 **5.** *I passed the CELTA last year* cümlesi neden Past Simple?
 
-- [ ] Selin sınavı geçmedi.
+- [ ] Clara sınavı geçmedi.
 - [x] Zaman belli: *last year*.
 - [ ] *pass* düzensiz bir fiil.
 
@@ -215,7 +215,7 @@ I {{'ve read|have read}} that book. It's really good. (read)
 ### B. Soru zinciri (13–18)
 
 ```yaz baslik="Diyaloğu tamamla"
-A: {{Have you ever been}} to Kapadokya? (you / ever / be)
+A: {{Have you ever been}} to Arizona? (you / ever / be)
 B: Yes, I {{have}}.
 A: When {{did you go}}? (you / go)
 B: I {{went}} there last spring. (go)
@@ -333,7 +333,7 @@ Konular: *been to a concert, cooked for a lot of people, been on TV, lost someth
 
 > *so far* → Present Perfect.
 
-**9.** "Have you ever been to Antalya?" "Yes. I ___ there last summer."
+**9.** "Have you ever been to Miami?" "Yes. I ___ there last summer."
 
 - [ ] 've been
 - [x] went

@@ -97,7 +97,7 @@ red. very. sorry. | Amerikan: r okunur
 
 ### 5. h: hep okunur (bazen hiç okunmaz)
 
-Türkçede *h* sık sık yumuşar ya da düşer (*Ahmet* → "Ammet"). İngilizcede kelime başındaki **h** net bir nefes sesidir: *house, happy, hello*. Düşürürsen kelime değişir: *heat–eat, hair–air, hold–old*.
+Türkçe konuşurken *h* sık sık yumuşar ya da düşer (*bahçe* → "baçe"). İngilizcede kelime başındaki **h** net bir nefes sesidir: *house, happy, hello*. Düşürürsen kelime değişir: *heat–eat, hair–air, hold–old*.
 
 Ama birkaç sık kelimede *h* hiç okunmaz: **hour, honest, honour, heir**. Bu yüzden *an hour* denir (1.4'te).
 

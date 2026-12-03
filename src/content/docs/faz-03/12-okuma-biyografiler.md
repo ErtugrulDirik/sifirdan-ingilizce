@@ -134,15 +134,15 @@ Metinden Marie Curie'nin zaman çizelgesini çıkar.
 
 ## Biyografi 2: Bir sporcu
 
-> **Naim Süleymanoğlu (1967–2017)**
+> **Usain Bolt (1986– )**
 >
-> Naim Süleymanoğlu was born in a small village in Bulgaria in 1967. His family was Turkish. He was very short, only 1.47 metres tall, but he was incredibly strong. He started **weightlifting** at the age of ten.
+> Usain Bolt was born in a small village in Jamaica in 1986. As a boy, he loved cricket and football, and he was always the fastest child in his school. His teachers saw this, and he started **sprinting** at the age of twelve.
 >
-> As a teenager, he broke his first world record. Because of political problems in Bulgaria at that time, he couldn't compete under his Turkish name. In 1986, during a competition in Australia, he left the Bulgarian team, and later he moved to Turkey.
+> At fifteen, he won a gold medal at the World Junior Championships in Kingston. He was very tall for a sprinter, almost two metres, so some people thought he couldn't be fast at the start of a race. They were wrong.
 >
-> In Turkey he became a national hero. People called him "Cep Herkülü", the Pocket Hercules, because he was small but he lifted three times his own **body weight**. He won gold medals at three Olympic Games: Seoul in 1988, Barcelona in 1992 and Atlanta in 1996.
+> In 2008, at the Olympic Games in Beijing, he won the 100 metres and the 200 metres, and he broke the world record in both races. A year later, in Berlin, he **smashed** his own records again: he ran 100 metres in 9.58 seconds. People called him "Lightning Bolt". He won gold medals in the 100 metres at three Olympic Games: Beijing in 2008, London in 2012 and Rio in 2016.
 >
-> He retired in 2000. He died in Istanbul in 2017, at the age of fifty. Today, many young athletes in Turkey still see him as their hero.
+> He retired in 2017. Today, many young athletes around the world still see him as their hero.
 
 ### Doğru, yanlış ya da belirtilmemiş?
 
@@ -152,23 +152,23 @@ Bu soru tipinde üç seçenek var:
 - **Yanlış:** Metin **tersini** söylüyor.
 - **Belirtilmemiş:** Metin bu konuda **hiçbir şey** söylemiyor. (Kendi bilgini kullanma!)
 
-**6.** Naim Süleymanoğlu Türkiye'de doğdu.
+**6.** Usain Bolt İngiltere'de doğdu.
 
 - [ ] Doğru
 - [x] Yanlış
 - [ ] Belirtilmemiş
 
-> *born in a small village in Bulgaria*
+> *born in a small village in Jamaica*
 
-**7.** On yaşında halter yapmaya başladı.
+**7.** Çocukken kriket ve futbolu severdi.
 
 - [x] Doğru
 - [ ] Yanlış
 - [ ] Belirtilmemiş
 
-> *He started weightlifting at the age of ten.*
+> *As a boy, he loved cricket and football.*
 
-**8.** Bir kardeşi de halterciydi.
+**8.** Bir kardeşi de koşucuydu.
 
 - [ ] Doğru
 - [ ] Yanlış
@@ -176,21 +176,21 @@ Bu soru tipinde üç seçenek var:
 
 > Metinde kardeşinden hiç söz edilmiyor.
 
-**9.** Üç olimpiyatta altın madalya kazandı.
+**9.** Üç olimpiyatta 100 metrede altın madalya kazandı.
 
 - [x] Doğru
 - [ ] Yanlış
 - [ ] Belirtilmemiş
 
-> *He won gold medals at three Olympic Games.*
+> *He won gold medals in the 100 metres at three Olympic Games.*
 
-**10.** *body weight* ifadesinin anlamı büyük olasılıkla:
+**10.** *smashed his own records* ifadesindeki *smashed* büyük olasılıkla ne demek?
 
-- [ ] Vücut boyu
-- [x] Vücut ağırlığı
-- [ ] Ağır bir ceza
+- [x] (rekoru) kırdı, geçti
+- [ ] kaybetti
+- [ ] unuttu
 
-> *lifted* (kaldırdı) + *three times* (üç katı) → *ağırlık*.
+> *again* (yine) + *ran 100 metres in 9.58 seconds*: rekorunu daha iyi bir süreyle **kırdı**. Önceki paragrafta *broke the world record* geçiyor; *smash* = çok güçlü bir şekilde kırmak.
 
 ## Biyografi 3: Bir sanatçı
 
@@ -248,7 +248,7 @@ Bu soru tipinde üç seçenek var:
 
 ```kelime
 # Biyografi
-biography | /baɪˈɒɡrəfi/ | biyografi, yaşam öyküsü | I'm reading a biography of Atatürk. | Atatürk'ün bir biyografisini okuyorum.
+biography | /baɪˈɒɡrəfi/ | biyografi, yaşam öyküsü | I'm reading a biography of Churchill. | Churchill'in bir biyografisini okuyorum.
 childhood | /ˈtʃaɪldhʊd/ | çocukluk | She had a difficult childhood. | Zor bir çocukluk geçirdi.
 career | /kəˈrɪə/ | kariyer | His career began in 1990. | Kariyeri 1990'da başladı.
 success | /səkˈses/ | başarı | The film was a big success. | Film büyük bir başarıydı.
@@ -279,7 +279,7 @@ unusual | /ʌnˈjuːʒuəl/ | alışılmadık | It was unusual for women. | Kad�
 ### A. Biyografi fiilleri
 
 ```yaz baslik="Doğru fiilin geçmiş hali"
-Atatürk {{was born}} in Thessaloniki in 1881. (be born)
+Shakespeare {{was born}} in Stratford-upon-Avon in 1564. (be born)
 He {{grew up}} in a village, but later he moved to the city. (grow up)
 She {{became}} a famous singer at twenty. (become)
 They {{got married}} in 2010 and had two children. (get married)
@@ -313,7 +313,7 @@ After the accident, she couldn't walk, so she used a **wheelchair**. → {{teker
 <details>
 <summary>Model cevap</summary>
 
-> Elif Demir was born in Eskişehir in 2001. She grew up in a small flat with her parents and two brothers. She loved science, and at the age of twelve she won a national science competition. After school, she studied engineering at Istanbul Technical University. In 2026, she moved to Japan and worked for a robot company. Five years later, she invented a small robot that helps old people at home. The robot became very popular, and in 2035 she won an international award. Today, she lives in Tokyo with her husband and their cat.
+> Helen Hill was born in Oxford in 2001. She grew up in a small flat with her parents and two brothers. She loved science, and at the age of twelve she won a national science competition. After school, she studied engineering at Sydney Technical University. In 2026, she moved to Japan and worked for a robot company. Five years later, she invented a small robot that helps old people at home. The robot became very popular, and in 2035 she won an international award. Today, she lives in Tokyo with her husband and their cat.
 
 (96 kelime)
 

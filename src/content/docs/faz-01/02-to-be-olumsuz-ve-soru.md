@@ -67,7 +67,7 @@ Soru yapmak için **am/is/are**'ı öznenin önüne al. Sonda soru işareti.
 | It **is** cold. | **Is** it cold? |
 | We **are** ready. | **Are** we ready? |
 | They **are** at school. | **Are** they at school? |
-| Ali **is** at home. | **Is** Ali at home? |
+| Henry **is** at home. | **Is** Henry at home? |
 
 ```dinle baslik="Sorular"
 Am I late? | Geç mi kaldım?
@@ -105,7 +105,7 @@ Are you tired? Yes, I am. | Yorgun musun? Evet.
 Is she a nurse? No, she isn't. | O hemşire mi? Hayır.
 Is it cold? Yes, it is. | Soğuk mu? Evet.
 Are they at home? No, they aren't. | Evdeler mi? Hayır.
-Are you from Izmir? No, I'm not. I'm from Bursa. | İzmirli misin? Hayır. Bursalıyım.
+Are you from San Diego? No, I'm not. I'm from Bristol. | San Diego'dan mısın? Hayır. Bristol'danım.
 ```
 
 :::caution[Yes, I'm. denmez]
@@ -118,7 +118,7 @@ Soruda *you* varsa cevapta *I* ya da *we*; soruda isim varsa cevapta zamir:
 
 - *Are **you** a student?* → *Yes, **I** am.*
 - *Are **you** brothers?* → *Yes, **we** are.*
-- ***Is Ali** at home?* → *No, **he** isn't.*
+- ***Is Henry** at home?* → *No, **he** isn't.*
 - ***Is the shop** open?* → *Yes, **it** is.*
 
 ## Türkçe tuzakları
@@ -131,7 +131,7 @@ Soruda *you* varsa cevapta *I* ya da *we*; soruda isim varsa cevapta zamir:
 | ~~Is you tired?~~ | **Are you tired?** | *you* her zaman *are*. |
 | ~~Yes, I'm.~~ | **Yes, I am.** | Olumlu kısa cevapta kısaltma yok. |
 | ~~Yes, I am tired. Yes.~~ (her şeyi tekrar etmek) | **Yes, I am.** | Kısa cevap yeterli ve doğal. |
-| ~~Is Ali at home? Yes, Ali is.~~ | **Yes, he is.** | Cevapta zamir kullan. |
+| ~~Is Henry at home? Yes, Henry is.~~ | **Yes, he is.** | Cevapta zamir kullan. |
 | ~~She isn't no teacher.~~ | **She isn't a teacher.** | Tek olumsuzluk yeter. |
 
 :::tip[Konuşmada "You're a student?"]
@@ -175,17 +175,17 @@ address | /əˈdres/ | adres | Is this your address? | Bu senin adresin mi?
 Bir otel görevlisi rezervasyon bilgilerini teyit ediyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Rezervasyon teyidi" gizli aksan="en-US"
-Clerk: Hello, Sunset Hotel. Is that Mr Demir? | Merhaba, Sunset Hotel. Bay Demir mi?
-Murat: Yes, it is. | Evet, benim.
+Clerk: Hello, Sunset Hotel. Is that Mr Hill? | Merhaba, Sunset Hotel. Bay Hill mi?
+Scott: Yes, it is. | Evet, benim.
 Clerk: Great. Just a few questions. Are you two adults? | Harika. Sadece birkaç soru. İki yetişkin misiniz?
-Murat: No, we aren't. We're three. My son is with us. | Hayır. Üç kişiyiz. Oğlum da bizimle.
+Scott: No, we aren't. We're three. My son is with us. | Hayır. Üç kişiyiz. Oğlum da bizimle.
 Clerk: Oh, OK. Is he under twelve? | Ah, tamam. On iki yaşından küçük mü?
-Murat: Yes, he is. He's eight. | Evet. Sekiz yaşında.
-Clerk: And is your email murat dot demir at mail dot com? | E-postanız murat.demir@mail.com mu?
-Murat: Yes, that's right. | Evet, doğru.
+Scott: Yes, he is. He's eight. | Evet. Sekiz yaşında.
+Clerk: And is your email scott dot hill at mail dot com? | E-postanız scott.hill@mail.com mu?
+Scott: Yes, that's right. | Evet, doğru.
 Clerk: Perfect. Is the room for four nights? | Mükemmel. Oda dört gece için mi?
-Murat: No, it isn't. It's for five nights. | Hayır. Beş gece için.
-Clerk: Five nights. Thank you, Mr Demir. | Beş gece. Teşekkürler Bay Demir.
+Scott: No, it isn't. It's for five nights. | Hayır. Beş gece için.
+Clerk: Five nights. Thank you, Mr Hill. | Beş gece. Teşekkürler Bay Hill.
 ```
 
 **1.** Kaç kişi kalacak?
@@ -196,7 +196,7 @@ Clerk: Five nights. Thank you, Mr Demir. | Beş gece. Teşekkürler Bay Demir.
 
 > *No, we aren't. We're three. My son is with us.*
 
-**2.** Murat'ın oğlu kaç yaşında?
+**2.** Scott'un oğlu kaç yaşında?
 
 - [ ] On iki
 - [x] Sekiz
@@ -234,7 +234,7 @@ They're at home. → {{They aren't at home.|They're not at home.}}
 It's cheap. → {{It isn't cheap.|It's not cheap.}}
 We're ready. → {{We aren't ready.|We're not ready.}}
 You're late. → {{You aren't late.|You're not late.}}
-Ali is from Ankara. → {{Ali isn't from Ankara.|Ali's not from Ankara.}}
+Henry is from Leeds. → {{Henry isn't from Leeds.|Henry's not from Leeds.}}
 The shop is open. → {{The shop isn't open.|The shop's not open.}}
 ```
 
@@ -258,8 +258,8 @@ Are you a student? (✓) → {{Yes, I am.}}
 Is she married? (✗) → {{No, she isn't.|No, she's not.}}
 Is it cold today? (✓) → {{Yes, it is.}}
 Are they from Italy? (✗) → {{No, they aren't.|No, they're not.}}
-Is Mehmet at home? (✓) → {{Yes, he is.}}
-Are you and Ece sisters? (✓) → {{Yes, we are.}}
+Is Philip at home? (✓) → {{Yes, he is.}}
+Are you and Laura sisters? (✓) → {{Yes, we are.}}
 Am I late? (✗) → {{No, you aren't.|No, you're not.}}
 Is the bank open? (✗) → {{No, it isn't.|No, it's not.}}
 ```
@@ -271,7 +271,7 @@ I not hungry. → {{I'm not hungry.|I am not hungry.}}
 Is you OK? → {{Are you OK?}}
 Are you tired? Yes, I'm. → {{Yes, I am.}}
 I amn't ready. → {{I'm not ready.|I am not ready.}}
-Is Elif at work? Yes, Elif is. → {{Yes, she is.}}
+Is Helen at work? Yes, Helen is. → {{Yes, she is.}}
 She no is a nurse. → {{She isn't a nurse.|She's not a nurse.|She is not a nurse.}}
 ```
 
@@ -292,7 +292,7 @@ We {{aren't}} ready.
 Aç mısın? → {{Are you hungry?}}
 Ben öğretmen değilim. → {{I'm not a teacher.|I am not a teacher.}}
 Annen evde mi? → {{Is your mother at home?|Is your mom at home?|Is your mum at home?}}
-Onlar İzmirli değil. → {{They aren't from Izmir.|They're not from Izmir.|They are not from Izmir.}}
+Onlar San Diego'dan değil. → {{They aren't from San Diego.|They're not from San Diego.|They are not from San Diego.}}
 Bu koltuk boş mu? → {{Is this seat free?}}
 Hava soğuk değil. → {{It isn't cold.|It's not cold.|It is not cold.}}
 ```
@@ -303,7 +303,7 @@ Aşağıdaki soruları dinle. Her sorudan sonra durdur ve **kendin hakkında** k
 
 ```dinle baslik="Kendin için cevapla"
 Are you a student? | Öğrenci misin?
-Are you from Istanbul? | İstanbullu musun?
+Are you from Sydney? | Sydney'den misin?
 Are you married? | Evli misin?
 Are you tired today? | Bugün yorgun musun?
 Are you at home now? | Şu an evde misin?
@@ -318,7 +318,7 @@ Is English difficult? | İngilizce zor mu?
 <summary>Örnek cevaplar</summary>
 
 - *Are you a student?* → No, I'm not. I'm a nurse.
-- *Are you from Istanbul?* → No, I'm not. I'm from Samsun.
+- *Are you from Sydney?* → No, I'm not. I'm from Cardiff.
 - *Is your phone new?* → Yes, it is. It's very expensive!
 - *Are your parents teachers?* → No, they aren't. My mother is a doctor and my father is a driver.
 - *Is English difficult?* → No, it isn't. It's easy! (Ya da: *Yes, it is!*)
@@ -369,9 +369,9 @@ Is English difficult? | İngilizce zor mu?
 
 > Olumlu kısa cevapta kısaltma yok; *you* sorusuna *I* ile cevap.
 
-**6.** *Is Zeynep married?* — "Hayır" cevabı:
+**6.** *Is Rosie married?* — "Hayır" cevabı:
 
-- [ ] No, Zeynep isn't.
+- [ ] No, Rosie isn't.
 - [ ] No, she not.
 - [x] No, she isn't.
 
@@ -443,9 +443,9 @@ Is English difficult? | İngilizce zor mu?
 
 **15.** Hangisi doğru?
 
-- [ ] Ali and Can isn't here.
-- [x] Ali and Can aren't here.
-- [ ] Ali and Can not here.
+- [ ] Henry and Dan isn't here.
+- [x] Henry and Dan aren't here.
+- [ ] Henry and Dan not here.
 
 > İki kişi = *they* = *aren't*. (1.1 tekrarı)
 

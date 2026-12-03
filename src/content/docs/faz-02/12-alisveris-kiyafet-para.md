@@ -155,25 +155,25 @@ pair | /peə/ | çift | A pair of jeans. | Bir kot pantolon.
 
 ## Dinleme: mağazada
 
-Ece bir giyim mağazasında. **Metne bakmadan iki kez dinle.**
+Laura bir giyim mağazasında. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Giyim mağazası" gizli aksan="en-GB"
 Assistant: Hello. Can I help you? | Merhaba. Yardımcı olabilir miyim?
-Ece: Yes, please. I'm looking for a jumper. | Evet, lütfen. Bir kazak arıyorum.
+Laura: Yes, please. I'm looking for a jumper. | Evet, lütfen. Bir kazak arıyorum.
 Assistant: What about this one? It's very popular. | Buna ne dersiniz? Çok tutuluyor.
-Ece: It's nice. Have you got it in green? | Güzel. Yeşili var mı?
+Laura: It's nice. Have you got it in green? | Güzel. Yeşili var mı?
 Assistant: Yes, we have. What size are you? | Evet, var. Bedeniniz ne?
-Ece: I'm a small. Can I try it on? | Small. Deneyebilir miyim?
+Laura: I'm a small. Can I try it on? | Small. Deneyebilir miyim?
 Assistant: Of course. The changing rooms are over there. | Tabii. Deneme kabinleri şurada.
 Assistant: How is it? | Nasıl?
-Ece: Hmm, it's too small. Have you got a medium? | Hmm, çok küçük. Medium var mı?
+Laura: Hmm, it's too small. Have you got a medium? | Hmm, çok küçük. Medium var mı?
 Assistant: Here you are. | Buyurun.
-Ece: Yes, this one fits. How much is it? | Evet, bu oldu. Ne kadar?
+Laura: Yes, this one fits. How much is it? | Evet, bu oldu. Ne kadar?
 Assistant: It's thirty-five pounds, but it's in the sale today. Twenty percent off. So it's twenty-eight pounds. | 35 pound ama bugün indirimde. Yüzde yirmi indirim. Yani 28 pound.
-Ece: Great! I'll take it. | Harika! Alıyorum.
+Laura: Great! I'll take it. | Harika! Alıyorum.
 ```
 
-**1.** Ece ne arıyor?
+**1.** Laura ne arıyor?
 
 - [ ] Ceket
 - [x] Kazak
@@ -181,7 +181,7 @@ Ece: Great! I'll take it. | Harika! Alıyorum.
 
 > *I'm looking for a jumper.*
 
-**2.** Ece hangi rengi istiyor?
+**2.** Laura hangi rengi istiyor?
 
 - [x] Yeşil
 - [ ] Mavi
@@ -205,7 +205,7 @@ Ece: Great! I'll take it. | Harika! Alıyorum.
 
 > *It's thirty-five pounds.*
 
-**5.** Ece sonunda ne kadar ödüyor?
+**5.** Laura sonunda ne kadar ödüyor?
 
 - [x] £28
 - [ ] £35

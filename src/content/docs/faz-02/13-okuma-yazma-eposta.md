@@ -9,15 +9,15 @@ Faz 2'nin son öğretim dersi. Bu fazda öğrendiğin her şeyi (Present Simple,
 
 ## Okuma: Lena'dan bir e-posta
 
-Lena, Almanya'dan bir öğrenci. Bir dil değişimi sitesinde tanıştığı Türk arkadaşı Mert'e ilk e-postasını yazıyor. **Önce bir kez hızlıca oku** ve genel konuyu anla. Sonra soruları oku ve cevapları metinde ara.
+Lena, Almanya'dan bir öğrenci. Bir dil değişimi sitesinde tanıştığı Avustralyalı arkadaşı Nick'e ilk e-postasını yazıyor. **Önce bir kez hızlıca oku** ve genel konuyu anla. Sonra soruları oku ve cevapları metinde ara.
 
 > **From:** lena.weber@mail.com
-> **To:** mert.akin@mail.com
+> **To:** nick.adams@mail.com
 > **Subject:** Hello from Hamburg!
 >
-> Hi Mert,
+> Hi Nick,
 >
-> Thanks for your email! It's great to have a new friend in Turkey.
+> Thanks for your email! It's great to have a new friend in Australia.
 >
 > Let me tell you about me. I'm nineteen and I'm a student at Hamburg University. I study biology because I love animals and nature. I live in a small flat with my friend Mia. There are two bedrooms, a kitchen and a tiny bathroom, but there isn't a living room, so we usually sit in the kitchen.
 >
@@ -25,7 +25,7 @@ Lena, Almanya'dan bir öğrenci. Bir dil değişimi sitesinde tanıştığı Tü
 >
 > At the weekend, I often visit my parents. They live in a village near the sea. My dad's a fisherman, so we eat a lot of fish!
 >
-> What about you? What do you do every day? Do you live with your family or alone? Can you send me a photo of Istanbul?
+> What about you? What do you do every day? Do you live with your family or alone? Can you send me a photo of Sydney?
 >
 > Write soon!
 >
@@ -80,13 +80,13 @@ Lena, Almanya'dan bir öğrenci. Bir dil değişimi sitesinde tanıştığı Tü
 
 > *My dad's a fisherman, so we eat a lot of fish!*
 
-**7.** Lena, Mert'ten ne istiyor?
+**7.** Lena, Nick'ten ne istiyor?
 
 - [ ] Bir kitap
-- [x] İstanbul'un bir fotoğrafı
+- [x] Sydney'nin bir fotoğrafı
 - [ ] Telefon numarası
 
-> *Can you send me a photo of Istanbul?*
+> *Can you send me a photo of Sydney?*
 
 ## E-postanın yapısı
 
@@ -95,7 +95,7 @@ Lena'nın e-postası gündelik (arkadaşa) bir e-postadır. Gündelik ve resmî 
 | Bölüm | Gündelik (arkadaş) | Resmî (kurum, tanımadığın biri) |
 | --- | --- | --- |
 | **Konu** (*Subject*) | *Hello from Hamburg!* | *Question about English course* |
-| **Hitap** | *Hi Mert, / Hello Mert, / Dear Mert,* | *Dear Mr Akın, / Dear Sir or Madam,* |
+| **Hitap** | *Hi Nick, / Hello Nick, / Dear Nick,* | *Dear Mr Adams, / Dear Sir or Madam,* |
 | **Açılış** | *Thanks for your email! / Great to hear from you!* | *I am writing to ask about ...* |
 | **Gövde** | Kısaltmalar (*I'm, don't*), kısa paragraflar | Kısaltma yok (*I am, do not*) |
 | **Kapanış cümlesi** | *Write soon! / Speak soon!* | *I look forward to hearing from you.* |
@@ -105,7 +105,7 @@ Lena'nın e-postası gündelik (arkadaşa) bir e-postadır. Gündelik ve resmî 
 Resmî e-postayı 6.15'te ayrıntılı göreceğiz. Bu derste gündelik e-posta yazıyoruz.
 
 :::tip[Paragraf kur]
-Her paragraf **tek bir konu** hakkında olsun. Lena'nın e-postasında: (1) teşekkür, (2) kendisi ve evi, (3) günlük rutini, (4) hafta sonu ve ailesi, (5) Mert'e sorular. Paragraflar arasında bir boş satır bırak.
+Her paragraf **tek bir konu** hakkında olsun. Lena'nın e-postasında: (1) teşekkür, (2) kendisi ve evi, (3) günlük rutini, (4) hafta sonu ve ailesi, (5) Nick'e sorular. Paragraflar arasında bir boş satır bırak.
 :::
 
 ## Bağlaçlar: and, but, or, because, so
@@ -145,7 +145,7 @@ Olumsuz cümlede iki şeyi birleştirmek için **or** kullanılır (Türkçede *
 
 | Yanlış | Doğru | Neden? |
 | --- | --- | --- |
-| ~~Hello dear Mert,~~ | **Hi Mert,** / **Dear Mert,** | *Hello dear* İngilizcede tuhaf durur. |
+| ~~Hello dear Nick,~~ | **Hi Nick,** / **Dear Nick,** | *Hello dear* İngilizcede tuhaf durur. |
 | ~~Respects,~~ (Saygılarımla) | **Best wishes,** / **Kind regards,** | Kalıp kapanışlar. |
 | ~~Because I love animals.~~ (tek başına cümle) | **I study biology because I love animals.** | *because* cümlesi tek başına durmaz (yazıda). |
 | ~~I'm tired, because I work.~~ | **I'm tired because I work.** | *because*'dan önce virgül yok. |
@@ -223,11 +223,11 @@ Kind {{regards}}, Tom Clark (resmî)
 ### D. Gündelik mi, resmî mi?
 
 ```yaz baslik="gündelik ya da resmî"
-Hi Ali, → {{gündelik}}
+Hi Henry, → {{gündelik}}
 Dear Sir or Madam, → {{resmî|resmi}}
 Write soon! → {{gündelik}}
 I am writing to ask about the course. → {{resmî|resmi}}
-Love, Ayşe → {{gündelik}}
+Love, Alice → {{gündelik}}
 Yours sincerely, → {{resmî|resmi}}
 ```
 
@@ -241,7 +241,7 @@ I live alone so I don't have a flatmate because. → {{I live alone, so I don't 
 
 ### F. Yazma görevi: Lena'ya cevap yaz (80–100 kelime)
 
-Mert'in yerine geç ve Lena'ya cevap yaz. E-postanda:
+Nick'in yerine geç ve Lena'ya cevap yaz. E-postanda:
 
 - Lena'ya e-postası için teşekkür et.
 - Kendini tanıt: yaş, okul ya da iş, nerede yaşadığın.
@@ -261,7 +261,7 @@ Mert'in yerine geç ve Lena'ya cevap yaz. E-postanda:
 >
 > Thanks for your email! It's great to hear from you.
 >
-> I'm twenty and I'm a student at Istanbul University. I study engineering. I live with my parents and my sister in Kadıköy. Our flat isn't very big, but there's a balcony and we can see the sea!
+> I'm twenty and I'm a student at Sydney University. I study engineering. I live with my parents and my sister in Manly. Our flat isn't very big, but there's a balcony and we can see the sea!
 >
 > I usually get up at seven and I take the ferry to university. I love the ferry because there are always seagulls. I often study in the library, so I get home late. At the weekend, I play football or I meet my friends.
 >
@@ -270,7 +270,7 @@ Mert'in yerine geç ve Lena'ya cevap yaz. E-postanda:
 > Write soon!
 >
 > Best wishes,
-> Mert
+> Nick
 
 **Değerlendirme ölçütleri:**
 
@@ -330,9 +330,9 @@ Mert'in yerine geç ve Lena'ya cevap yaz. E-postanda:
 
 **6.** Arkadaşa e-postada en uygun hitap:
 
-- [x] Hi Can,
+- [x] Hi Dan,
 - [ ] Dear Sir,
-- [ ] To Can,
+- [ ] To Dan,
 
 > Gündelik hitap.
 
@@ -370,12 +370,12 @@ Mert'in yerine geç ve Lena'ya cevap yaz. E-postanda:
 
 > Hi Sophie,
 >
-> Thanks for your email! I'm in Antalya now because I've got a summer job in a hotel. I work in the restaurant from seven to three, so I'm free in the afternoon. I usually go to the beach or I sleep! The hotel is very big and there are three swimming pools, but staff can't use them. My room is small, but it's near the sea. I don't speak German, so the German guests often talk to my colleague Hans.
+> Thanks for your email! I'm in Miami now because I've got a summer job in a hotel. I work in the restaurant from seven to three, so I'm free in the afternoon. I usually go to the beach or I sleep! The hotel is very big and there are three swimming pools, but staff can't use them. My room is small, but it's near the sea. I don't speak German, so the German guests often talk to my colleague Hans.
 >
 > Write soon!
-> Deniz
+> Natalie
 
-**11.** Deniz neden Antalya'da?
+**11.** Natalie neden Miami'de?
 
 - [ ] Tatilde.
 - [x] Bir otelde yaz işi var.
@@ -383,7 +383,7 @@ Mert'in yerine geç ve Lena'ya cevap yaz. E-postanda:
 
 > *because I've got a summer job in a hotel.*
 
-**12.** Deniz öğleden sonraları neden boş?
+**12.** Natalie öğleden sonraları neden boş?
 
 - [x] İşi saat üçte bitiyor.
 - [ ] Öğleden sonra izinli.
@@ -391,7 +391,7 @@ Mert'in yerine geç ve Lena'ya cevap yaz. E-postanda:
 
 > *I work ... from seven to three, so I'm free in the afternoon.*
 
-**13.** Deniz öğleden sonraları genellikle ne yapar?
+**13.** Natalie öğleden sonraları genellikle ne yapar?
 
 - [ ] Havuza gider.
 - [x] Plaja gider ya da uyur.
@@ -408,9 +408,9 @@ Mert'in yerine geç ve Lena'ya cevap yaz. E-postanda:
 
 **15.** Alman misafirler neden Hans'la konuşur?
 
-- [x] Deniz Almanca konuşamıyor.
+- [x] Natalie Almanca konuşamıyor.
 - [ ] Hans resepsiyonda çalışıyor.
-- [ ] Deniz meşgul.
+- [ ] Natalie meşgul.
 
 > *I don't speak German, so the German guests often talk to my colleague Hans.*
 

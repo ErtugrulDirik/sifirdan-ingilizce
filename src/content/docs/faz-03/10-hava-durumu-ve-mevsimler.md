@@ -22,7 +22,7 @@ Türkçede *Yağmur yağıyor. Hava soğuk.* deriz. İngilizcede hava cümleleri
 
 Havayı sormanın standart yolu: ***What's the weather like?*** (Hava nasıl?) Buradaki *like* "sevmek" değil, "gibi" demektir: Hava neye benziyor?
 
-*What's the weather like in Antalya? It's hot and sunny.*
+*What's the weather like in Miami? It's hot and sunny.*
 *What was the weather like on your holiday? It was terrible. It rained every day.*
 
 *How's the weather?* de doğrudur ve daha gündeliktir.
@@ -41,7 +41,7 @@ Birçok hava kelimesinin isim, fiil ve sıfat biçimi var. Sıfat çoğu zaman *
 | fog (sis) | — | foggy | *It's foggy.* |
 | storm (fırtına) | — | stormy | *It's stormy.* |
 | ice (buz) | freeze | icy, freezing | *The roads are icy. It's freezing!* |
-| — | — | humid (nemli) | *It's very humid in Adana.* |
+| — | — | humid (nemli) | *It's very humid in Phoenix.* |
 
 :::caution[It's rain denmez]
 - ~~It's rain.~~ → **It's raining.** (şu an) ya da **It's rainy.** (yağmurlu bir gün)
@@ -86,7 +86,7 @@ ABD'de sıcaklık Fahrenheit ile verilir. Yaklaşık çeviri: **(F − 30) ÷ 2 
 
 | Present Continuous (şu an) | Present Simple (genel, iklim) |
 | --- | --- |
-| *Look, it's snowing!* | *It snows a lot in Erzurum.* |
+| *Look, it's snowing!* | *It snows a lot in Chicago.* |
 | *It's raining. Take an umbrella.* | *It rains a lot in London.* |
 | *The sun is shining.* | *The sun shines 300 days a year here.* |
 | *It's getting cold.* (soğuyor) | *It gets cold in November.* |
@@ -106,7 +106,7 @@ ABD'de sıcaklık Fahrenheit ile verilir. Yaklaşık çeviri: **(F − 30) ÷ 2 
 
 ```dinle baslik="Mevsimler ve iklim"
 In spring, it's warm and the flowers come out. | İlkbaharda hava ılık olur ve çiçekler açar.
-In summer, it's hot and dry in Turkey. | Türkiye'de yazın hava sıcak ve kurudur.
+In summer, it's hot and dry in Spain. | İspanya'da yazın hava sıcak ve kurudur.
 In autumn, the leaves fall and it gets windy. | Sonbaharda yapraklar düşer ve hava rüzgârlı olur.
 In winter, it snows in the east. | Kışın doğuda kar yağar.
 What's your favourite season? I love autumn. | En sevdiğin mevsim hangisi? Sonbaharı çok severim.
@@ -241,12 +241,12 @@ Tomorrow it's sunny again with highs in the low nineties. Great beach weather! |
 ### Rapor 3: Telefon uygulaması (sesli asistan)
 
 ```dinle baslik="Uygulama" gizli
-Here's the forecast for Istanbul. Right now it's twelve degrees and windy. | İstanbul için hava tahmini. Şu an on iki derece ve rüzgârlı.
+Here's the forecast for Sydney. Right now it's twelve degrees and windy. | Sydney için hava tahmini. Şu an on iki derece ve rüzgârlı.
 It's going to rain this afternoon, with a seventy percent chance of showers. | Bu öğleden sonra yağmur yağacak, yüzde yetmiş sağanak ihtimali.
 Tomorrow, expect sunshine and a high of eighteen degrees. | Yarın güneş ve en yüksek on sekiz derece bekleniyor.
 ```
 
-**5.** İstanbul'da şu an hava nasıl?
+**5.** Sydney'de şu an hava nasıl?
 
 - [ ] On iki derece ve güneşli
 - [x] On iki derece ve rüzgârlı
@@ -279,7 +279,7 @@ rain → {{rainy}}
 
 ```yaz baslik="Doğru biçim"
 Look outside! It {{'s snowing|is snowing}}. (snow)
-It {{snows}} a lot in Kars in winter. (snow)
+It {{snows}} a lot in Alaska in winter. (snow)
 Take your umbrella. It {{'s raining|is raining}}. (rain)
 It {{doesn't rain|does not rain}} much in the desert. (not rain)
 It {{'s getting|is getting}} dark. Let's go home. (get)
@@ -324,7 +324,7 @@ Bir yabancı arkadaşın şehrini ziyaret etmek istiyor ve hangi mevsimde gelmes
 <details>
 <summary>Model cevap</summary>
 
-> Izmir has a very nice climate. In summer it's hot and dry, often thirty-five degrees, and it doesn't rain at all. In winter it's mild and it rains quite a lot, but it never snows. Spring is lovely because it's warm and sunny, and the flowers are beautiful. Autumn is nice too, but it gets windy in November. I think the best time to visit is May or June because it isn't too hot. Today it's cloudy and about fifteen degrees.
+> San Diego has a very nice climate. In summer it's hot and dry, often thirty-five degrees, and it doesn't rain at all. In winter it's mild and it rains quite a lot, but it never snows. Spring is lovely because it's warm and sunny, and the flowers are beautiful. Autumn is nice too, but it gets windy in November. I think the best time to visit is May or June because it isn't too hot. Today it's cloudy and about fifteen degrees.
 
 </details>
 
@@ -348,7 +348,7 @@ Bir yabancı arkadaşın şehrini ziyaret etmek istiyor ve hangi mevsimde gelmes
 
 > Şu an.
 
-**3.** It ___ a lot in Rize.
+**3.** It ___ a lot in Seattle.
 
 - [x] rains
 - [ ] is raining

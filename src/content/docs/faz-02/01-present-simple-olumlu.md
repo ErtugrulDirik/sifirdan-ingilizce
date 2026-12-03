@@ -5,7 +5,7 @@ beceriler: [dilbilgisi, kelime, dinleme, telaffuz, sinav]
 sure: 55
 ---
 
-Faz 1'de her şeyi tek bir fiille söyledik: *to be*. *I'm a teacher. She's tired.* Ama "öğretmenlik yapıyorum", "İzmir'de yaşıyorum", "kahve severim" demek için **gerçek fiillere** ihtiyacımız var: *work, live, like*. Bu derste ilk fiil zamanını öğreniyoruz: **Present Simple** (Geniş Zaman).
+Faz 1'de her şeyi tek bir fiille söyledik: *to be*. *I'm a teacher. She's tired.* Ama "öğretmenlik yapıyorum", "San Diego'da yaşıyorum", "kahve severim" demek için **gerçek fiillere** ihtiyacımız var: *work, live, like*. Bu derste ilk fiil zamanını öğreniyoruz: **Present Simple** (Geniş Zaman).
 
 ## Kavram: ne zaman Present Simple?
 
@@ -14,13 +14,13 @@ Present Simple **her zaman, genellikle ya da düzenli olarak** doğru olan şeyl
 | Kullanım | Örnek | Türkçe |
 | --- | --- | --- |
 | **Alışkanlık, rutin** | I **drink** coffee every morning. | Her sabah kahve içerim. |
-| **Kalıcı durum** | She **lives** in Izmir. | İzmir'de yaşıyor. |
+| **Kalıcı durum** | She **lives** in San Diego. | San Diego'da yaşıyor. |
 | **Genel gerçek** | Water **boils** at 100 degrees. | Su 100 derecede kaynar. |
 | **Sevgi, düşünce** | I **like** cats. | Kedileri severim. |
 
 ```dinle baslik="Present Simple"
 I drink coffee every morning. | Her sabah kahve içerim.
-She lives in Izmir. | İzmir'de yaşıyor.
+She lives in San Diego. | San Diego'da yaşıyor.
 Water boils at 100 degrees. | Su 100 derecede kaynar.
 We work in a bank. | Bir bankada çalışıyoruz.
 They speak Spanish. | İspanyolca konuşurlar.
@@ -32,7 +32,7 @@ Present Simple'ın adı Türkçede genellikle **geniş zaman** diye çevrilir ve
 
 | Türkçe | İngilizce | Neden Present Simple? |
 | --- | --- | --- |
-| İzmir'de yaşı**yor**um. | I **live** in Izmir. | Kalıcı bir durum. |
+| San Diego'da yaşı**yor**um. | I **live** in San Diego. | Kalıcı bir durum. |
 | Bankada çalışı**yor**um. | I **work** in a bank. | Kalıcı iş. |
 | Seni sevi**yor**um. | I **love** you. | Duygu. |
 | Anlı**yor**um. | I **understand**. | Düşünce. |
@@ -111,7 +111,7 @@ Bu fazın **en önemli kuralı**. Faz 1'de her cümlede *am/is/are* kullandık; 
 | Yanlış | Doğru | Neden? |
 | --- | --- | --- |
 | ~~I am work in a bank.~~ | **I work** in a bank. | *work* zaten fiil. |
-| ~~She is live in Bursa.~~ | **She lives** in Bursa. | *live* fiil; *-s* ekle. |
+| ~~She is live in Bristol.~~ | **She lives** in Bristol. | *live* fiil; *-s* ekle. |
 | ~~They are like pizza.~~ | **They like** pizza. | *like* fiil. |
 | ~~I am a teacher.~~ ✓ | **I am a teacher.** | Burada başka fiil yok; *am* doğru. |
 
@@ -127,7 +127,7 @@ Kendine sor: Cümlede *work, live, like, go* gibi bir **eylem** var mı? Varsa *
 | ~~They works.~~ | **They work.** | *-s* sadece *he/she/it*. |
 | ~~She haves a car.~~ | **She has** a car. | Düzensiz: *has*. |
 | ~~He studys.~~ | **He studies.** | Sessiz + y → *-ies*. |
-| ~~I living in Ankara.~~ | **I live** in Ankara. | Kalıcı durum: Present Simple, *-ing* yok. |
+| ~~I living in Leeds.~~ | **I live** in Leeds. | Kalıcı durum: Present Simple, *-ing* yok. |
 | *does*'u "duz" okumak | /dʌz/ | Okunuş düzensiz. |
 
 ## Kelime: 40 günlük fiil
@@ -253,7 +253,7 @@ The shop {{opens}} at nine. (open)
 My father {{goes}} to work by car. (go)
 She {{has}} three cats. (have)
 You {{speak}} English very well. (speak)
-Elif {{does}} her homework after dinner. (do)
+Helen {{does}} her homework after dinner. (do)
 ```
 
 ### B. Yazım
@@ -298,7 +298,7 @@ They {{–|-}} live in Rome.
 ### E. Hatayı düzelt
 
 ```yaz baslik="Doğru cümleyi yaz"
-I am live in Konya. → {{I live in Konya.}}
+I am live in York. → {{I live in York.}}
 He work in a bank. → {{He works in a bank.}}
 She is like chocolate. → {{She likes chocolate.}}
 My sister haves a dog. → {{My sister has a dog.}}
@@ -309,7 +309,7 @@ He studys every day. → {{He studies every day.}}
 ### F. Türkçeden İngilizceye
 
 ```yaz baslik="Çevir"
-Ankara'da yaşıyorum. → {{I live in Ankara.}}
+Leeds'te yaşıyorum. → {{I live in Leeds.}}
 O (kadın) bir bankada çalışıyor. → {{She works in a bank.|She works at a bank.}}
 Babam her sabah gazete okur. → {{My father reads the newspaper every morning.|My father reads a newspaper every morning.|My dad reads the newspaper every morning.}}
 Kedileri severiz. → {{We like cats.|We love cats.}}
@@ -340,7 +340,7 @@ They {{live}} near the sea.
 
 > *she* → *-s*. *is work* yanlış.
 
-**2.** I ___ in Izmir.
+**2.** I ___ in San Diego.
 
 - [x] live
 - [ ] lives
@@ -372,7 +372,7 @@ They {{live}} near the sea.
 
 > Sessiz + y → *-ies*.
 
-**6.** Ali ___ two brothers.
+**6.** Henry ___ two brothers.
 
 - [ ] have
 - [ ] haves
@@ -412,11 +412,11 @@ They {{live}} near the sea.
 
 > Gerçekler Present Simple ile söylenir.
 
-**11.** "İzmir'de yaşıyorum." İngilizcesi:
+**11.** "San Diego'da yaşıyorum." İngilizcesi:
 
-- [ ] I am living in Izmir. (kalıcı durum için)
-- [x] I live in Izmir.
-- [ ] I am live in Izmir.
+- [ ] I am living in San Diego. (kalıcı durum için)
+- [x] I live in San Diego.
+- [ ] I am live in San Diego.
 
 > Kalıcı durum → Present Simple. Türkçe *-yor* seni yanıltmasın.
 

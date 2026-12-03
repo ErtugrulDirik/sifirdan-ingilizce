@@ -35,7 +35,7 @@ How old is your son? | Oğlun kaç yaşında?
 
 | Kelime | Anlam | Örnek soru | Örnek cevap |
 | --- | --- | --- | --- |
-| **What** | ne | What's your name? | It's Deniz. |
+| **What** | ne | What's your name? | It's Natalie. |
 | **Where** | nerede, nereye | Where's the bank? | It's on Main Street. |
 | **Who** | kim | Who's that man? | He's my boss. |
 | **When** | ne zaman | When is your birthday? | It's in May. |
@@ -45,10 +45,10 @@ How old is your son? | Oğlun kaç yaşında?
 | **How many** | kaç tane | How many students are there? | There are twelve. |
 | **How much** | ne kadar (fiyat) | How much is it? | It's ten pounds. |
 | **Which** | hangi(si) | Which bag is yours? | The black one. |
-| **Whose** | kimin | Whose is this? | It's Ali's. (1.7) |
+| **Whose** | kimin | Whose is this? | It's Henry's. (1.7) |
 
 ```dinle baslik="Soru kelimeleri"
-What's your name? It's Deniz. | Adın ne? Deniz.
+What's your name? It's Natalie. | Adın ne? Natalie.
 Where's the bank? It's on Main Street. | Banka nerede? Main Caddesi'nde.
 Who's that man? He's my boss. | Şu adam kim? Patronum.
 When is your birthday? It's in May. | Doğum günün ne zaman? Mayısta.
@@ -86,7 +86,7 @@ Which bag is yours? The black one. | Hangi çanta seninki? Siyah olan.
 1.2'de evet/hayır sorularında sesin **yükseldiğini** gördük ↗. Wh- sorularında ses son vurgulu kelimede **düşer** ↘. Türkçe konuşanlar her soruda sesi yükseltme eğilimindedir; bu İngilizcede soruyu şaşkınlık gibi gösterebilir.
 
 ```dinle baslik="İki ton"
-Are you from Ankara? | Ankaralı mısın? ↗ (yükselen)
+Are you from Leeds? | Leeds'ten misin? ↗ (yükselen)
 Where are you from? | Nerelisin? ↘ (düşen)
 Is she a teacher? | O öğretmen mi? ↗
 What's her job? | Mesleği ne? ↘
@@ -136,23 +136,23 @@ one | /wʌn/ | (olan), -ki | The red one. | Kırmızı olan.
 
 ## Dinleme: yeni iş arkadaşı
 
-Yeni işe başlayan Kerem, iş arkadaşı Jess ile konuşuyor. **Metne bakmadan dinle.**
+Yeni işe başlayan Owen, iş arkadaşı Jess ile konuşuyor. **Metne bakmadan dinle.**
 
 ```dinle baslik="İlk gün" gizli aksan="en-US"
 Jess: Hi! You're new here. What's your name? | Selam! Burada yenisin. Adın ne?
-Kerem: Kerem. I'm the new designer. | Kerem. Yeni tasarımcıyım.
-Jess: Nice to meet you, Kerem. Where are you from? | Memnun oldum Kerem. Nerelisin?
-Kerem: I'm from Turkey, from Eskisehir. | Türkiye'denim, Eskişehir'den.
+Owen: Owen. I'm the new designer. | Owen. Yeni tasarımcıyım.
+Jess: Nice to meet you, Owen. Where are you from? | Memnun oldum Owen. Nerelisin?
+Owen: I'm from England, from Oxford. | İngiltere'denim, Oxford'dan.
 Jess: Cool. Who's your manager? | Güzel. Yöneticin kim?
-Kerem: Mr Patel. Which office is his? | Bay Patel. Hangi ofis onunki?
+Owen: Mr Patel. Which office is his? | Bay Patel. Hangi ofis onunki?
 Jess: The office next to the kitchen. Why are you here so early? | Mutfağın yanındaki ofis. Neden bu kadar erken geldin?
-Kerem: Because it's my first day! I'm a bit nervous. | Çünkü ilk günüm! Biraz gerginim.
+Owen: Because it's my first day! I'm a bit nervous. | Çünkü ilk günüm! Biraz gerginim.
 Jess: Don't worry. How old are you, by the way? | Merak etme. Bu arada kaç yaşındasın?
-Kerem: Twenty-four. | Yirmi dört.
+Owen: Twenty-four. | Yirmi dört.
 Jess: Oh, the same as my brother! | Aa, kardeşimle aynı!
 ```
 
-**1.** Kerem'in mesleği ne?
+**1.** Owen'in mesleği ne?
 
 - [ ] Yönetici
 - [x] Tasarımcı
@@ -160,7 +160,7 @@ Jess: Oh, the same as my brother! | Aa, kardeşimle aynı!
 
 > *I'm the new designer.*
 
-**2.** Kerem'in yöneticisi kim?
+**2.** Owen'in yöneticisi kim?
 
 - [ ] Jess
 - [x] Bay Patel
@@ -176,7 +176,7 @@ Jess: Oh, the same as my brother! | Aa, kardeşimle aynı!
 
 > *The office next to the kitchen.*
 
-**4.** Kerem neden erken gelmiş?
+**4.** Owen neden erken gelmiş?
 
 - [ ] Otobüs erken geldi.
 - [x] İlk günü.
@@ -184,7 +184,7 @@ Jess: Oh, the same as my brother! | Aa, kardeşimle aynı!
 
 > *Because it's my first day!*
 
-**5.** Kerem kaç yaşında?
+**5.** Owen kaç yaşında?
 
 - [ ] 14
 - [x] 24
@@ -197,7 +197,7 @@ Jess: Oh, the same as my brother! | Aa, kardeşimle aynı!
 ### A. Doğru soru kelimesi
 
 ```yaz baslik="Soru kelimesini yaz"
-{{What}} is your name? — It's Can.
+{{What}} is your name? — It's Dan.
 {{Where}} is the station? — It's on Park Road.
 {{Who}} is that woman? — She's my aunt.
 {{When}} is the concert? — It's on Friday.
@@ -206,7 +206,7 @@ Jess: Oh, the same as my brother! | Aa, kardeşimle aynı!
 {{How old}} is your daughter? — She's six.
 {{How much}} is this jacket? — It's forty pounds.
 {{Which}} car is yours, the red or the white? — The white one.
-{{Whose}} phone is this? — It's Selin's.
+{{Whose}} phone is this? — It's Clara's.
 ```
 
 ### B. Sıralama: soruyu kur
@@ -240,8 +240,8 @@ How old are you? → {{f}}
 Kalın yazılmış bilgiyi soran soruyu yaz.
 
 ```yaz baslik="Soru yaz"
-My name is **Ayşe**. → {{What's your name?|What is your name?}}
-She's **from Bursa**. → {{Where is she from?|Where's she from?}}
+My name is **Alice**. → {{What's your name?|What is your name?}}
+She's **from Bristol**. → {{Where is she from?|Where's she from?}}
 The party is **on Saturday**. → {{When is the party?|When's the party?}}
 He's **my cousin**. → {{Who is he?|Who's he?}}
 It's **twelve dollars**. → {{How much is it?}}
@@ -392,7 +392,7 @@ Why are you here? | Neden buradasın?
 
 > Wh- soruları düşen tonla söylenir.
 
-**14.** *Are you from Ankara?* sorusunda ses sonda ...
+**14.** *Are you from Leeds?* sorusunda ses sonda ...
 
 - [x] yükselir.
 - [ ] düşer.

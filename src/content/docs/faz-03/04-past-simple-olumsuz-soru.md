@@ -88,7 +88,7 @@ Did it hurt? No, it didn't. | Acıdı mı? Hayır.
 | Who | **did** | you | **meet**? | Kiminle buluştun? |
 
 ```dinle baslik="Wh- soruları"
-Where did you go on holiday? We went to Kaş. | Tatile nereye gittiniz? Kaş'a gittik.
+Where did you go on holiday? We went to Malibu. | Tatile nereye gittiniz? Malibu'ya gittik.
 What did you do last night? I watched a film. | Dün gece ne yaptın? Film izledim.
 How did you get there? By car. | Oraya nasıl gittin? Arabayla.
 Why did she cry? Because she lost her bag. | Neden ağladı? Çünkü çantasını kaybetti.
@@ -152,7 +152,7 @@ Where were you born? Where did you grow up? | Nerede doğdun? Nerede büyüdün?
 
 ### when
 
-*when* ile geçmiş bir dönemi belirtebilirsin: *When I was a child, I lived in Sivas. I learned to swim when I was six.*
+*when* ile geçmiş bir dönemi belirtebilirsin: *When I was a child, I lived in Denver. I learned to swim when I was six.*
 
 ## Türkçe tuzakları
 
@@ -180,7 +180,7 @@ in the end | /ɪn ði ˈend/ | sonunda | In the end, we stayed at home. | Sonund
 # Fiiller
 pass | /pɑːs/ | geçmek (sınav) | Did you pass the exam? | Sınavı geçtin mi?
 fail | /feɪl/ | kalmak (sınav) | He failed his driving test. | Ehliyet sınavından kaldı.
-grow up | /ɡrəʊ ˈʌp/ | büyümek | I grew up in Mersin. | Mersin'de büyüdüm.
+grow up | /ɡrəʊ ˈʌp/ | büyümek | I grew up in Dublin. | Dublin'de büyüdüm.
 remember | /rɪˈmembə/ | hatırlamak | I didn't remember his name. | Adını hatırlamadım.
 invite | /ɪnˈvaɪt/ | davet etmek | Did they invite you? | Seni davet ettiler mi?
 notice | /ˈnəʊtɪs/ | fark etmek | I didn't notice. | Fark etmedim.
@@ -274,11 +274,11 @@ they / win the match? → {{Did they win the match?}}
 Kalın bilgiyi soran soruyu yaz.
 
 ```yaz baslik="Soru yaz"
-I went **to Kapadokya**. → {{Where did you go?}}
+I went **to Arizona**. → {{Where did you go?}}
 She left **at six**. → {{When did she leave?|What time did she leave?}}
 They bought **a new sofa**. → {{What did they buy?}}
 He went home **because he was tired**. → {{Why did he go home?}}
-We met **Elif** at the party. → {{Who did you meet at the party?|Who did you meet?}}
+We met **Helen** at the party. → {{Who did you meet at the party?|Who did you meet?}}
 It cost **fifty euros**. → {{How much did it cost?}}
 ```
 
@@ -298,7 +298,7 @@ He {{wasn't}} there. (olumsuz)
 ### E. ago
 
 ```yaz baslik="ago ile cevapla"
-Şimdi 2026. Ali 2016'da evlendi. → Ali got married {{ten years ago}}.
+Şimdi 2026. Henry 2016'da evlendi. → Henry got married {{ten years ago}}.
 Saat 10.00. Tren 9.30'da kalktı. → The train left {{thirty minutes ago|half an hour ago}}.
 Bugün cuma. Salı günü geldim. → I arrived {{three days ago}}.
 ```
@@ -453,16 +453,16 @@ What did you do last weekend? | Geçen hafta sonu ne yaptın?
 Şimdi dinle ve son beş soruyu cevapla.
 
 ```dinle baslik="Sınav dinlemesi" gizli aksan="en-US"
-Amy: Did you have a good weekend, Kerem? | Hafta sonun iyi geçti mi Kerem?
-Kerem: Not really. I wanted to go hiking, but it rained all weekend. | Pek değil. Doğa yürüyüşüne gitmek istedim ama bütün hafta sonu yağmur yağdı.
+Amy: Did you have a good weekend, Owen? | Hafta sonun iyi geçti mi Owen?
+Owen: Not really. I wanted to go hiking, but it rained all weekend. | Pek değil. Doğa yürüyüşüne gitmek istedim ama bütün hafta sonu yağmur yağdı.
 Amy: Oh no. So what did you do? | Eyvah. Peki ne yaptın?
-Kerem: I stayed at home and I cleaned the flat. Then my sister came on Sunday. | Evde kalıp daireyi temizledim. Sonra pazar günü kız kardeşim geldi.
+Owen: I stayed at home and I cleaned the flat. Then my sister came on Sunday. | Evde kalıp daireyi temizledim. Sonra pazar günü kız kardeşim geldi.
 Amy: Did you cook for her? | Ona yemek yaptın mı?
-Kerem: No, I didn't. We ordered pizza! What about you? | Hayır. Pizza sipariş ettik! Ya sen?
+Owen: No, I didn't. We ordered pizza! What about you? | Hayır. Pizza sipariş ettik! Ya sen?
 Amy: I went to my cousin's wedding. I didn't know many people, but I danced all night! | Kuzenimin düğününe gittim. Çok kişiyi tanımıyordum ama bütün gece dans ettim!
 ```
 
-**16.** Kerem hafta sonu ne yapmak istedi?
+**16.** Owen hafta sonu ne yapmak istedi?
 
 - [x] Doğa yürüyüşüne gitmek
 - [ ] Evi temizlemek
@@ -478,7 +478,7 @@ Amy: I went to my cousin's wedding. I didn't know many people, but I danced all 
 
 > *it rained all weekend.*
 
-**18.** Kerem kız kardeşine yemek yaptı mı?
+**18.** Owen kız kardeşine yemek yaptı mı?
 
 - [ ] Evet
 - [x] Hayır; pizza sipariş ettiler.
@@ -488,7 +488,7 @@ Amy: I went to my cousin's wedding. I didn't know many people, but I danced all 
 **19.** Amy nereye gitti?
 
 - [ ] Doğa yürüyüşüne
-- [ ] Kerem'in evine
+- [ ] Owen'in evine
 - [x] Kuzeninin düğününe
 
 > *I went to my cousin's wedding.*

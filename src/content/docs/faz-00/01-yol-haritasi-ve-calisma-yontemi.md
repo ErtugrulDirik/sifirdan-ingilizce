@@ -121,13 +121,13 @@ Dinleme alıştırmalarında metin **kapalı** gelir. Doğru yöntem şudur:
 
 ```dinle baslik="Kütüphanede" gizli
 Librarian: Good morning. Can I help you? | Günaydın. Yardımcı olabilir miyim?
-Deniz: Yes, please. I'm looking for an English dictionary. | Evet, lütfen. Bir İngilizce sözlük arıyorum.
+Natalie: Yes, please. I'm looking for an English dictionary. | Evet, lütfen. Bir İngilizce sözlük arıyorum.
 Librarian: They're on the second floor, next to the stairs. | İkinci kattalar, merdivenlerin yanında.
-Deniz: Thank you very much. | Çok teşekkür ederim.
+Natalie: Thank you very much. | Çok teşekkür ederim.
 Librarian: You're welcome. | Rica ederim.
 ```
 
-**Deniz ne arıyor?**
+**Natalie ne arıyor?**
 
 - [ ] Bir roman
 - [x] Bir İngilizce sözlük
@@ -244,7 +244,7 @@ difficult | /ˈdɪfɪkəlt/ | zor | English pronunciation is difficult. | İngil
 
 Bu sınav seni A1'den B2'ye kadar yoklar. Sorular kolaydan zora gider. **Bilmediğin soruda tahmin etme**; sonucu yanıltır. Bilmiyorsan aklına ilk gelen seçeneği değil, en alttaki **"Bilmiyorum"** seçeneğini işaretle.
 
-**1.** My name ___ Elif.
+**1.** My name ___ Helen.
 
 - [x] is
 - [ ] am
@@ -307,7 +307,7 @@ Bu sınav seni A1'den B2'ye kadar yoklar. Sorular kolaydan zora gider. **Bilmedi
 
 > *bread* sayılamaz; olumsuz cümlede *much*. (Faz 3)
 
-**8.** Istanbul is ___ than Ankara.
+**8.** Sydney is ___ than Leeds.
 
 - [ ] big
 - [ ] more big

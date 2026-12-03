@@ -55,7 +55,7 @@ mother-in-law. father-in-law. | kayınvalide, kayınpeder
 ```
 
 :::caution[parents ≠ akrabalar]
-*parents* sadece **anne ve baba** demektir. Türkçedeki "akrabalar" için **relatives** ya da **family** kullanılır. *My parents are in Izmir* = Annemle babam İzmir'de. *My relatives are in Izmir* = Akrabalarım İzmir'de.
+*parents* sadece **anne ve baba** demektir. Türkçedeki "akrabalar" için **relatives** ya da **family** kullanılır. *My parents are in San Diego* = Annemle babam San Diego'da. *My relatives are in San Diego* = Akrabalarım San Diego'da.
 :::
 
 ## Meslekler
@@ -117,7 +117,7 @@ Birçok meslek bir fiil ya da isme ek getirerek yapılır:
 
 ```kelime
 # Aile
-grandparents | /ˈɡrænpeərənts/ | büyükanne ve büyükbaba | My grandparents are in Rize. | Dedemle ninem Rize'de.
+grandparents | /ˈɡrænpeərənts/ | büyükanne ve büyükbaba | My grandparents are in Seattle. | Dedemle ninem Seattle'da.
 grandfather | /ˈɡrænfɑːðə/ | büyükbaba | My grandfather is eighty. | Dedem seksen yaşında.
 grandmother | /ˈɡrænmʌðə/ | büyükanne | My grandmother is a great cook. | Ninem harika bir aşçı.
 parents | /ˈpeərənts/ | anne-baba | Her parents are teachers. | Annesi ve babası öğretmen.
@@ -126,7 +126,7 @@ sister | /ˈsɪstə/ | kız kardeş | My younger sister is ten. | Küçük kız 
 son | /sʌn/ | oğul | Their son is a pilot. | Oğulları pilot.
 daughter | /ˈdɔːtə/ | kız evlat | Her daughter is a student. | Kızı öğrenci.
 uncle | /ˈʌŋkl/ | amca, dayı | My uncle is a farmer. | Amcam çiftçi.
-aunt | /ɑːnt/ | hala, teyze | My aunt is from Bursa. | Teyzem Bursalı.
+aunt | /ɑːnt/ | hala, teyze | My aunt is from Bristol. | Teyzem Bristol'dan.
 cousin | /ˈkʌzn/ | kuzen | My cousin is my best friend. | Kuzenim en iyi arkadaşım.
 nephew | /ˈnefjuː/ | erkek yeğen | My nephew is two. | Yeğenim iki yaşında.
 niece | /niːs/ | kız yeğen | My niece is very clever. | Yeğenim çok zeki.
@@ -157,22 +157,22 @@ company | /ˈkʌmpəni/ | şirket | I work for a big company. | Büyük bir şir
 
 ## Dinleme: aile fotoğrafı
 
-Merve, İngiliz arkadaşı Sophie'ye bir aile fotoğrafı gösteriyor. **Metne bakmadan iki kez dinle.**
+Fiona, İngiliz arkadaşı Sophie'ye bir aile fotoğrafı gösteriyor. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Aile fotoğrafı" gizli aksan="en-GB"
 Sophie: Is this your family? | Bu senin ailen mi?
-Merve: Yes, it is. This is my grandmother. She's eighty-five. | Evet. Bu ninem. Seksen beş yaşında.
+Fiona: Yes, it is. This is my grandmother. She's eighty-five. | Evet. Bu ninem. Seksen beş yaşında.
 Sophie: Wow. And who are these people? | Vay. Peki bu insanlar kim?
-Merve: These are my parents. My mother is a dentist and my father is an architect. | Bunlar annemle babam. Annem diş hekimi, babam mimar.
+Fiona: These are my parents. My mother is a dentist and my father is an architect. | Bunlar annemle babam. Annem diş hekimi, babam mimar.
 Sophie: And is this your brother? | Bu da kardeşin mi?
-Merve: No, he isn't. He's my cousin, Burak. He's my uncle's son. He's a pilot. | Hayır. Kuzenim Burak. Dayımın oğlu. Pilot.
+Fiona: No, he isn't. He's my cousin, Chris. He's my uncle's son. He's a pilot. | Hayır. Kuzenim Chris. Dayımın oğlu. Pilot.
 Sophie: Your uncle, your mother's brother? | Dayın, yani annenin erkek kardeşi mi?
-Merve: Yes. In Turkish, it's a special word, dayı. | Evet. Türkçede bunun için özel bir kelime var: dayı.
+Fiona: Yes. In English, it's just uncle. | Evet. İngilizcede sadece uncle deniyor.
 Sophie: Interesting! And who's the little girl? | İlginç! Peki küçük kız kim?
-Merve: That's my niece, Defne. She's my sister's daughter. She's four. | O yeğenim Defne. Ablamın kızı. Dört yaşında.
+Fiona: That's my niece, Isabel. She's my sister's daughter. She's four. | O yeğenim Isabel. Ablamın kızı. Dört yaşında.
 ```
 
-**1.** Merve'nin annesinin mesleği ne?
+**1.** Fiona'nın annesinin mesleği ne?
 
 - [ ] Mimar
 - [x] Diş hekimi
@@ -180,15 +180,15 @@ Merve: That's my niece, Defne. She's my sister's daughter. She's four. | O yeğe
 
 > *My mother is a dentist.*
 
-**2.** Burak kim?
+**2.** Chris kim?
 
-- [ ] Merve'nin ağabeyi
-- [x] Merve'nin kuzeni
-- [ ] Merve'nin amcası
+- [ ] Fiona'nın ağabeyi
+- [x] Fiona'nın kuzeni
+- [ ] Fiona'nın amcası
 
-> *He's my cousin, Burak. He's my uncle's son.*
+> *He's my cousin, Chris. He's my uncle's son.*
 
-**3.** Burak'ın babası Merve'nin nesi?
+**3.** Chris'in babası Fiona'nın nesi?
 
 - [ ] Amcası
 - [x] Dayısı
@@ -196,7 +196,7 @@ Merve: That's my niece, Defne. She's my sister's daughter. She's four. | O yeğe
 
 > *your mother's brother* = dayı.
 
-**4.** Defne kaç yaşında?
+**4.** Isabel kaç yaşında?
 
 - [ ] Beş
 - [x] Dört
@@ -204,11 +204,11 @@ Merve: That's my niece, Defne. She's my sister's daughter. She's four. | O yeğe
 
 > *She's four.*
 
-**5.** Defne kimin kızı?
+**5.** Isabel kimin kızı?
 
-- [x] Merve'nin kız kardeşinin
-- [ ] Merve'nin kuzeninin
-- [ ] Merve'nin
+- [x] Fiona'nın kız kardeşinin
+- [ ] Fiona'nın kuzeninin
+- [ ] Fiona'nın
 
 > *She's my sister's daughter.*
 
@@ -326,7 +326,7 @@ Ailenden 4–5 kişiyi 6–8 cümleyle tanıt: adları, yaşları, meslekleri, n
 <details>
 <summary>Model cevap</summary>
 
-> My name is Selin. This is my family. My father's name is Hakan. He's fifty and he's an electrician. My mother is Ayten. She's a teacher. My older brother, Emre, is a software developer. His wife is German. Her name is Julia. My grandparents are retired. They're in Trabzon. My favourite relative is my aunt Nur, my father's sister. She's a hairdresser and she's very funny.
+> My name is Clara. This is my family. My father's name is Colin. He's fifty and he's an electrician. My mother is Ann. She's a teacher. My older brother, Harry, is a software developer. His wife is German. Her name is Julia. My grandparents are retired. They're in Boston. My favourite relative is my aunt Jane, my father's sister. She's a hairdresser and she's very funny.
 
 Kontrol listesi:
 

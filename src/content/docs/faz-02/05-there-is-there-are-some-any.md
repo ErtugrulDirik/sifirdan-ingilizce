@@ -95,7 +95,7 @@ Bir şey ikram ederken ya da rica ederken soruda da *some* kullanılır, çünk�
 
 **a lot of** = çok, bir sürü. Olumlu cümlede, hem çoğul hem sayılamayan isimlerle:
 
-- *There are **a lot of** cars in Istanbul.* (İstanbul'da çok araba var.)
+- *There are **a lot of** cars in Sydney.* (Sydney'de çok araba var.)
 - *There's **a lot of** traffic.* (Çok trafik var.)
 
 ## Türkçe tuzakları
@@ -148,15 +148,15 @@ near | /nɪə/ | yakın, yakınında | Is there a bank near here? | Buralarda ba
 
 ## Dinleme: emlakçıda
 
-Ece ve Mark kiralık daire arıyor; emlakçıyla bir mahalleyi konuşuyorlar. **Metne bakmadan iki kez dinle.**
+Laura ve Mark kiralık daire arıyor; emlakçıyla bir mahalleyi konuşuyorlar. **Metne bakmadan iki kez dinle.**
 
 ```dinle baslik="Emlakçıda" gizli aksan="en-GB"
 Agent: So, this flat is in Green Hill. It's a lovely neighbourhood. | Bu daire Green Hill'de. Çok güzel bir mahalle.
-Ece: Is there a supermarket near the flat? | Dairenin yakınında süpermarket var mı?
+Laura: Is there a supermarket near the flat? | Dairenin yakınında süpermarket var mı?
 Agent: Yes, there is. There's a big supermarket on the next street. | Evet, var. Bir sonraki sokakta büyük bir süpermarket var.
 Mark: What about schools? We have a daughter. She's seven. | Okullar nasıl? Bir kızımız var. Yedi yaşında.
 Agent: There are two primary schools. One is very near, only five minutes on foot. | İki ilkokul var. Biri çok yakın, yürüyerek sadece beş dakika.
-Ece: Great. Is there a park? | Harika. Park var mı?
+Laura: Great. Is there a park? | Harika. Park var mı?
 Agent: There isn't a park, I'm afraid. But there's a big garden behind the building. | Maalesef park yok. Ama binanın arkasında büyük bir bahçe var.
 Mark: And are there any good restaurants? | Peki iyi restoranlar var mı?
 Agent: Oh yes, there are a lot of restaurants and cafés in the square. | Ah evet, meydanda bir sürü restoran ve kafe var.
@@ -273,7 +273,7 @@ Mahalleni 6–8 cümleyle anlat: neler var, neler yok, nasıl bir yer. *there is
 <details>
 <summary>Model cevap</summary>
 
-> I live in Karşıyaka, in Izmir. It's a nice neighbourhood. There's a long promenade by the sea and there are a lot of cafés. There's a big market on Tuesdays. There are some good schools and there's a hospital near my house. There isn't a cinema, but there's one in the shopping centre. There's a lot of traffic in the evening, but it's a safe place.
+> I live in La Jolla, in San Diego. It's a nice neighbourhood. There's a long promenade by the sea and there are a lot of cafés. There's a big market on Tuesdays. There are some good schools and there's a hospital near my house. There isn't a cinema, but there's one in the shopping centre. There's a lot of traffic in the evening, but it's a safe place.
 
 </details>
 

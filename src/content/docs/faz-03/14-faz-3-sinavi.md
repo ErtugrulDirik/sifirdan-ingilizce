@@ -21,25 +21,25 @@ Faz 3'ün sonuna geldin. Bu sınav fazın bütün derslerini (3.1–3.13) yoklar
 Bir otelde resepsiyonist iş görüşmesi yapılıyor. İki kez dinle, sonra 1–6. soruları cevapla.
 
 ```dinle baslik="İş görüşmesi" gizli aksan="en-GB"
-Manager: So, Ms Arslan, tell me a little about yourself. | Evet Arslan Hanım, biraz kendinizden bahsedin.
-Defne: Well, I was born in Izmir, but I grew up in Antalya because my father worked in a hotel there. | Şey, İzmir'de doğdum ama Antalya'da büyüdüm çünkü babam orada bir otelde çalışıyordu.
+Manager: So, Ms Morgan, tell me a little about yourself. | Evet Bayan Morgan, biraz kendinizden bahsedin.
+Isabel: Well, I was born in San Diego, but I grew up in Miami because my father worked in a hotel there. | Şey, San Diego'da doğdum ama Miami'de büyüdüm çünkü babam orada bir otelde çalışıyordu.
 Manager: I see. And where did you study? | Anlıyorum. Nerede okudunuz?
-Defne: I studied tourism at Akdeniz University. I graduated four years ago. | Akdeniz Üniversitesi'nde turizm okudum. Dört yıl önce mezun oldum.
+Isabel: I studied tourism at Plymouth University. I graduated four years ago. | Plymouth Üniversitesi'nde turizm okudum. Dört yıl önce mezun oldum.
 Manager: What did you do after university? | Üniversiteden sonra ne yaptınız?
-Defne: I moved to London for a year. I worked in a café and I took English classes in the evenings. | Bir yıllığına Londra'ya taşındım. Bir kafede çalıştım ve akşamları İngilizce kursuna gittim.
+Isabel: I moved to London for a year. I worked in a café and I took English classes in the evenings. | Bir yıllığına Londra'ya taşındım. Bir kafede çalıştım ve akşamları İngilizce kursuna gittim.
 Manager: Did you enjoy it? | Hoşunuza gitti mi?
-Defne: Yes, I did, but London was very expensive! Then I came back and I started work at a small hotel in Kaş. | Evet ama Londra çok pahalıydı! Sonra geri döndüm ve Kaş'ta küçük bir otelde işe başladım.
+Isabel: Yes, I did, but London was very expensive! Then I came back and I started work at a small hotel in Malibu. | Evet ama Londra çok pahalıydı! Sonra geri döndüm ve Malibu'da küçük bir otelde işe başladım.
 Manager: And what are you doing at the moment? | Peki şu anda ne yapıyorsunuz?
-Defne: I'm still working there, but I'm looking for a job in a bigger hotel. And I'm learning German online. | Hâlâ orada çalışıyorum ama daha büyük bir otelde iş arıyorum. Bir de internetten Almanca öğreniyorum.
+Isabel: I'm still working there, but I'm looking for a job in a bigger hotel. And I'm learning German online. | Hâlâ orada çalışıyorum ama daha büyük bir otelde iş arıyorum. Bir de internetten Almanca öğreniyorum.
 ```
 
-**1.** Defne nerede büyüdü?
+**1.** Isabel nerede büyüdü?
 
-- [ ] İzmir'de
-- [x] Antalya'da
+- [ ] San Diego'da
+- [x] Miami'de
 - [ ] Londra'da
 
-> *I grew up in Antalya.* (3.12)
+> *I grew up in Miami.* (3.12)
 
 **2.** Neden orada büyüdü?
 
@@ -73,10 +73,10 @@ Defne: I'm still working there, but I'm looking for a job in a bigger hotel. And
 
 > *London was very expensive!* (3.1)
 
-**6.** Defne şu anda ne yapıyor? (iki şey)
+**6.** Isabel şu anda ne yapıyor? (iki şey)
 
 - [ ] Londra'da çalışıyor ve Almanca öğreniyor.
-- [x] Kaş'taki otelde çalışıyor, iş arıyor ve Almanca öğreniyor.
+- [x] Malibu'daki otelde çalışıyor, iş arıyor ve Almanca öğreniyor.
 - [ ] Büyük bir otelde çalışıyor.
 
 > *I'm still working there, but I'm looking for a job ... I'm learning German online.* (3.6)
@@ -327,9 +327,9 @@ Metni oku, sonra 35–42. soruları cevapla.
 >
 > In the end, we had a wonderful holiday. Now, whenever we book a hotel, we always read the reviews first!
 >
-> Posted by Gül, 12 September
+> Posted by Bella, 12 September
 
-**35.** Gül ve kocası oteli nasıl buldu?
+**35.** Bella ve kocası oteli nasıl buldu?
 
 - [ ] Bir arkadaşları önerdi.
 - [x] İnternetten ayırttılar.
@@ -385,7 +385,7 @@ Metni oku, sonra 35–42. soruları cevapla.
 
 > *a huge breakfast with eggs from her own chickens*
 
-**42.** Gül bu tatilden ne öğrendi?
+**42.** Bella bu tatilden ne öğrendi?
 
 - [ ] Yunanistan'a bir daha gitmemeyi
 - [ ] Sadece büyük otellerde kalmayı
