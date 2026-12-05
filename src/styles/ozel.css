@@ -853,3 +853,10 @@
 .sl-markdown-content .yapi-basla:hover {
 	text-decoration: underline;
 }
+
+/* Kelime tablosunun altındaki "Anki'ye aktar" bağlantısı (bkz. ingilizce-bloklar.mjs, kelime-listesi.mdx) */
+.sl-markdown-content .kelime-anki {
+	margin-top: 0.4rem;
+	font-size: var(--sl-text-sm);
+	text-align: right;
+}

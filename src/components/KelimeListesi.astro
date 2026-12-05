@@ -1,0 +1,404 @@
+---
+// Bütün derslerdeki kelimelerin aranabilir listesi ve Anki / CSV çıktısı.
+// Veri derleme sırasında src/kelimeler.mjs ile toplanır ve /kelimeler.json olarak yayımlanır;
+// bu bileşen dosyayı tarayıcıda yükler, süzer ve indirilebilir dosya üretir.
+import { FAZLAR } from '../fazlar.mjs';
+import { BASE } from '../site.mjs';
+import { kelimeleriTopla } from '../kelimeler.mjs';
+
+const { kelimeler, dersler } = kelimeleriTopla();
+const fazlar = [...new Set(dersler.map((d) => d.f))].sort((a, b) => a - b);
+const tekil = new Set(kelimeler.map((k) => k.k.toLowerCase())).size;
+---
+
+<div class="kl" data-kaynak={`${BASE}/kelimeler.json`}>
+	<p class="kl-sayac">
+		<strong>{tekil.toLocaleString('tr-TR')}</strong> farklı kelime ve kalıp ·
+		<strong>{kelimeler.length.toLocaleString('tr-TR')}</strong> kayıt ·
+		<strong>{dersler.length}</strong> ders · <strong>{fazlar.length}</strong> faz
+	</p>
+
+	<fieldset class="kl-kutu">
+		<legend>Süz</legend>
+		<div class="kl-satir">
+			<label>
+				Fazdan
+				<select class="kl-faz-bas">
+					{fazlar.map((f) => <option value={f}>Faz {f} ({FAZLAR[f]?.seviye})</option>)}
+				</select>
+			</label>
+			<label>
+				Faza
+				<select class="kl-faz-son">
+					{fazlar.map((f, i) => <option value={f} selected={i === fazlar.length - 1}>Faz {f} ({FAZLAR[f]?.seviye})</option>)}
+				</select>
+			</label>
+			<label>
+				Ders
+				<select class="kl-ders" disabled>
+					<option value="">Bütün dersler</option>
+				</select>
+			</label>
+		</div>
+		<div class="kl-satir">
+			<label class="kl-genis">
+				Ara
+				<input type="search" class="kl-ara" placeholder="İngilizce kelime ya da Türkçe anlam" autocomplete="off" />
+			</label>
+			<label class="kl-onay">
+				<input type="checkbox" class="kl-tekil" checked />
+				Tekrarları birleştir (ilk geçtiği ders)
+			</label>
+		</div>
+	</fieldset>
+
+	<fieldset class="kl-kutu">
+		<legend>Anki'ye aktar</legend>
+		<div class="kl-satir">
+			<label>
+				Kart yönü
+				<select class="kl-yon">
+					<option value="en">İngilizce → Türkçe</option>
+					<option value="tr">Türkçe → İngilizce</option>
+					<option value="iki">İki yönlü (iki kart)</option>
+				</select>
+			</label>
+			<label class="kl-genis">
+				Deste adı
+				<input type="text" class="kl-deste" value="0'dan İngilizce" />
+			</label>
+		</div>
+		<div class="kl-satir">
+			<label class="kl-onay"><input type="checkbox" class="kl-okunus" checked /> Okunuşu (IPA) ekle</label>
+			<label class="kl-onay"><input type="checkbox" class="kl-ornek" checked /> Örnek cümleyi ekle</label>
+			<label class="kl-onay"><input type="checkbox" class="kl-etiket" checked /> Faz ve ders etiketi ekle</label>
+			<label class="kl-onay"><input type="checkbox" class="kl-altdeste" /> Her faz ayrı alt deste</label>
+		</div>
+		<div class="kl-satir">
+			<button type="button" class="kl-anki-indir">⬇ Anki dosyasını indir (.txt)</button>
+			<button type="button" class="kl-csv-indir">⬇ CSV indir (Excel, Quizlet)</button>
+			<span class="kl-durum" aria-live="polite"></span>
+		</div>
+	</fieldset>
+
+	<div class="kl-tablo-kutu">
+		<table class="kl-tablo">
+			<thead>
+				<tr><th scope="col">Kelime</th><th scope="col">Okunuş</th><th scope="col">Anlam</th><th scope="col">Örnek</th><th scope="col">Ders</th></tr>
+			</thead>
+			<tbody><tr><td colspan="5">Kelimeler yükleniyor…</td></tr></tbody>
+		</table>
+	</div>
+	<button type="button" class="kl-daha" hidden>Daha fazla göster</button>
+</div>
+
+<script>
+	type Kelime = { k: string; o: string; a: string; e: string; t: string; g: string; f: number; d: string; b: string; s: string; u: string };
+	type Ders = { f: number; d: string; b: string; s: string; u: string; n: number };
+
+	const kok = document.querySelector<HTMLElement>('.kl');
+	if (kok) baslat(kok);
+
+	async function baslat(kok: HTMLElement) {
+		const $ = <T extends Element>(s: string) => kok.querySelector<T>(s)!;
+		const fazBas = $<HTMLSelectElement>('.kl-faz-bas');
+		const fazSon = $<HTMLSelectElement>('.kl-faz-son');
+		const dersSec = $<HTMLSelectElement>('.kl-ders');
+		const ara = $<HTMLInputElement>('.kl-ara');
+		const tekilKutu = $<HTMLInputElement>('.kl-tekil');
+		const govde = $<HTMLTableSectionElement>('.kl-tablo tbody');
+		const daha = $<HTMLButtonElement>('.kl-daha');
+		const durum = $<HTMLSpanElement>('.kl-durum');
+
+		const veri: { kelimeler: Kelime[]; dersler: Ders[] } = await fetch(kok.dataset.kaynak!).then((c) => c.json());
+
+		// Adres çubuğundan ön seçim: ?faz=7 ya da ?ders=faz-07/03-...
+		const parametre = new URLSearchParams(location.search);
+		const istenenDers = parametre.get('ders');
+		const istenenFaz = parametre.get('faz') ?? (istenenDers ? String(Number(istenenDers.slice(4, 6))) : null);
+		if (istenenFaz !== null) fazBas.value = fazSon.value = istenenFaz;
+
+		let gosterilen = 200;
+		let sonuc: Kelime[] = [];
+
+		function dersleriDoldur() {
+			const ayni = fazBas.value === fazSon.value;
+			dersSec.disabled = !ayni;
+			const onceki = dersSec.value;
+			dersSec.innerHTML = '<option value="">Bütün dersler</option>';
+			if (!ayni) return;
+			for (const d of veri.dersler.filter((d) => d.f === Number(fazBas.value))) {
+				const o = new Option(`${d.b} (${d.n})`, d.s);
+				dersSec.add(o);
+			}
+			dersSec.value = [...dersSec.options].some((o) => o.value === onceki) ? onceki : '';
+		}
+
+		const kucuk = (s: string) => s.toLocaleLowerCase('tr-TR');
+
+		function suz() {
+			let bas = Number(fazBas.value);
+			let son = Number(fazSon.value);
+			if (bas > son) [bas, son] = [son, bas];
+			const ders = dersSec.disabled ? '' : dersSec.value;
+			const aranan = kucuk(ara.value.trim());
+			let liste = veri.kelimeler.filter(
+				(k) =>
+					k.f >= bas &&
+					k.f <= son &&
+					(!ders || k.s === ders) &&
+					(!aranan || kucuk(k.k).includes(aranan) || kucuk(k.a).includes(aranan)),
+			);
+			if (tekilKutu.checked) {
+				const gorulen = new Set<string>();
+				liste = liste.filter((k) => {
+					const anahtar = k.k.toLowerCase();
+					if (gorulen.has(anahtar)) return false;
+					gorulen.add(anahtar);
+					return true;
+				});
+			}
+			sonuc = liste;
+			gosterilen = 200;
+			ciz();
+		}
+
+		const kacis = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+		const hoparlor =
+			'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+		const ses = (metin: string) =>
+			metin ? `<button type="button" class="seslendir" data-metin="${kacis(metin)}" aria-label="Dinle: ${kacis(metin)}" title="Dinle">${hoparlor}</button>` : '';
+
+		function ciz() {
+			if (!sonuc.length) {
+				govde.innerHTML = '<tr><td colspan="5">Bu süzgece uyan kelime yok.</td></tr>';
+				daha.hidden = true;
+			} else {
+				govde.innerHTML = sonuc
+					.slice(0, gosterilen)
+					.map(
+						(k) => `<tr>
+	<td class="kl-soz"><span lang="en">${kacis(k.k)}</span> ${ses(k.k)}</td>
+	<td class="kl-okunus">${kacis(k.o)}</td>
+	<td>${kacis(k.a)}</td>
+	<td class="kl-ornek">${k.e ? `<span lang="en">${kacis(k.e)}</span> ${ses(k.e)}` : ''}${k.t ? `<small>${kacis(k.t)}</small>` : ''}</td>
+	<td class="kl-ders-hucre"><a href="${k.u}" title="${kacis(k.b)}">${kacis(k.d || k.b)}</a></td>
+</tr>`,
+					)
+					.join('');
+				daha.hidden = sonuc.length <= gosterilen;
+				daha.textContent = `Daha fazla göster (${(sonuc.length - gosterilen).toLocaleString('tr-TR')} kaldı)`;
+			}
+			durum.textContent = `${sonuc.length.toLocaleString('tr-TR')} kelime seçili.`;
+		}
+
+		// ── Dosya üretme ──────────────────────────────────────────────────────
+		const ayar = () => ({
+			yon: $<HTMLSelectElement>('.kl-yon').value,
+			okunus: $<HTMLInputElement>('.kl-okunus').checked,
+			ornek: $<HTMLInputElement>('.kl-ornek').checked,
+			etiket: $<HTMLInputElement>('.kl-etiket').checked,
+			altdeste: $<HTMLInputElement>('.kl-altdeste').checked,
+			deste: $<HTMLInputElement>('.kl-deste').value.trim() || "0'dan İngilizce",
+		});
+
+		// Anki alanı: sekme ve satır sonu olmamalı; HTML açık olduğu için özel karakterler kaçırılır.
+		const alan = (s: string) => kacis(s.replace(/[\t\r\n]+/g, ' '));
+
+		function dosyaAdi(uzanti: string) {
+			let bas = Number(fazBas.value);
+			let son = Number(fazSon.value);
+			if (bas > son) [bas, son] = [son, bas];
+			const iki = (n: number) => String(n).padStart(2, '0');
+			const ders = !dersSec.disabled && dersSec.value ? '-' + dersSec.value.split('/')[1].slice(0, 2) : '';
+			const faz = bas === son ? `faz-${iki(bas)}${ders}` : `faz-${iki(bas)}-${iki(son)}`;
+			return `ingilizce-kelimeler-${faz}.${uzanti}`;
+		}
+
+		function indir(icerik: string, ad: string, tur: string) {
+			const blob = new Blob([icerik], { type: tur });
+			const a = document.createElement('a');
+			a.href = URL.createObjectURL(blob);
+			a.download = ad;
+			document.body.append(a);
+			a.click();
+			a.remove();
+			setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+		}
+
+		function ankiOlustur() {
+			const s = ayar();
+			const satirlar = [
+				'#separator:tab',
+				'#html:true',
+				s.etiket ? '#tags column:3' : '',
+				s.altdeste ? '#deck column:4' : `#deck:${s.deste.replace(/[\t\r\n]/g, ' ')}`,
+			].filter(Boolean);
+			for (const k of sonuc) {
+				const ingilizce =
+					`<b>${alan(k.k)}</b>` + (s.okunus && k.o ? `<br><span style="color:#888">${alan(k.o)}</span>` : '');
+				const turkce = alan(k.a);
+				const ornekEn = s.ornek && k.e ? `<br><br><i>${alan(k.e)}</i>` : '';
+				const ornekTr = s.ornek && k.t ? `<br><span style="color:#888">${alan(k.t)}</span>` : '';
+				const kartlar: [string, string][] = [];
+				if (s.yon !== 'tr') kartlar.push([ingilizce, turkce + ornekEn + ornekTr]);
+				if (s.yon !== 'en') kartlar.push([turkce, ingilizce + ornekEn + ornekTr]);
+				const etiket = `0dan-ingilizce faz${String(k.f).padStart(2, '0')}` + (k.d ? ` ders_${k.d}` : '');
+				const deste = `${s.deste}::Faz ${String(k.f).padStart(2, '0')}`;
+				for (const [on, arka] of kartlar) {
+					const alanlar = [on, arka];
+					if (s.etiket) alanlar.push(etiket);
+					else if (s.altdeste) alanlar.push('');
+					if (s.altdeste) alanlar.push(alan(deste));
+					satirlar.push(alanlar.join('\t'));
+				}
+			}
+			return satirlar.join('\n') + '\n';
+		}
+
+		function csvOlustur() {
+			const tirnak = (v: string | number) => `"${String(v).replace(/"/g, '""')}"`;
+			const baslik = ['Kelime', 'Okunuş', 'Anlam', 'Örnek', 'Örneğin Türkçesi', 'Faz', 'Ders', 'Ders başlığı'];
+			const satirlar = [baslik.map(tirnak).join(',')];
+			for (const k of sonuc) satirlar.push([k.k, k.o, k.a, k.e, k.t, k.f, k.d, k.b].map(tirnak).join(','));
+			return '﻿' + satirlar.join('\r\n') + '\r\n';
+		}
+
+		$('.kl-anki-indir').addEventListener('click', () => {
+			if (!sonuc.length) return void (durum.textContent = 'İndirilecek kelime yok.');
+			indir(ankiOlustur(), dosyaAdi('txt'), 'text/plain;charset=utf-8');
+			const kart = sonuc.length * (ayar().yon === 'iki' ? 2 : 1);
+			durum.textContent = `${kart.toLocaleString('tr-TR')} kartlık dosya indirildi.`;
+		});
+		$('.kl-csv-indir').addEventListener('click', () => {
+			if (!sonuc.length) return void (durum.textContent = 'İndirilecek kelime yok.');
+			indir(csvOlustur(), dosyaAdi('csv'), 'text/csv;charset=utf-8');
+			durum.textContent = `${sonuc.length.toLocaleString('tr-TR')} kelimelik CSV indirildi.`;
+		});
+
+		daha.addEventListener('click', () => {
+			gosterilen += 300;
+			ciz();
+		});
+		fazBas.addEventListener('change', () => (dersleriDoldur(), suz()));
+		fazSon.addEventListener('change', () => (dersleriDoldur(), suz()));
+		dersSec.addEventListener('change', suz);
+		tekilKutu.addEventListener('change', suz);
+		let bekle: number | undefined;
+		ara.addEventListener('input', () => {
+			clearTimeout(bekle);
+			bekle = window.setTimeout(suz, 150);
+		});
+
+		dersleriDoldur();
+		if (istenenDers) dersSec.value = istenenDers;
+		suz();
+	}
+</script>
+
+<style is:global>
+	.kl-sayac {
+		font-size: var(--sl-text-sm);
+	}
+	.kl-kutu {
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.5rem;
+		padding: 0.75rem 1rem 1rem;
+		margin-block: 1rem;
+	}
+	.kl-kutu legend {
+		font-weight: 600;
+		padding-inline: 0.4rem;
+	}
+	.kl-satir {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.6rem 1.2rem;
+		align-items: end;
+		margin-top: 0.6rem;
+	}
+	.kl-satir label {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+		font-size: var(--sl-text-sm);
+	}
+	.kl-satir label.kl-genis {
+		flex: 1 1 14rem;
+	}
+	.kl-satir label.kl-onay {
+		flex-direction: row;
+		align-items: center;
+		gap: 0.4rem;
+	}
+	.kl select,
+	.kl input[type='search'],
+	.kl input[type='text'] {
+		font: inherit;
+		padding: 0.35rem 0.5rem;
+		border: 1px solid var(--sl-color-gray-4);
+		border-radius: 0.35rem;
+		background: var(--sl-color-black);
+		color: var(--sl-color-white);
+		min-width: 9rem;
+	}
+	.kl-anki-indir,
+	.kl-csv-indir,
+	.kl-daha {
+		font: inherit;
+		font-size: var(--sl-text-sm);
+		padding: 0.45rem 0.9rem;
+		border-radius: 0.35rem;
+		border: 1px solid var(--sl-color-accent);
+		background: var(--sl-color-accent);
+		color: var(--sl-color-black);
+		cursor: pointer;
+	}
+	.kl-csv-indir,
+	.kl-daha {
+		background: transparent;
+		color: var(--sl-color-accent-high);
+	}
+	.kl-daha {
+		display: block;
+		margin: 1rem auto;
+	}
+	.kl-durum {
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+	}
+	.kl-tablo-kutu {
+		overflow-x: auto;
+	}
+	.sl-markdown-content .kl-tablo {
+		display: table;
+		width: 100%;
+		font-size: var(--sl-text-sm);
+	}
+	.kl-tablo td {
+		vertical-align: top;
+	}
+	.kl-soz {
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	.kl-okunus {
+		color: var(--sl-color-gray-3);
+		white-space: nowrap;
+	}
+	.kl-ornek small {
+		display: block;
+		color: var(--sl-color-gray-3);
+	}
+	.kl-ders-hucre {
+		white-space: nowrap;
+	}
+	.kl .seslendir {
+		border: 0;
+		background: none;
+		color: var(--sl-color-accent-high);
+		cursor: pointer;
+		padding: 0 0.2rem;
+		vertical-align: middle;
+	}
+</style>

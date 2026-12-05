@@ -49,7 +49,10 @@ Ben: Nice to meet you, Anna. | Tanıştığıma memnun oldum Anna.
 ## Kelime
 
 <!-- kelime | /okunuş/ | anlam | örnek cümle | örneğin Türkçesi
-     "#" ile başlayan satır grup başlığı olur. -->
+     "#" ile başlayan satır grup başlığı olur.
+     Derslerdeki bütün ```kelime blokları derleme sırasında toplanır (src/kelimeler.mjs) ve
+     "Kelime listesi ve Anki" sayfasında listelenir, Anki/CSV olarak indirilebilir.
+     Kelimenin listeye girmesi için mutlaka bir ```kelime bloğunda olması gerekir (düz tablo sayılmaz). -->
 
 ```kelime
 # Meslekler

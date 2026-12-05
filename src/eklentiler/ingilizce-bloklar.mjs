@@ -138,7 +138,7 @@ function dinle(dugum) {
 // kelime | /okunuş/ | anlam | örnek cümle | örneğin Türkçesi
 // # Grup başlığı
 
-function kelime(dugum) {
+function kelime(dugum, kimlik) {
 	const n = nitelikler(dugum.meta);
 	const govde = satirlar(dugum.value).map((satir) => {
 		if (satir.startsWith('#')) {
@@ -169,6 +169,13 @@ function kelime(dugum) {
 			h('thead', {}, h('tr', {}, ['Kelime', 'Okunuş', 'Anlam', 'Örnek'].map((b) => h('th', { scope: 'col' }, b)))),
 			h('tbody', {}, govde),
 		),
+		// Ders sayfalarında: bu dersin kelimelerini kelime listesi sayfasında seçili açan bağlantı.
+		kimlik &&
+			h(
+				'p',
+				{ className: ['kelime-anki'] },
+				h('a', { href: `${BASE}/kelime-listesi/?ders=${kimlik}` }, "Bu dersin kelimelerini listele ve Anki'ye aktar →"),
+			),
 	);
 }
 
@@ -245,13 +252,13 @@ function sinavListesi(liste) {
 	);
 }
 
-function gez(dugum) {
+function gez(dugum, kimlik) {
 	const cocuklar = dugum.children;
 	if (!cocuklar) return;
 	for (let i = 0; i < cocuklar.length; i++) {
 		const c = cocuklar[i];
 		if (c.type === 'code' && BLOKLAR[c.lang]) {
-			const hast = BLOKLAR[c.lang](c);
+			const hast = BLOKLAR[c.lang](c, kimlik);
 			cocuklar[i] = { type: 'paragraph', children: [], data: { hName: hast.tagName, hProperties: hast.properties, hChildren: hast.children } };
 		} else if (sinavListesi(c)) {
 			hOzellik(c, { className: ['soru-secenekler'] });
@@ -262,11 +269,17 @@ function gez(dugum) {
 			const sonraki = cocuklar[i + 1];
 			if (sonraki?.type === 'blockquote') hOzellik(sonraki, { className: ['soru-aciklama'] });
 		} else {
-			gez(c);
+			gez(c, kimlik);
 		}
 	}
 }
 
+// Ders dosyasının yolundan kimliğini çıkarır: .../docs/faz-07/03-ders.md → faz-07/03-ders
+function dersKimligi(dosya) {
+	const yol = (dosya?.path ?? dosya?.history?.[0] ?? '').replace(/\\/g, '/');
+	return /\/docs\/(faz-\d{2}\/[^/]+)\.mdx?$/.exec(yol)?.[1];
+}
+
 export default function ingilizceBloklar() {
-	return (agac) => gez(agac);
+	return (agac, dosya) => gez(agac, dersKimligi(dosya));
 }

@@ -55,7 +55,11 @@ export default defineConfig({
 			customCss: ['./src/styles/ozel.css'],
 			// Derslerin başlığının altına seviye kutusunu ve etkileşim betiğini (dinleme, sınav) ekler.
 			components: { PageTitle: './src/components/SayfaBasligi.astro' },
-			sidebar: [{ label: 'Bu seri hakkında', link: '/' }, ...fazMenusu()],
+			sidebar: [
+				{ label: 'Bu seri hakkında', link: '/' },
+				{ label: 'Kelime listesi ve Anki', link: '/kelime-listesi/' },
+				...fazMenusu(),
+			],
 		}),
 	],
 });

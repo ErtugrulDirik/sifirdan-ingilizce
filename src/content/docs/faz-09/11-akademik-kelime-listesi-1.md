@@ -10,7 +10,7 @@ The **Academic Word List** (AWL), compiled by Averil Coxhead in 2000, contains 5
 This lesson covers **sublists 1–5: 300 headwords**. Sublists 6–10 come in Phase 10. Don't try to learn them all in one day; use the spaced repetition plan at the end.
 
 :::tip[How to use these tables]
-- The **headword** is the base form. The **family** column shows the most useful related forms. Learning one form gives you three or four more.
+- The **headword** is the base form. *Family* shows the most useful related forms: learning one form gives you three or four more. Press 🔊 to hear the whole family.
 - Cover the Turkish column and test yourself.
 - Many of these words have Latin roots shared with French, Spanish and other European languages. Some will look familiar from Turkish loanwords too (*analiz, kriter, faktör, sektör, strateji*).
 :::
@@ -48,328 +48,333 @@ perspective | /pəˈspektɪv/ | bakış açısı | from a historical perspective
 
 ## Sublist 1 (60 words)
 
-| Headword | Family | Türkçe |
-| --- | --- | --- |
-| analyse | analysis, analytical, analyst | analiz etmek |
-| approach | approachable | yaklaşım; yaklaşmak |
-| area | | alan, bölge |
-| assess | assessment | değerlendirmek |
-| assume | assumption | varsaymak |
-| authority | authorise, authoritative | yetki, otorite |
-| available | availability, unavailable | mevcut, ulaşılabilir |
-| benefit | beneficial, beneficiary | fayda |
-| concept | conception, conceptual | kavram |
-| consist | consistent, consistency, inconsistent | oluşmak (of) |
-| constitute | constitution, constitutional | oluşturmak |
-| context | contextual | bağlam |
-| contract | contractor | sözleşme |
-| create | creation, creative, creativity | yaratmak |
-| data | | veri |
-| define | definition, definite, undefined | tanımlamak |
-| derive | derivation, derivative | türetmek, elde etmek |
-| distribute | distribution, distributor | dağıtmak |
-| economy | economic, economical, economist | ekonomi |
-| environment | environmental, environmentalist | çevre |
-| establish | establishment | kurmak, saptamak |
-| estimate | estimation, overestimate, underestimate | tahmin etmek |
-| evident | evidence, evidently | açık, belli |
-| export | exporter | ihraç etmek |
-| factor | | etken |
-| finance | financial, financially | finans |
-| formula | formulate, formulation | formül |
-| function | functional | işlev |
-| identify | identification, identity, identifiable | belirlemek |
-| income | | gelir |
-| indicate | indication, indicator | göstermek |
-| individual | individually, individualism | birey; bireysel |
-| interpret | interpretation, interpreter, misinterpret | yorumlamak |
-| involve | involvement, involved | içermek |
-| issue | | mesele, sorun |
-| labour | labourer | emek, iş gücü |
-| legal | legally, illegal, legality | yasal |
-| legislate | legislation, legislative | yasa çıkarmak |
-| major | majority | büyük, başlıca |
-| method | methodology, methodical | yöntem |
-| occur | occurrence | meydana gelmek |
-| percent | percentage | yüzde |
-| period | periodic, periodically | dönem |
-| policy | | politika (uygulama) |
-| principle | principled | ilke |
-| proceed | procedure, process, proceedings | ilerlemek, devam etmek |
-| process | processing | süreç |
-| require | requirement | gerektirmek |
-| research | researcher | araştırma |
-| respond | response, respondent, responsive | yanıt vermek |
-| role | | rol |
-| section | | bölüm |
-| sector | | sektör |
-| significant | significance, significantly, insignificant | önemli, anlamlı |
-| similar | similarity, similarly, dissimilar | benzer |
-| source | | kaynak |
-| specific | specifically, specify, specification | belirli, özgül |
-| structure | structural, restructure | yapı |
-| theory | theoretical, theorist | kuram |
-| vary | variable, variation, variety, various | değişmek, farklılık göstermek |
+```kelime
+# AWL sublist 1
+analyse | | analiz etmek | Family: analysis, analytical, analyst |
+approach | | yaklaşım; yaklaşmak | Family: approachable |
+area | | alan, bölge |  |
+assess | | değerlendirmek | Family: assessment |
+assume | | varsaymak | Family: assumption |
+authority | | yetki, otorite | Family: authorise, authoritative |
+available | | mevcut, ulaşılabilir | Family: availability, unavailable |
+benefit | | fayda | Family: beneficial, beneficiary |
+concept | | kavram | Family: conception, conceptual |
+consist | | oluşmak (of) | Family: consistent, consistency, inconsistent |
+constitute | | oluşturmak | Family: constitution, constitutional |
+context | | bağlam | Family: contextual |
+contract | | sözleşme | Family: contractor |
+create | | yaratmak | Family: creation, creative, creativity |
+data | | veri |  |
+define | | tanımlamak | Family: definition, definite, undefined |
+derive | | türetmek, elde etmek | Family: derivation, derivative |
+distribute | | dağıtmak | Family: distribution, distributor |
+economy | | ekonomi | Family: economic, economical, economist |
+environment | | çevre | Family: environmental, environmentalist |
+establish | | kurmak, saptamak | Family: establishment |
+estimate | | tahmin etmek | Family: estimation, overestimate, underestimate |
+evident | | açık, belli | Family: evidence, evidently |
+export | | ihraç etmek | Family: exporter |
+factor | | etken |  |
+finance | | finans | Family: financial, financially |
+formula | | formül | Family: formulate, formulation |
+function | | işlev | Family: functional |
+identify | | belirlemek | Family: identification, identity, identifiable |
+income | | gelir |  |
+indicate | | göstermek | Family: indication, indicator |
+individual | | birey; bireysel | Family: individually, individualism |
+interpret | | yorumlamak | Family: interpretation, interpreter, misinterpret |
+involve | | içermek | Family: involvement, involved |
+issue | | mesele, sorun |  |
+labour | | emek, iş gücü | Family: labourer |
+legal | | yasal | Family: legally, illegal, legality |
+legislate | | yasa çıkarmak | Family: legislation, legislative |
+major | | büyük, başlıca | Family: majority |
+method | | yöntem | Family: methodology, methodical |
+occur | | meydana gelmek | Family: occurrence |
+percent | | yüzde | Family: percentage |
+period | | dönem | Family: periodic, periodically |
+policy | | politika (uygulama) |  |
+principle | | ilke | Family: principled |
+proceed | | ilerlemek, devam etmek | Family: procedure, process, proceedings |
+process | | süreç | Family: processing |
+require | | gerektirmek | Family: requirement |
+research | | araştırma | Family: researcher |
+respond | | yanıt vermek | Family: response, respondent, responsive |
+role | | rol |  |
+section | | bölüm |  |
+sector | | sektör |  |
+significant | | önemli, anlamlı | Family: significance, significantly, insignificant |
+similar | | benzer | Family: similarity, similarly, dissimilar |
+source | | kaynak |  |
+specific | | belirli, özgül | Family: specifically, specify, specification |
+structure | | yapı | Family: structural, restructure |
+theory | | kuram | Family: theoretical, theorist |
+vary | | değişmek, farklılık göstermek | Family: variable, variation, variety, various |
+```
 
 ## Sublist 2 (60 words)
 
-| Headword | Family | Türkçe |
-| --- | --- | --- |
-| achieve | achievement, achievable | başarmak |
-| acquire | acquisition | edinmek |
-| administrate | administration, administrative, administrator | yönetmek |
-| affect | | etkilemek |
-| appropriate | appropriately, inappropriate | uygun |
-| aspect | | yön, boyut |
-| assist | assistance, assistant | yardım etmek |
-| category | categorise | kategori |
-| chapter | | bölüm (kitap) |
-| commission | commissioner | komisyon; sipariş etmek |
-| community | | topluluk |
-| complex | complexity | karmaşık |
-| compute | computation, computer | hesaplamak |
-| conclude | conclusion, conclusive, inconclusive | sonuçlandırmak, sonuca varmak |
-| conduct | | yürütmek (araştırma) |
-| consequent | consequence, consequently | sonuç olarak gelen |
-| construct | construction, constructive | inşa etmek |
-| consume | consumer, consumption | tüketmek |
-| credit | creditor | kredi; itibar |
-| culture | cultural, culturally | kültür |
-| design | designer | tasarım |
-| distinct | distinction, distinctive, distinctly | belirgin, ayrı |
-| element | | öğe |
-| equate | equation, equivalent | eşitlemek |
-| evaluate | evaluation | değerlendirmek |
-| feature | | özellik |
-| final | finally, finalise | son |
-| focus | | odak |
-| impact | | etki |
-| injure | injury | yaralamak |
-| institute | institution, institutional | kurum, enstitü |
-| invest | investment, investor | yatırım yapmak |
-| item | itemise | madde, öğe |
-| journal | | dergi (akademik) |
-| maintain | maintenance | sürdürmek, korumak |
-| normal | normally, abnormal | normal |
-| obtain | obtainable | elde etmek |
-| participate | participant, participation | katılmak |
-| perceive | perception, perceptive | algılamak |
-| positive | positively | olumlu |
-| potential | potentially | potansiyel |
-| previous | previously | önceki |
-| primary | primarily | birincil |
-| purchase | purchaser | satın almak |
-| range | | aralık, yelpaze |
-| region | regional | bölge |
-| regulate | regulation, regulatory | düzenlemek |
-| relevant | relevance, irrelevant | ilgili |
-| reside | resident, residence, residential | ikamet etmek |
-| resource | | kaynak |
-| restrict | restriction, restrictive | kısıtlamak |
-| secure | security, insecure | güvenli; sağlamak |
-| seek | | aramak, çabalamak |
-| select | selection, selective | seçmek |
-| site | | alan, yer |
-| strategy | strategic | strateji |
-| survey | | anket |
-| text | textual | metin |
-| tradition | traditional | gelenek |
-| transfer | transferable | aktarmak |
+```kelime
+# AWL sublist 2
+achieve | | başarmak | Family: achievement, achievable |
+acquire | | edinmek | Family: acquisition |
+administrate | | yönetmek | Family: administration, administrative, administrator |
+affect | | etkilemek |  |
+appropriate | | uygun | Family: appropriately, inappropriate |
+aspect | | yön, boyut |  |
+assist | | yardım etmek | Family: assistance, assistant |
+category | | kategori | Family: categorise |
+chapter | | bölüm (kitap) |  |
+commission | | komisyon; sipariş etmek | Family: commissioner |
+community | | topluluk |  |
+complex | | karmaşık | Family: complexity |
+compute | | hesaplamak | Family: computation, computer |
+conclude | | sonuçlandırmak, sonuca varmak | Family: conclusion, conclusive, inconclusive |
+conduct | | yürütmek (araştırma) |  |
+consequent | | sonuç olarak gelen | Family: consequence, consequently |
+construct | | inşa etmek | Family: construction, constructive |
+consume | | tüketmek | Family: consumer, consumption |
+credit | | kredi; itibar | Family: creditor |
+culture | | kültür | Family: cultural, culturally |
+design | | tasarım | Family: designer |
+distinct | | belirgin, ayrı | Family: distinction, distinctive, distinctly |
+element | | öğe |  |
+equate | | eşitlemek | Family: equation, equivalent |
+evaluate | | değerlendirmek | Family: evaluation |
+feature | | özellik |  |
+final | | son | Family: finally, finalise |
+focus | | odak |  |
+impact | | etki |  |
+injure | | yaralamak | Family: injury |
+institute | | kurum, enstitü | Family: institution, institutional |
+invest | | yatırım yapmak | Family: investment, investor |
+item | | madde, öğe | Family: itemise |
+journal | | dergi (akademik) |  |
+maintain | | sürdürmek, korumak | Family: maintenance |
+normal | | normal | Family: normally, abnormal |
+obtain | | elde etmek | Family: obtainable |
+participate | | katılmak | Family: participant, participation |
+perceive | | algılamak | Family: perception, perceptive |
+positive | | olumlu | Family: positively |
+potential | | potansiyel | Family: potentially |
+previous | | önceki | Family: previously |
+primary | | birincil | Family: primarily |
+purchase | | satın almak | Family: purchaser |
+range | | aralık, yelpaze |  |
+region | | bölge | Family: regional |
+regulate | | düzenlemek | Family: regulation, regulatory |
+relevant | | ilgili | Family: relevance, irrelevant |
+reside | | ikamet etmek | Family: resident, residence, residential |
+resource | | kaynak |  |
+restrict | | kısıtlamak | Family: restriction, restrictive |
+secure | | güvenli; sağlamak | Family: security, insecure |
+seek | | aramak, çabalamak |  |
+select | | seçmek | Family: selection, selective |
+site | | alan, yer |  |
+strategy | | strateji | Family: strategic |
+survey | | anket |  |
+text | | metin | Family: textual |
+tradition | | gelenek | Family: traditional |
+transfer | | aktarmak | Family: transferable |
+```
 
 ## Sublist 3 (60 words)
 
-| Headword | Family | Türkçe |
-| --- | --- | --- |
-| alternative | alternatively | alternatif |
-| circumstance | | koşul, durum |
-| comment | commentary, commentator | yorum |
-| compensate | compensation | telafi etmek |
-| component | | bileşen |
-| consent | | rıza, onay |
-| considerable | considerably | kayda değer |
-| constant | constantly | sabit, sürekli |
-| constrain | constraint | kısıtlamak |
-| contribute | contribution, contributor | katkıda bulunmak |
-| convene | convention, conventional | toplanmak |
-| coordinate | coordination, coordinator | koordine etmek |
-| core | | çekirdek, temel |
-| corporate | corporation | kurumsal |
-| correspond | correspondence, corresponding | karşılık gelmek; yazışmak |
-| criteria | criterion | ölçütler |
-| deduce | deduction | çıkarmak (sonuç) |
-| demonstrate | demonstration | göstermek |
-| document | documentation | belge |
-| dominate | domination, dominant | hâkim olmak |
-| emphasis | emphasise | vurgu |
-| ensure | | sağlamak |
-| exclude | exclusion, exclusive | hariç tutmak |
-| framework | | çerçeve |
-| fund | funding | fon |
-| illustrate | illustration | örneklemek |
-| immigrate | immigrant, immigration | göç etmek (gelmek) |
-| imply | implication | ima etmek |
-| initial | initially | ilk, başlangıç |
-| instance | | örnek, durum |
-| interact | interaction, interactive | etkileşmek |
-| justify | justification | haklı çıkarmak, gerekçelendirmek |
-| layer | | katman |
-| link | | bağlantı |
-| locate | location | konumlandırmak, bulmak |
-| maximise | maximum | en üst düzeye çıkarmak |
-| minor | minority | küçük, önemsiz |
-| negate | negative | geçersiz kılmak |
-| outcome | | sonuç |
-| partner | partnership | ortak |
-| philosophy | philosophical, philosopher | felsefe |
-| physical | physically | fiziksel |
-| proportion | proportional | oran |
-| publish | publication, publisher | yayımlamak |
-| react | reaction, reactive | tepki vermek |
-| register | registration | kaydetmek |
-| rely | reliable, reliance, unreliable | güvenmek, dayanmak |
-| remove | removal | kaldırmak |
-| scheme | | plan, program |
-| sequence | sequential | sıra, dizi |
-| sex | sexual | cinsiyet |
-| shift | | kayma, değişim |
-| specify | specification | belirtmek |
-| sufficient | sufficiently, insufficient | yeterli |
-| task | | görev |
-| technical | technically | teknik |
-| technique | | teknik, yöntem |
-| technology | technological | teknoloji |
-| valid | validity, invalid, validate | geçerli |
-| volume | | hacim; cilt |
+```kelime
+# AWL sublist 3
+alternative | | alternatif | Family: alternatively |
+circumstance | | koşul, durum |  |
+comment | | yorum | Family: commentary, commentator |
+compensate | | telafi etmek | Family: compensation |
+component | | bileşen |  |
+consent | | rıza, onay |  |
+considerable | | kayda değer | Family: considerably |
+constant | | sabit, sürekli | Family: constantly |
+constrain | | kısıtlamak | Family: constraint |
+contribute | | katkıda bulunmak | Family: contribution, contributor |
+convene | | toplanmak | Family: convention, conventional |
+coordinate | | koordine etmek | Family: coordination, coordinator |
+core | | çekirdek, temel |  |
+corporate | | kurumsal | Family: corporation |
+correspond | | karşılık gelmek; yazışmak | Family: correspondence, corresponding |
+criteria | | ölçütler | Family: criterion |
+deduce | | çıkarmak (sonuç) | Family: deduction |
+demonstrate | | göstermek | Family: demonstration |
+document | | belge | Family: documentation |
+dominate | | hâkim olmak | Family: domination, dominant |
+emphasis | | vurgu | Family: emphasise |
+ensure | | sağlamak |  |
+exclude | | hariç tutmak | Family: exclusion, exclusive |
+framework | | çerçeve |  |
+fund | | fon | Family: funding |
+illustrate | | örneklemek | Family: illustration |
+immigrate | | göç etmek (gelmek) | Family: immigrant, immigration |
+imply | | ima etmek | Family: implication |
+initial | | ilk, başlangıç | Family: initially |
+instance | | örnek, durum |  |
+interact | | etkileşmek | Family: interaction, interactive |
+justify | | haklı çıkarmak, gerekçelendirmek | Family: justification |
+layer | | katman |  |
+link | | bağlantı |  |
+locate | | konumlandırmak, bulmak | Family: location |
+maximise | | en üst düzeye çıkarmak | Family: maximum |
+minor | | küçük, önemsiz | Family: minority |
+negate | | geçersiz kılmak | Family: negative |
+outcome | | sonuç |  |
+partner | | ortak | Family: partnership |
+philosophy | | felsefe | Family: philosophical, philosopher |
+physical | | fiziksel | Family: physically |
+proportion | | oran | Family: proportional |
+publish | | yayımlamak | Family: publication, publisher |
+react | | tepki vermek | Family: reaction, reactive |
+register | | kaydetmek | Family: registration |
+rely | | güvenmek, dayanmak | Family: reliable, reliance, unreliable |
+remove | | kaldırmak | Family: removal |
+scheme | | plan, program |  |
+sequence | | sıra, dizi | Family: sequential |
+sex | | cinsiyet | Family: sexual |
+shift | | kayma, değişim |  |
+specify | | belirtmek | Family: specification |
+sufficient | | yeterli | Family: sufficiently, insufficient |
+task | | görev |  |
+technical | | teknik | Family: technically |
+technique | | teknik, yöntem |  |
+technology | | teknoloji | Family: technological |
+valid | | geçerli | Family: validity, invalid, validate |
+volume | | hacim; cilt |  |
+```
 
 ## Sublist 4 (60 words)
 
-| Headword | Family | Türkçe |
-| --- | --- | --- |
-| access | accessible, inaccessible | erişim |
-| adequate | adequately, inadequate | yeterli |
-| annual | annually | yıllık |
-| apparent | apparently | görünür, açık |
-| approximate | approximately, approximation | yaklaşık |
-| attitude | | tutum |
-| attribute | attribution | atfetmek; nitelik |
-| civil | civilian | sivil, medeni |
-| code | | kod, kural dizisi |
-| commit | commitment, committee | taahhüt etmek; işlemek |
-| communicate | communication | iletişim kurmak |
-| concentrate | concentration | yoğunlaşmak |
-| confer | conference | danışmak; vermek (unvan) |
-| contrast | contrasting | karşıtlık |
-| cycle | cyclical | döngü |
-| debate | debatable | tartışma |
-| despite | | -e rağmen |
-| dimension | dimensional | boyut |
-| domestic | domestically | yurt içi; ev içi |
-| emerge | emergence, emerging | ortaya çıkmak |
-| error | erroneous | hata |
-| ethnic | ethnicity | etnik |
-| goal | | hedef |
-| grant | | hibe; vermek |
-| hence | | bu nedenle |
-| hypothesis | hypothetical | hipotez |
-| implement | implementation | uygulamak |
-| implicate | implication | ilişkilendirmek |
-| impose | imposition | dayatmak |
-| integrate | integration | bütünleştirmek |
-| internal | internally | iç |
-| investigate | investigation, investigator | araştırmak |
-| job | | iş |
-| label | | etiket |
-| mechanism | | mekanizma |
-| obvious | obviously | apaçık |
-| occupy | occupation, occupant | işgal etmek; meşgul etmek |
-| option | optional | seçenek |
-| output | | çıktı, üretim |
-| overall | | genel |
-| parallel | | paralel, benzer |
-| parameter | | parametre |
-| phase | | aşama |
-| predict | prediction, predictable, unpredictable | tahmin etmek |
-| principal | principally | başlıca |
-| prior | priority | önceki |
-| professional | profession, professionally | profesyonel |
-| project | projection | proje; öngörmek |
-| promote | promotion | desteklemek; terfi ettirmek |
-| regime | | rejim |
-| resolve | resolution | çözmek |
-| retain | retention | elde tutmak |
-| series | | dizi |
-| statistic | statistical, statistically | istatistik |
-| status | | statü, durum |
-| stress | stressful | stres; vurgulamak |
-| subsequent | subsequently | sonraki |
-| sum | summation | toplam |
-| summary | summarise | özet |
-| undertake | undertaking | üstlenmek |
+```kelime
+# AWL sublist 4
+access | | erişim | Family: accessible, inaccessible |
+adequate | | yeterli | Family: adequately, inadequate |
+annual | | yıllık | Family: annually |
+apparent | | görünür, açık | Family: apparently |
+approximate | | yaklaşık | Family: approximately, approximation |
+attitude | | tutum |  |
+attribute | | atfetmek; nitelik | Family: attribution |
+civil | | sivil, medeni | Family: civilian |
+code | | kod, kural dizisi |  |
+commit | | taahhüt etmek; işlemek | Family: commitment, committee |
+communicate | | iletişim kurmak | Family: communication |
+concentrate | | yoğunlaşmak | Family: concentration |
+confer | | danışmak; vermek (unvan) | Family: conference |
+contrast | | karşıtlık | Family: contrasting |
+cycle | | döngü | Family: cyclical |
+debate | | tartışma | Family: debatable |
+despite | | -e rağmen |  |
+dimension | | boyut | Family: dimensional |
+domestic | | yurt içi; ev içi | Family: domestically |
+emerge | | ortaya çıkmak | Family: emergence, emerging |
+error | | hata | Family: erroneous |
+ethnic | | etnik | Family: ethnicity |
+goal | | hedef |  |
+grant | | hibe; vermek |  |
+hence | | bu nedenle |  |
+hypothesis | | hipotez | Family: hypothetical |
+implement | | uygulamak | Family: implementation |
+implicate | | ilişkilendirmek | Family: implication |
+impose | | dayatmak | Family: imposition |
+integrate | | bütünleştirmek | Family: integration |
+internal | | iç | Family: internally |
+investigate | | araştırmak | Family: investigation, investigator |
+job | | iş |  |
+label | | etiket |  |
+mechanism | | mekanizma |  |
+obvious | | apaçık | Family: obviously |
+occupy | | işgal etmek; meşgul etmek | Family: occupation, occupant |
+option | | seçenek | Family: optional |
+output | | çıktı, üretim |  |
+overall | | genel |  |
+parallel | | paralel, benzer |  |
+parameter | | parametre |  |
+phase | | aşama |  |
+predict | | tahmin etmek | Family: prediction, predictable, unpredictable |
+principal | | başlıca | Family: principally |
+prior | | önceki | Family: priority |
+professional | | profesyonel | Family: profession, professionally |
+project | | proje; öngörmek | Family: projection |
+promote | | desteklemek; terfi ettirmek | Family: promotion |
+regime | | rejim |  |
+resolve | | çözmek | Family: resolution |
+retain | | elde tutmak | Family: retention |
+series | | dizi |  |
+statistic | | istatistik | Family: statistical, statistically |
+status | | statü, durum |  |
+stress | | stres; vurgulamak | Family: stressful |
+subsequent | | sonraki | Family: subsequently |
+sum | | toplam | Family: summation |
+summary | | özet | Family: summarise |
+undertake | | üstlenmek | Family: undertaking |
+```
 
 ## Sublist 5 (60 words)
 
-| Headword | Family | Türkçe |
-| --- | --- | --- |
-| academy | academic, academically | akademi |
-| adjust | adjustment | ayarlamak, uyum sağlamak |
-| alter | alteration | değiştirmek |
-| amend | amendment | değiştirmek (yasa, metin) |
-| aware | awareness, unaware | farkında |
-| capacity | | kapasite |
-| challenge | challenging | zorluk; meydan okumak |
-| clause | | madde (sözleşme); yan cümle |
-| compound | | bileşik |
-| conflict | | çatışma |
-| consult | consultation, consultant | danışmak |
-| contact | | temas, iletişim |
-| decline | | düşüş; reddetmek |
-| discrete | discretely | ayrı, ayrık |
-| draft | | taslak |
-| enable | | olanak sağlamak |
-| energy | energetic | enerji |
-| enforce | enforcement | uygulatmak (yasa) |
-| entity | | varlık, birim |
-| equivalent | equivalence | eşdeğer |
-| evolve | evolution, evolutionary | evrimleşmek |
-| expand | expansion | genişlemek |
-| expose | exposure | maruz bırakmak; ifşa etmek |
-| external | externally | dış |
-| facilitate | facilitator | kolaylaştırmak |
-| fundamental | fundamentally | temel |
-| generate | generation | üretmek |
-| generation | | kuşak, nesil |
-| image | imagery | imaj, görüntü |
-| liberal | liberalise | liberal |
-| licence | license | lisans, ruhsat |
-| logic | logical, illogical | mantık |
-| margin | marginal, marginally | kenar; fark |
-| medical | medically | tıbbi |
-| mental | mentally, mentality | zihinsel |
-| modify | modification | değiştirmek |
-| monitor | | izlemek |
-| network | | ağ |
-| notion | | kavram, fikir |
-| objective | objectively, objectivity | amaç; nesnel |
-| orient | orientation, oriented | yönlendirmek |
-| perspective | | bakış açısı |
-| precise | precisely, precision | kesin, tam |
-| prime | primarily | birincil, başlıca |
-| psychology | psychological, psychologist | psikoloji |
-| pursue | pursuit | peşinden koşmak, sürdürmek |
-| ratio | | oran |
-| reject | rejection | reddetmek |
-| revenue | | gelir (kurum) |
-| stable | stability, instability, unstable | istikrarlı |
-| style | stylistic | üslup, tarz |
-| substitute | substitution | yerine koymak |
-| sustain | sustainable, sustainability | sürdürmek |
-| symbol | symbolic, symbolise | sembol |
-| target | | hedef |
-| transit | transition, transitional | geçiş |
-| trend | | eğilim |
-| version | | sürüm |
-| welfare | | refah |
-| whereas | | oysa |
+```kelime
+# AWL sublist 5
+academy | | akademi | Family: academic, academically |
+adjust | | ayarlamak, uyum sağlamak | Family: adjustment |
+alter | | değiştirmek | Family: alteration |
+amend | | değiştirmek (yasa, metin) | Family: amendment |
+aware | | farkında | Family: awareness, unaware |
+capacity | | kapasite |  |
+challenge | | zorluk; meydan okumak | Family: challenging |
+clause | | madde (sözleşme); yan cümle |  |
+compound | | bileşik |  |
+conflict | | çatışma |  |
+consult | | danışmak | Family: consultation, consultant |
+contact | | temas, iletişim |  |
+decline | | düşüş; reddetmek |  |
+discrete | | ayrı, ayrık | Family: discretely |
+draft | | taslak |  |
+enable | | olanak sağlamak |  |
+energy | | enerji | Family: energetic |
+enforce | | uygulatmak (yasa) | Family: enforcement |
+entity | | varlık, birim |  |
+equivalent | | eşdeğer | Family: equivalence |
+evolve | | evrimleşmek | Family: evolution, evolutionary |
+expand | | genişlemek | Family: expansion |
+expose | | maruz bırakmak; ifşa etmek | Family: exposure |
+external | | dış | Family: externally |
+facilitate | | kolaylaştırmak | Family: facilitator |
+fundamental | | temel | Family: fundamentally |
+generate | | üretmek | Family: generation |
+generation | | kuşak, nesil |  |
+image | | imaj, görüntü | Family: imagery |
+liberal | | liberal | Family: liberalise |
+licence | | lisans, ruhsat | Family: license |
+logic | | mantık | Family: logical, illogical |
+margin | | kenar; fark | Family: marginal, marginally |
+medical | | tıbbi | Family: medically |
+mental | | zihinsel | Family: mentally, mentality |
+modify | | değiştirmek | Family: modification |
+monitor | | izlemek |  |
+network | | ağ |  |
+notion | | kavram, fikir |  |
+objective | | amaç; nesnel | Family: objectively, objectivity |
+orient | | yönlendirmek | Family: orientation, oriented |
+perspective | | bakış açısı |  |
+precise | | kesin, tam | Family: precisely, precision |
+prime | | birincil, başlıca | Family: primarily |
+psychology | | psikoloji | Family: psychological, psychologist |
+pursue | | peşinden koşmak, sürdürmek | Family: pursuit |
+ratio | | oran |  |
+reject | | reddetmek | Family: rejection |
+revenue | | gelir (kurum) |  |
+stable | | istikrarlı | Family: stability, instability, unstable |
+style | | üslup, tarz | Family: stylistic |
+substitute | | yerine koymak | Family: substitution |
+sustain | | sürdürmek | Family: sustainable, sustainability |
+symbol | | sembol | Family: symbolic, symbolise |
+target | | hedef |  |
+transit | | geçiş | Family: transition, transitional |
+trend | | eğilim |  |
+version | | sürüm |  |
+welfare | | refah |  |
+whereas | | oysa |  |
+```
 
 ## Reading in context
 

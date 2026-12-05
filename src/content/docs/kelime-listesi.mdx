@@ -1,0 +1,32 @@
+---
+title: Kelime listesi ve Anki
+description: Bütün fazlardaki derslerde geçen kelimelerin aranabilir listesi. Faz, ders ya da kelimeye göre süz; Anki için hazır dosya ya da CSV olarak indir.
+tableOfContents: false
+---
+
+import KelimeListesi from '../../components/KelimeListesi.astro';
+
+Bu sayfada derslerin **Kelime** tablolarındaki bütün kelimeler bir arada. Faz aralığı, ders ya da arama kutusuyla süz, 🔊 ile dinle, beğendiğin seçimi **Anki** için hazır dosya olarak indir. Yeni dersler eklendikçe liste kendiliğinden güncellenir.
+
+<KelimeListesi />
+
+## Anki'ye nasıl aktarılır?
+
+[Anki](https://apps.ankiweb.net/), kelimeleri unutmaya başladığın anda karşına çıkaran ücretsiz bir aralıklı tekrar programıdır (0.1'deki çalışma yöntemi).
+
+1. Yukarıda faz aralığını, istersen tek bir dersi seç. Kart yönünü ve eklenecek bilgileri işaretle.
+2. **Anki dosyasını indir (.txt)** butonuna bas.
+3. Bilgisayarda Anki'yi aç: **Dosya → İçe Aktar** (*File → Import*) ve indirdiğin `.txt` dosyasını seç.
+4. Açılan pencerede ayarlar dosyadan kendiliğinden okunur: alan ayırıcı **Sekme** (*Tab*), **HTML'ye izin ver** açık, deste ve etiketler hazır. Not türü olarak **Temel** (*Basic*) seç ve **İçe Aktar**'a bas.
+5. Telefonda çalışmak için Anki'yi AnkiWeb hesabınla eşitle; AnkiDroid ve AnkiMobile desteleri otomatik alır.
+
+:::tip[İpuçları]
+- **Bütün listeyi tek seferde yükleme.** Her faz bitince o fazın kelimelerini indir; günde 15–20 yeni kart yeterli.
+- **Tekrarları birleştir** açıkken bir kelime yalnızca ilk geçtiği derste sayılır. Aynı kelime farklı derslerde farklı anlamla geçiyorsa kapatıp ikisini birden alabilirsin.
+- **Her faz ayrı alt deste** seçeneği, Anki'de *0'dan İngilizce::Faz 07* gibi alt desteler oluşturur.
+- Etiketlerle (*faz07*, *ders_7.3*) Anki'de belli bir dersi ya da fazı ayrıca çalışabilirsin.
+- Aynı dosyayı ikinci kez içe aktarırsan Anki, ön yüzü aynı olan kartları kendiliğinden atlar.
+- **CSV** dosyası Excel, Google E-Tablolar ve Quizlet gibi programlarla açılır.
+:::
+
+Her dersin kelime tablosunun altındaki **Bu dersin kelimelerini Anki'ye aktar** bağlantısı seni bu sayfaya, o ders seçili olarak getirir.
